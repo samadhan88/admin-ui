@@ -1,0 +1,466 @@
+.login-card{
+    background: #000;
+}
+/*default-theme*/
+.default-theme .text-danger,
+.default-theme span.noti-number,
+.default-theme .dash-col-3 .bg-card:hover p,
+.default-theme .login-card .code-verify i,
+.default-theme #ScoreBOARD span.t-score,
+.default-theme #ScoreBOARD span.t-score em,
+.default-theme .manual-session-ui .tab-content h5.team-time-out,
+.default-theme ul.my-nav-tabs li a.nav-link.active i,
+.default-theme .game-detail-acc p.gd-event-title small strong,
+.default-theme .nav-second-level li.active>a,
+.default-theme .nav-third-level li.active>a,
+.default-theme .page-title-box .breadcrumb a i,
+.default-theme .page-title-box .breadcrumb a,
+.default-theme ul.my-nav-tabs li a.nav-item.nav-link:hover {
+    color:red !important;
+}
+.default-theme #sidebar-menu>ul>li>a i,
+.default-theme span.eyes{
+    color: #ed6e6e;
+}
+.default-theme .giris-yap-buton,
+.default-theme .giris-yap-buton:hover,
+.default-theme .log-bg, .log-bg:hover,
+.default-theme .dropdown-item:hover, .dropdown-item:focus,
+.default-theme ::-webkit-scrollbar-thumb,
+.default-theme .ctm-datables .dataTables_wrapper .page-item.active .page-link,
+.default-theme  .navbar-custom,
+.default-theme .dash-div .row div span.dash-bets,
+.default-theme .badge-danger,
+.default-theme a.logout-menu,
+.default-theme ul.my-nav-tabs li a.nav-link,
+.default-theme p.upcoming-dash,
+.default-theme #ScoreBOARD ul.nav-tabs a.active,
+.default-theme p.remarks,
+.default-theme .marquee-bg .btn-cmtry,
+.default-theme table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>td:first-child:before,
+.default-theme table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>th:first-child:before,
+.default-theme .dash-tabd::-webkit-scrollbar-thumb,
+.default-theme .ctm-datables td.sm-buttons a:hover,
+.default-theme .ctm-datables .dataTable a.btn:hover,
+.default-theme  #sidebar-menu>ul>li>a:hover,
+.default-theme .btn-success-book{
+    background-color: #ed6e6e  !important;
+}
+.default-theme #sidebar-menu>ul>li>a:hover i,
+.default-theme .accordion .card-anchor.collapsed:after,
+.default-theme .accordion .card-anchor:after{
+    color: #fff !important;
+}
+.default-theme .jd-cr-bg .col-5:nth-child(1){background: #ab1612;}
+.default-theme .jd-cr-bg .col-5:nth-child(2){background: #790a06;}
+.default-theme .jd-cr-bg .col-5:nth-child(3){background: #ab1612;}
+.default-theme .jd-cr-bg .col-5:nth-child(4){background: #790a06;}
+.default-theme .btn-blue,
+.default-theme .btn-blue:hover,
+.default-theme .btn-dark,
+.default-theme .btn-secondary,
+.default-theme .btn-success,
+.default-theme .btn-dark:hover,
+.default-theme .btn-secondary:hover,
+.default-theme .btn-success:hover,
+.default-theme .col-5 .btn-danger,
+.default-theme .bg-white.ctm-datables .btn-danger {
+    background-color: #ed6e6e !important;
+    border-color: #ed6e6e !important;
+}
+@media (max-width:767.98px) {
+    .default-theme .dash-tabd ul.my-nav-tabs li:nth-child(1),
+    .default-theme .dash-tabd ul.my-nav-tabs li:nth-child(2) {
+        background: #ed6e6e !important;
+    }
+    .default-theme .btn-filter{
+        background:#ed6e6e;
+    }
+}
+/*default-theme*/
+/* theme-1 */
+.theme-01 .text-danger,
+.theme-01 span.noti-number,
+.theme-01 .dash-col-3 .bg-card:hover p,
+.theme-01 .login-card .code-verify i,
+.theme-01 #ScoreBOARD span.t-score,
+.theme-01 #ScoreBOARD span.t-score em,
+.theme-01 .manual-session-ui .tab-content h5.team-time-out,
+.theme-01 ul.my-nav-tabs li a.nav-link.active i,
+.theme-01 .game-detail-acc p.gd-event-title small strong,
+.theme-01 .nav-second-level li.active>a,
+.theme-01 .nav-third-level li.active>a,
+.theme-01 .page-title-box .breadcrumb a i,
+.theme-01 .page-title-box .breadcrumb a,
+.theme-01 ul.my-nav-tabs li a.nav-item.nav-link:hover {
+    color:red !important;
+}
+.theme-01 #sidebar-menu>ul>li>a i,
+.theme-01 span.eyes{
+    color: #ff4f00;
+}
+.theme-01 .giris-yap-buton,
+.theme-01 .giris-yap-buton:hover,
+.theme-01 .log-bg, .log-bg:hover,
+.theme-01 .dropdown-item:hover, .dropdown-item:focus,
+.theme-01 ::-webkit-scrollbar-thumb,
+.theme-01 .ctm-datables .dataTables_wrapper .page-item.active .page-link,
+.theme-01  .navbar-custom,
+.theme-01 .dash-div .row div span.dash-bets,
+.theme-01 .badge-danger,
+.theme-01 a.logout-menu,
+.theme-01 ul.my-nav-tabs li a.nav-link,
+.theme-01 p.upcoming-dash,
+.theme-01 #ScoreBOARD ul.nav-tabs a.active,
+.theme-01 p.remarks,
+.theme-01 .marquee-bg .btn-cmtry,
+.theme-01 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>td:first-child:before,
+.theme-01 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>th:first-child:before,
+.theme-01 .dash-tabd::-webkit-scrollbar-thumb,
+.theme-01 .ctm-datables td.sm-buttons a:hover,
+.theme-01 .ctm-datables .dataTable a.btn:hover,
+.theme-01  #sidebar-menu>ul>li>a:hover,
+.theme-01 .btn-success-book{
+    background-color: #ff4f00  !important;
+}
+.theme-01 #sidebar-menu>ul>li>a:hover i,
+.theme-01 .accordion .card-anchor.collapsed:after,
+.theme-01 .accordion .card-anchor:after{
+    color: #fff !important;
+}
+.theme-01 .jd-cr-bg .col-5:nth-child(1){background: #ab1612;}
+.theme-01 .jd-cr-bg .col-5:nth-child(2){background: #790a06;}
+.theme-01 .jd-cr-bg .col-5:nth-child(3){background: #ab1612;}
+.theme-01 .jd-cr-bg .col-5:nth-child(4){background: #790a06;}
+.theme-01 .btn-blue,
+.theme-01 .btn-blue:hover,
+.theme-01 .btn-dark,
+.theme-01 .btn-secondary,
+.theme-01 .btn-success,
+.theme-01 .btn-dark:hover,
+.theme-01 .btn-secondary:hover,
+.theme-01 .btn-success:hover,
+.theme-01 .col-5 .btn-danger {
+    background-color: #ff4f00 !important;
+    border-color: #ff4f00 !important;
+}
+@media (max-width:767.98px) {
+    .theme-01 .dash-tabd ul.my-nav-tabs li:nth-child(1),
+    .theme-01 .dash-tabd ul.my-nav-tabs li:nth-child(2) {
+        background: #ff4f00 !important;
+    }
+    .theme-01 .btn-filter{
+        background:#ff4f00;
+    }
+}
+/* theme-01 */
+
+/* theme-02 */
+.theme-02 .text-danger,
+.theme-02 span.noti-number,
+.theme-02 .dash-col-3 .bg-card:hover p,
+.theme-02 .login-card .code-verify i,
+.theme-02 #ScoreBOARD span.t-score,
+.theme-02 #ScoreBOARD span.t-score em,
+.theme-02 .manual-session-ui .tab-content h5.team-time-out,
+.theme-02 ul.my-nav-tabs li a.nav-link.active i,
+.theme-02 .game-detail-acc p.gd-event-title small strong,
+.theme-02 .nav-second-level li.active>a,
+.theme-02 .nav-third-level li.active>a,
+.theme-02 .page-title-box .breadcrumb a i,
+.theme-02 .page-title-box .breadcrumb a,
+.theme-02 ul.my-nav-tabs li a.nav-item.nav-link:hover {
+    color:#2886c9 !important;
+}
+.theme-02 #sidebar-menu>ul>li>a i,
+.theme-02 span.eyes{
+    color: #2886c9;
+}
+.theme-02 .giris-yap-buton,
+.theme-02 .giris-yap-buton:hover,
+.theme-02 .log-bg, .log-bg:hover,
+.theme-02 .dropdown-item:hover, .dropdown-item:focus,
+.theme-02 ::-webkit-scrollbar-thumb,
+.theme-02 .ctm-datables .dataTables_wrapper .page-item.active .page-link,
+.theme-02  .navbar-custom,
+.theme-02 .dash-div .row div span.dash-bets,
+.theme-02 .badge-danger,
+.theme-02 a.logout-menu,
+.theme-02 ul.my-nav-tabs li a.nav-link,
+.theme-02 p.upcoming-dash,
+.theme-02 #ScoreBOARD ul.nav-tabs a.active,
+.theme-02 p.remarks,
+.theme-02 .marquee-bg .btn-cmtry,
+.theme-02 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>td:first-child:before,
+.theme-02 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>th:first-child:before,
+.theme-02 .dash-tabd::-webkit-scrollbar-thumb,
+.theme-02 .ctm-datables td.sm-buttons a:hover,
+.theme-02 .ctm-datables .dataTable a.btn:hover,
+.theme-02  #sidebar-menu>ul>li>a:hover,
+.theme-02 .btn-success-book{
+    background-color: #2886c9 !important;
+}
+.theme-02 #sidebar-menu>ul>li>a:hover i,
+.theme-02 .accordion .card-anchor.collapsed:after,
+.theme-02 .accordion .card-anchor:after{
+    color: #fff !important;
+}
+.theme-02 .jd-cr-bg .col-5:nth-child(1){background: #ab1612;}
+.theme-02 .jd-cr-bg .col-5:nth-child(2){background: #790a06;}
+.theme-02 .jd-cr-bg .col-5:nth-child(3){background: #ab1612;}
+.theme-02 .jd-cr-bg .col-5:nth-child(4){background: #790a06;}
+.theme-02 .btn-blue,
+.theme-02 .btn-blue:hover,
+.theme-02 .btn-dark,
+.theme-02 .btn-secondary,
+.theme-02 .btn-success,
+.theme-02 .btn-dark:hover,
+.theme-02 .btn-secondary:hover,
+.theme-02 .btn-success:hover,
+.theme-02 .col-5 .btn-danger,
+.theme-02 .bg-white.ctm-datables .btn-danger{
+    background-color: #2886c9 !important;
+    border-color: #2886c9 !important;
+}
+@media (max-width:767.98px) {
+    .theme-02 .dash-tabd ul.my-nav-tabs li:nth-child(1),
+    .theme-02 .dash-tabd ul.my-nav-tabs li:nth-child(2) {
+        background: #2886c9 !important;
+    }
+    .theme-02 .btn-filter{
+        background:#2886c9;
+    }
+}
+/* theme-02 */
+/* theme-03 */
+.theme-03 .text-danger,
+.theme-03 span.noti-number,
+.theme-03 .dash-col-3 .bg-card:hover p,
+.theme-03 .login-card .code-verify i,
+.theme-03 #ScoreBOARD span.t-score,
+.theme-03 #ScoreBOARD span.t-score em,
+.theme-03 .manual-session-ui .tab-content h5.team-time-out,
+.theme-03 ul.my-nav-tabs li a.nav-link.active i,
+.theme-03 .game-detail-acc p.gd-event-title small strong,
+.theme-03 .nav-second-level li.active>a,
+.theme-03 .nav-third-level li.active>a,
+.theme-03 .page-title-box .breadcrumb a i,
+.theme-03 .page-title-box .breadcrumb a,
+.theme-03 ul.my-nav-tabs li a.nav-item.nav-link:hover {
+    color:red !important;
+}
+.theme-03 #sidebar-menu>ul>li>a i,
+.theme-03 span.eyes{
+    color:#c9151b;
+}
+.theme-03 .giris-yap-buton,
+.theme-03 .giris-yap-buton:hover,
+.theme-03 .log-bg, .log-bg:hover,
+.theme-03 .dropdown-item:hover, .dropdown-item:focus,
+.theme-03 ::-webkit-scrollbar-thumb,
+.theme-03 .ctm-datables .dataTables_wrapper .page-item.active .page-link,
+.theme-03  .navbar-custom,
+.theme-03 .dash-div .row div span.dash-bets,
+.theme-03 .badge-danger,
+.theme-03 a.logout-menu,
+.theme-03 ul.my-nav-tabs li a.nav-link,
+.theme-03 p.upcoming-dash,
+.theme-03 #ScoreBOARD ul.nav-tabs a.active,
+.theme-03 p.remarks,
+.theme-03 .marquee-bg .btn-cmtry,
+.theme-03 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>td:first-child:before,
+.theme-03 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>th:first-child:before,
+.theme-03 .dash-tabd::-webkit-scrollbar-thumb,
+.theme-03 .ctm-datables td.sm-buttons a:hover,
+.theme-03 .ctm-datables .dataTable a.btn:hover,
+.theme-03  #sidebar-menu>ul>li>a:hover,
+.theme-03 .btn-success-book{
+    background-color: #c9151b!important;
+}
+.theme-03 #sidebar-menu>ul>li>a:hover i,
+.theme-03 .accordion .card-anchor.collapsed:after,
+.theme-03 .accordion .card-anchor:after{
+    color: #fff !important;
+}
+.theme-03 .jd-cr-bg .col-5:nth-child(1){background: #ab1612;}
+.theme-03 .jd-cr-bg .col-5:nth-child(2){background: #790a06;}
+.theme-03 .jd-cr-bg .col-5:nth-child(3){background: #ab1612;}
+.theme-03 .jd-cr-bg .col-5:nth-child(4){background: #790a06;}
+.theme-03 .btn-blue,
+.theme-03 .btn-blue:hover,
+.theme-03 .btn-dark,
+.theme-03 .btn-secondary,
+.theme-03 .btn-success,
+.theme-03 .btn-dark:hover,
+.theme-03 .btn-secondary:hover,
+.theme-03 .btn-success:hover,
+.theme-03 .col-5 .btn-danger,
+.theme-03 .bg-white.ctm-datables .btn-danger {
+    background-color: #c9151b !important;
+    border-color:#c9151b !important;
+}
+@media (max-width:767.98px) {
+    .theme-03 .dash-tabd ul.my-nav-tabs li:nth-child(1),
+    .theme-03 .dash-tabd ul.my-nav-tabs li:nth-child(2) {
+        background: #c9151b !important;
+    }
+    .theme-03 .btn-filter{
+        background:#c9151b;
+    }
+}
+/* theme-03 */
+
+/* theme-04 */
+.theme-04 .text-danger,
+.theme-04 span.noti-number,
+.theme-04 .dash-col-3 .bg-card:hover p,
+.theme-04 .login-card .code-verify i,
+.theme-04 #ScoreBOARD span.t-score,
+.theme-04 #ScoreBOARD span.t-score em,
+.theme-04 .manual-session-ui .tab-content h5.team-time-out,
+.theme-04 ul.my-nav-tabs li a.nav-link.active i,
+.theme-04 .game-detail-acc p.gd-event-title small strong,
+.theme-04 .nav-second-level li.active>a,
+.theme-04 .nav-third-level li.active>a,
+.theme-04 .page-title-box .breadcrumb a i,
+.theme-04 .page-title-box .breadcrumb a,
+.theme-04 ul.my-nav-tabs li a.nav-item.nav-link:hover {
+    color:red !important;
+}
+.theme-04 #sidebar-menu>ul>li>a i,
+.theme-04 span.eyes{
+    color:#142841;
+}
+.theme-04 .giris-yap-buton,
+.theme-04 .giris-yap-buton:hover,
+.theme-04 .log-bg, .log-bg:hover,
+.theme-04 .dropdown-item:hover, .dropdown-item:focus,
+.theme-04 ::-webkit-scrollbar-thumb,
+.theme-04 .ctm-datables .dataTables_wrapper .page-item.active .page-link,
+.theme-04  .navbar-custom,
+.theme-04 .dash-div .row div span.dash-bets,
+.theme-04 .badge-danger,
+.theme-04 a.logout-menu,
+.theme-04 ul.my-nav-tabs li a.nav-link,
+.theme-04 p.upcoming-dash,
+.theme-04 #ScoreBOARD ul.nav-tabs a.active,
+.theme-04 p.remarks,
+.theme-04 .marquee-bg .btn-cmtry,
+.theme-04 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>td:first-child:before,
+.theme-04 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>th:first-child:before,
+.theme-04 .dash-tabd::-webkit-scrollbar-thumb,
+.theme-04 .ctm-datables td.sm-buttons a:hover,
+.theme-04 .ctm-datables .dataTable a.btn:hover,
+.theme-04  #sidebar-menu>ul>li>a:hover,
+.theme-04 .btn-success-book{
+    background-color: #142841 !important;
+}
+.theme-04 #sidebar-menu>ul>li>a:hover i,
+.theme-04 .accordion .card-anchor.collapsed:after,
+.theme-04 .accordion .card-anchor:after{
+    color: #fff !important;
+}
+.theme-04 .jd-cr-bg .col-5:nth-child(1){background: #ab1612;}
+.theme-04 .jd-cr-bg .col-5:nth-child(2){background: #790a06;}
+.theme-04 .jd-cr-bg .col-5:nth-child(3){background: #ab1612;}
+.theme-04 .jd-cr-bg .col-5:nth-child(4){background: #790a06;}
+.theme-04 .btn-blue,
+.theme-04 .btn-blue:hover,
+.theme-04 .btn-dark,
+.theme-04 .btn-secondary,
+.theme-04 .btn-success,
+.theme-04 .btn-dark:hover,
+.theme-04 .btn-secondary:hover,
+.theme-04 .btn-success:hover,
+.theme-04 .col-5 .btn-danger,
+.theme-04 .bg-white.ctm-datables .btn-danger {
+    background-color: #142841 !important;
+    border-color: #142841 !important;
+}
+@media (max-width:767.98px) {
+    .theme-04 .dash-tabd ul.my-nav-tabs li:nth-child(1),
+    .theme-04 .dash-tabd ul.my-nav-tabs li:nth-child(2) {
+        background: #c9151b !important;
+    }
+    .theme-04 .btn-filter{
+        background:#142841;
+    }
+}
+/* theme-04 */
+/* theme-05  */
+.theme-05 .text-danger,
+.theme-05 span.noti-number,
+.theme-05 .dash-col-3 .bg-card:hover p,
+.theme-05.login-card .code-verify i,
+.theme-05 ScoreBOARD span.t-score,
+.theme-05 ScoreBOARD span.t-score em,
+.theme-05 .manual-session-ui .tab-content h5.team-time-out,
+.theme-05 ul.my-nav-tabs li a.nav-link.active i,
+.theme-05 .game-detail-acc p.gd-event-title small strong,
+.theme-05 .nav-second-level li.active>a,
+.theme-05 .nav-third-level li.active>a,
+.theme-05 .page-title-box .breadcrumb a i,
+.theme-05 .page-title-box .breadcrumb a,
+.theme-05 ul.my-nav-tabs li a.nav-item.nav-link:hover {
+    color:red !important;
+}
+.theme-05 #sidebar-menu>ul>li>a i,
+.theme-05 span.eyes{
+    color: #4fd130;
+}
+.theme-05 .giris-yap-buton,
+.theme-05 .giris-yap-buton:hover,
+.theme-05 .log-bg, .log-bg:hover,
+.theme-05 .dropdown-item:hover, .dropdown-item:focus,
+.theme-05 ::-webkit-scrollbar-thumb,
+.theme-05 .ctm-datables .dataTables_wrapper .page-item.active .page-link,
+.theme-05  .navbar-custom,
+.theme-05 .dash-div .row div span.dash-bets,
+.theme-05 .badge-danger,
+.theme-05 a.logout-menu,
+.theme-05 ul.my-nav-tabs li a.nav-link,
+.theme-05 p.upcoming-dash,
+.theme-05 #ScoreBOARD ul.nav-tabs a.active,
+.theme-05 p.remarks,
+.theme-05 .marquee-bg .btn-cmtry,
+.theme-05 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>td:first-child:before,
+.theme-05 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>th:first-child:before,
+.theme-05 .dash-tabd::-webkit-scrollbar-thumb,
+.theme-05 .ctm-datables td.sm-buttons a:hover,
+.theme-05 .ctm-datables .dataTable a.btn:hover,
+.theme-05  #sidebar-menu>ul>li>a:hover,
+.theme-05 .btn-success-book{
+    background-color: #4fd130 !important;
+}
+.theme-05 #sidebar-menu>ul>li>a:hover i,
+.theme-05 .accordion .card-anchor.collapsed:after,
+.theme-05 .accordion .card-anchor:after{
+    color: #fff !important;
+}
+.theme-05 .jd-cr-bg .col-5:nth-child(1){background: #ab1612;}
+.theme-05 .jd-cr-bg .col-5:nth-child(2){background: #790a06;}
+.theme-05 .jd-cr-bg .col-5:nth-child(3){background: #ab1612;}
+.theme-05 .jd-cr-bg .col-5:nth-child(4){background: #790a06;}
+.theme-05 .btn-blue,
+.theme-05 .btn-blue:hover,
+.theme-05 .btn-dark,
+.theme-05 .btn-secondary,
+.theme-05 .btn-success,
+.theme-05 .btn-dark:hover,
+.theme-05 .btn-secondary:hover,
+.theme-05 .btn-success:hover,
+.theme-05 .col-5 .btn-danger,
+.theme-05 .bg-white.ctm-datables .btn-danger {
+    background-color: #4fd130 !important;
+    border-color: #4fd130 !important;
+}
+@media (max-width:767.98px) {
+    .theme-05 .dash-tabd ul.my-nav-tabs li:nth-child(1),
+    .theme-05 .dash-tabd ul.my-nav-tabs li:nth-child(2) {
+        background: #4fd130 !important;
+    }
+    .theme-05 .btn-filter{
+        background: #4fd130;
+    }
+}
+/* theme-05 */
