@@ -8,6 +8,7 @@ import {map, catchError, tap, timeout, timeoutWith, delay} from 'rxjs/operators'
 import * as CryptoJS from 'crypto-js';
 import {Router} from '@angular/router';
 import {ToastrService} from './toastr.service';
+import { environment } from 'src/environments/environment';
 
 declare var $, toastr;
 
@@ -69,8 +70,8 @@ export class HttpService {
     // nodeUrl =  'https://royalhub.io:8443/m/';           //live - odds
 
     // Dev URL
-    baseUrl = 'http://65.0.164.97/DevLiveLineAdmin/public/api/';    //dev
-    nodeUrl = ' http://65.0.164.97:3000/m/';                        //dev - odds
+    baseUrl =  environment.baseUrl;    //dev
+    nodeUrl = environment.nodeUrl;                        //dev - odds
 
     // nodeUrl = 'http://15.207.184.33:8180/m/';        //localhost
 

@@ -4,7 +4,9 @@
 
 export const environment = {
   production: false,
-  version: '1.1.12'
+  version: '1.1.12',
+  baseUrl: 'http://65.0.199.160/DevLiveLineAdmin/public/api/',
+  nodeUrl: ' http://65.0.199.160:3000/m/',
 };
 
 /*
