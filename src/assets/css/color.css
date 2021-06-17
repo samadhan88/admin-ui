@@ -1,6 +1,4 @@
-.login-card{
-    background: #000;
-}
+
 /*default-theme*/
 .default-theme .text-danger,
 .default-theme span.noti-number,
@@ -20,10 +18,15 @@
 }
 .default-theme #sidebar-menu>ul>li>a i,
 .default-theme span.eyes{
-    color: #ed6e6e;
+    color: #059796;
 }
 .default-theme .giris-yap-buton,
-.default-theme .giris-yap-buton:hover,
+.default-theme .giris-yap-buton:hover
+{
+    background: transparent linear-gradient(159deg, #294354 0%, #065E5E 11%, #294354 35%, #294354 100%) 0% 0% no-repeat padding-box;
+}
+
+
 .default-theme .log-bg, .log-bg:hover,
 .default-theme .dropdown-item:hover, .dropdown-item:focus,
 .default-theme ::-webkit-scrollbar-thumb,

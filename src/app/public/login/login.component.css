@@ -8,3 +8,21 @@
     bottom: 5%;
     left: 3%;
 }
+.login{
+    background-image: url('/../../assets/img/Image\ 1.png');
+    background-size: cover;
+    height: 100vh;
+    align-items: center;
+    display: grid;
+}
+
+.border{
+
+    border: 2px solid #059796;
+    border-radius: 22px;
+    margin: 179px 181px 179px 427px;
+    width: 1312px;
+    height: 722px;
+}
+
+

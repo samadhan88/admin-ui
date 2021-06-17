@@ -196,36 +196,26 @@ a:focus {
 /*    background-position: center !important;*/
 /*}*/
 
-.login-card{
-    background-size: cover;
-    height: 100vh;
-    align-items: center;
-    display: grid;
-}
+
 button.giris-yap-buton.disabled {
     cursor: not-allowed;
     opacity: 0.5;
 }
-.login-card > form {
-    /* width: 70%;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    -moz-transform: translateX(-50%) translateY(-50%);
-    -webkit-transform: translateX(-50%) translateY(-50%);
-    transform: translateX(-50%) translateY(-50%);
-    border-radius: 15px; */
-}
+
 .login-card .form-center {
-    padding: 50px 40px;
-    border: 1px solid #ffffff;
-    background: #000;
-    box-shadow: inset 0px 0px 20px #dddddda8;
-    border-radius: 10px;
+    
+    padding: 80px 40px 40px 40px;
+    border: 1px solid #059796;
+    background: transparent linear-gradient(138deg, #000000 0%, #294354 15%, #000000 28%, #131E26 100%) 0% 0% no-repeat padding-box;
+    margin-left: -246px;
+    margin-top: 92px;
+    border-radius: 22px;
+    
 }
-.login-card .form-center .group, .login-card .logo-kapsul{
+/* .login-card .form-center .group, .login-card .logo-kapsul{
+    margin-top: 88px !important;
     margin-bottom: 20px !important;
-}
+} */
 .login-card .cv-code {
     padding: 12px 4px;
 }
@@ -246,19 +236,21 @@ button.giris-yap-buton.disabled {
 }
 .logo-kapsul {
     text-align: center;
-    margin-bottom: 25px;
+    
 }
 .login-logo {
     height: auto;
     padding: 0;
-    width: 200px;
-    margin-bottom: 0;
+    width: 147px;
+    
+ 
 }
 .login-card p{
-    font-size: 14px;
+    font-size: 13px;
     text-transform: capitalize;
     color: #fff;
-    margin-top: 7px;
+    margin-top: 22px;
+    margin-bottom: 10px;
 }
 a.android-anchor, a.android-anchor:hover{
     color: #fff;
@@ -272,7 +264,7 @@ a.android-anchor img {
     padding: 2px;
 }
 /* form baÅŸlangÄ±Ã§ stiller ------------------------------- */
-input:-webkit-autofill,
+/* input:-webkit-autofill,
 input:-webkit-autofill:hover,
 input:-webkit-autofill:focus,
 textarea:-webkit-autofill,
@@ -286,22 +278,29 @@ select:-webkit-autofill:focus {
     -webkit-box-shadow: 0 0 0px 1000px #fff inset;
     transition: background-color 5000s ease-in-out 0s;
     color: #000;
-}
-.group {
+} */
+/* .group {
     position: relative;
-    margin-bottom: 20px;
+    
+    margin: 20px;
+} */
+.group button{
+    margin-top: 38px;
 }
 .group input {
     font-size: 18px;
     padding: 10px 10px 10px 10px;
     display: block;
     text-align: center;
-    width: 100%;
-    border:2px solid #fff;
+    width: 90%;
+    border:2px solid #059796;
     background: none;
     color: #fff;
     border-radius: 50px;
+    margin-top: 20px;
+    
 }
+
 .group input::placeholder{
     text-transform: capitalize;
     color: #fff;
@@ -309,6 +308,7 @@ select:-webkit-autofill:focus {
 .group input:focus {
     outline: none;
 }
+
 /* LABEL ======================================= */
 
 .group label {
@@ -430,8 +430,9 @@ input:valid ~ label {
     font-size: 18px;
     transition: 0.9s;
     box-shadow: none;
-    width: 100%;
+    width: 90%;
     border-radius: 50px;
+    align-items: center;
 }
 /* Forgot and Create */
 
@@ -497,14 +498,21 @@ input:valid ~ label {
 }
 span.eyes {
     position: absolute;
-    right: 5%;
-    top: 30%;
+    right: 15%;
+    top: 50%;
 }
 label.checkbox {
     text-transform: capitalize;
     color: #fff;
     
     font-size: 14px;
+}
+
+.login-card .row form .form-center .caution p{
+    margin-top: 50px;
+    font-size: 10px;
+    text-align: center;
+    
 }
 @media only screen and (max-width : 767px) {
     .user-box h5.red {

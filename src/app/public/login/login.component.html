@@ -6,60 +6,51 @@
         </h3>
     </div>
 </div>
+<div *ngIf="sitemode" class="login">
+<div class="border">
+<div class="login-card position-relative">
+    <div class="row">
+      
+        <form action="" id="login-form" (ngSubmit)="doLogin()" class="col-lg-2">
 
 
-<div *ngIf="sitemode" class="login-card position-relative">
-    <div class="row justify-content-center" >
-        <form action="" id="login-form" (ngSubmit)="doLogin()" class="col-lg-4">
-
-            <!-- <img class="img-fluid" src="assets/img/login-bg.jpg"> -->
             <div class="form-center">
                 <div *ngIf="systemId != undefined" class="col-lg-12 logo-kapsul">
                     <img class="login-logo" src="assets/img/logo.png?v=1200200" alt="Logo" />
                     <p>welcome, please login to your account</p>
                 </div>
-                <div class="group">
-                    <input class="input100" type="text" placeholder="enter username here" name="username"
+                <div class="group d-flex justify-content-center">
+                    <input class="input100" type="text" placeholder="Your Username" name="username"
                         [(ngModel)]="model.username" required #email="ngModel" autocomplete="off">
-                    <!--                <span class="bar"></span>-->
-                    <!--                <label>-->
-                    <!--                    <i class="fa fa-user"></i>-->
-                    <!--                    <span class="span-input">Username</span>-->
-                    <!--                </label>-->
+
                 </div>
-                <div class="group">
-                    <input class="input101" type="{{passType}}" placeholder="enter password here" name="pass"
+                <div class="group d-flex justify-content-center input-group">
+                    <input class="input101" type="{{passType}}" placeholder="Your Password" name="pass"
                         [(ngModel)]="model.password" required #password="ngModel" autocomplete="off">
-                    <span class="highlight"></span>
-                    <!--                <span class="bar"></span>-->
-                    <!--                <label>-->
-                    <!--                    <i class="fa fa-lock"></i>-->
-                    <!--                    <span class="span-input">Password</span>-->
-                    <!--                </label>-->
-                    <span class="eyes">
-                        <i *ngIf="passType != 'password'" (click)="passType = 'password'" class="fa fa-eye"></i>
-                        <i *ngIf="passType == 'password'" (click)="passType = 'text'" class="fa fa-eye-slash"></i>
-                    </span>
+                        <span class="highlight"></span>
+                        <!--                <span class="bar"></span>-->
+                        <!--                <label>-->
+                        <!--                    <i class="fa fa-lock"></i>-->
+                        <!--                    <span class="span-input">Password</span>-->
+                        <!--                </label>-->
+                        <span class="eyes">
+                            <i *ngIf="passType != 'password'" (click)="passType = 'password'" class="fa fa-eye"></i>
+                            <i *ngIf="passType == 'password'" (click)="passType = 'text'" class="fa fa-eye-slash"></i>
+                        </span>
                 </div>
-                <!--<div class="group row align-items-center code-verify mx-0">
-                    <input [(ngModel)]="model.recaptcha" autocomplete="off" class="input100 col-8" name="recaptcha"
-                        placeholder="Enter code" type="text" required #recaptcha="ngModel">
-                    <div class="col-4 bg-light">
-                        <div class="cv-code">
-                            <span><b>{{captcha}}</b></span>
-                            <i (click)="reloadCaptch(captcha)"class="fa fa-refresh"></i>
-                        </div>
-                    </div>
+                <div class="group d-flex justify-content-center">
+                    <button *ngIf="!disableLogin" class="giris-yap-buton ">Login</button>
+                    <button *ngIf="disableLogin" class="giris-yap-buton disabled" disabled>Loading...</button>
+
                 </div>
-                <div class="group">
-                    <div #recaptcha></div>
-                </div>-->
-                <button *ngIf="!disableLogin" class="giris-yap-buton">Login</button>
-                <button *ngIf="disableLogin" class="giris-yap-buton disabled" disabled>Loading...</button>
-                <p>all right reserved</p>
+                <div class="caution">
+                    <p>All rights reserved by FancyBet. Underage gambling is an offence.</p>
+                </div>
             </div>
 
         </form>
+
+
         <form style="display: none;" action="" id="change-pass-form" (ngSubmit)="dochangepass()" class="col-lg-4">
             <div class="form-center">
                 <div class="col-lg-12 logo-kapsul">
@@ -82,7 +73,7 @@
                 </div>
                 <div class="group">
                     <input class="input101" type="{{passType2}}" name="pass" [(ngModel)]="model.password2" required
-                        #password="ngModel" autocomplete="off" placeholder="Enter confirm password"> 
+                        #password="ngModel" autocomplete="off" placeholder="Enter confirm password">
                     <!-- <span class="highlight"></span> -->
                     <!-- <span class="bar"></span> -->
                     <!-- <label class="ml-2">
@@ -98,9 +89,11 @@
             </div>
         </form>
 
-        <a class="android-anchor" #apklink>
-            <img class="mr-1" src="assets/img/androidapp.png" alt="APK Download"/>
-        </a>
-       
+        <!-- <a class="android-anchor" #apklink>
+            <img class="mr-1" src="assets/img/androidapp.png" alt="APK Download" />
+        </a> -->
+
     </div>
+</div>
+</div>
 </div>
