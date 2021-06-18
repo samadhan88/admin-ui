@@ -39,7 +39,7 @@
 .default-theme ::-webkit-scrollbar-thumb,
 .default-theme .ctm-datables .dataTables_wrapper .page-item.active .page-link,
 
-.default-theme .dash-div .row div span.dash-bets,
+/* .default-theme .dash-div .row div span.dash-bets, */
 .default-theme .badge-danger,
 .default-theme a.logout-menu,
 .default-theme ul.my-nav-tabs li a.nav-link,
@@ -52,7 +52,7 @@
 .default-theme .dash-tabd::-webkit-scrollbar-thumb,
 .default-theme .ctm-datables td.sm-buttons a:hover,
 .default-theme .ctm-datables .dataTable a.btn:hover,
-.default-theme  #sidebar-menu>ul>li>a:hover,
+/* .default-theme  #sidebar-menu>ul>li>a:hover, */
 .default-theme .btn-success-book{
     background-color: #ed6e6e  !important;
 }
