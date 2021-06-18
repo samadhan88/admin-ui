@@ -1,0 +1,38 @@
+.balance-details{
+        
+    height: 50px;
+    /* margin: 0px 15px; */
+    color: #FFFFFF;
+}
+.btn-left{
+    
+width: 100px;
+border-radius: 25px 0px 0px 25px;
+background: #294354 0% 0% no-repeat padding-box;
+    border-radius: 25px 0px 0px 25px;
+    color: #FFFFFF;
+    border-style: none;
+    margin-left: 15px;
+    margin-right: 5px;
+}
+.btn-right{
+   
+    width: 100px;
+height: 50px;
+background: #059796 0% 0% no-repeat padding-box;
+border-radius: 0px 25px 25px 0px;
+color: #FFFFFF;
+border-style: none;
+}
+
+.setting-btn{
+    
+    border-bottom: 1px solid #294354;
+   cursor: pointer;
+    margin: 200px 20px 20px 20px;
+
+}
+
+.logout-all{
+    cursor: pointer;
+}

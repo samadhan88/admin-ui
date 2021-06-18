@@ -18,12 +18,12 @@
         <i class="mdi mdi-menu"></i>
       </button>
     </li>
-    <li *ngIf="userData?.role !== 'SV'" class="dropdown notification-list d-flex px-2">
+    <li *ngIf="userData?.role !== 'SV'" class="dropdown float-right notification-list d-flex px-2">
       <a class="nav-link top-searchbar d-sm-block d-none">
         <div class="input-group">
-          <input type="text" class="form-control user-search-val" placeholder="Search By Username">
+          <input type="text" class="form-control user-search-val" placeholder="Search Username | Min 2 Char">
           <div class="input-group-prepend">
-            <button class="btn" type="button" (click)="submitForm()"><i class="mdi mdi-search-web"></i></button>
+            <button class="btn" type="button" (click)="submitForm()"><i class="fa fa-search" style="color: #6C829A;"></i></button>
           </div>
         </div>
       </a>
@@ -40,16 +40,16 @@
           <i class="fa fa-refresh fa-spin"></i>
         </a>
       </div> -->
-      <div class="de-box">
+      <!-- <div class="de-box">
         <a *ngIf="userData?.role !== 'SV'" class="nav-link right-bar-toggle balance d-inline" alt="balance">
           <span>Balance</span>
           <h6><i class="mdi mdi-currency-inr noti-icon"></i><small *ngIf="userBalance">{{userBalance.balance | number}}</small></h6>
         </a>
-        <a *ngIf="userData?.role !== 'SV'" class="nav-link right-bar-toggle balance d-inline" alt="pl_balance"><!-- claa name(pro-loss) for loss -->
+        <a *ngIf="userData?.role !== 'SV'" class="nav-link right-bar-toggle balance d-inline" alt="pl_balance">
           <span>P/L</span>
           <h6><i class="mdi mdi-currency-inr noti-icon"></i><small *ngIf="userBalance">{{userBalance.pl_balance | number}}</small></h6>
         </a>
-      </div>
+      </div> -->
     </li>
 <!--    <li *ngIf="userData?.role !== 'SV' && userData?.w_pl_balance !== undefined" class="dropdown notification-list">-->
 <!--      <a href="" class="nav-link right-bar-toggle balance" alt="LOGOUT">&lt;!&ndash; claa name(pro-loss) for loss &ndash;&gt;-->

@@ -6,9 +6,9 @@ body, h1, h2, h3, h4, h5, em, b, p, a {
 a:focus, button:focus, b:focus, h2:focus, div:focus, p:focus{
     outline: none !important;
 }
-.btn{
+/* .btn{
     border-radius: 5px !important;
-}
+} */
 .d-content{
     display: contents;
 }
@@ -1191,6 +1191,21 @@ ul.my-nav-tabs li a.nav-link img{
 }
 .nav-bordered a.active {
     border-bottom: none !important;
+}
+.all-dash-tabs .dash-col-3{
+    background: transparent linear-gradient(270deg, #000E1E 0%, #000C19 13%, #294354 100%) 0% 0% no-repeat padding-box;
+    border-radius: 16px 0px 0px 16px;
+    height: 117px;
+    
+}
+.all-dash-tabs .dash-col-3:hover{
+    background: transparent linear-gradient(270deg, #000E1E 0%, #000C19 13%, #059796 100%) 0% 0% no-repeat padding-box;
+}
+.all-dash-tabs .dash-col-3 p{
+    color: #ffffff !important;
+    margin-top: 40px;
+    font-size: 28px;
+
 }
 .all-dash-tabs .dash-col-3 .text-muted{
     color: #ffffff !important;
@@ -2725,29 +2740,30 @@ ul.nav-second-level {
     margin-left: 240px;
     overflow: hidden;
     padding: 0 15px 60px 15px;
-    min-height: 80vh;
-    margin-top: 80px;
+    min-height: 90vh;
+    margin-top: 70px;
 }
 .left-side-menu {
     width: 240px;
     bottom: 0;
-    padding: 15px 0;
+    padding: 15px 0px;
     position: fixed;
     -webkit-transition: all .2s ease-out;
     transition: all .2s ease-out;
     top: 70px;
     -webkit-box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
     box-shadow:rgb(193 193 193 / 30%) 2px 2px 10px, rgb(255 255 255 / 8%) -1px 0px 4px;
-    background-color: #333;
+    background-color: #000;
+    overflow-y: scroll;
 }
 
 #sidebar-menu>ul>li>a {
     display: block;
-    padding: 13px 20px;
+    padding: 21px 20px;
     position: relative;
     transition: all .4s;
     font-size: 13px;
-    border-bottom: 1px solid #adadad;
+    height: 62px;
     font-weight: 500;
     text-transform: uppercase;
     color: white !important;
@@ -3239,25 +3255,27 @@ ul.nav-second-level {
 
 .top-searchbar{
     margin-top: 18px;
+    border: 1px solid #059796;
+    border-radius: 24px;
 }
 .top-searchbar input{
     background: none;
-    color: #000;
+    color:#6C829A;
     border:none;
     font-size: 14px;
     box-shadow: none;
     border-radius: 25px;
 }
 .top-searchbar input:focus{
-    color: #000;
+    color: #6C829A;
 }
 .top-searchbar .input-group, .top-searchbar .input-group:focus{
     border: none;
-    background:#fff !important;
+    background:transparent;
     border-radius: 25px;
 }
 .top-searchbar .input-group .input-group-prepend{
-    background:#333 !important;
+    background:transparent;
     text-transform: uppercase;
     border-top-right-radius: 25px;
     border-bottom-right-radius: 25px;
@@ -3477,7 +3495,8 @@ span.pro-user-name {
     color: #ced4da
 }
 .marquee-bg{
-    background-image: #041528;
+    background-image: #000E1E;
+    margin-top: 20px;
 }
 /* .marquee-bg marquee::before{
     content: '';
@@ -3503,7 +3522,7 @@ span.pro-user-name {
     font-size: 14px;
     text-transform: uppercase;
     vertical-align: middle;
-    background: #333333;
+    background: #000E1E;
 }
 .marquee-bg .btn-cmtry{
     float: right;
@@ -3515,7 +3534,7 @@ span.pro-user-name {
     display:none;
 }
 .marquee-bg .btn-cmtry i{
-    transform: scaleX(-1);
+    
     color: #fff;
 }
 .page-title {

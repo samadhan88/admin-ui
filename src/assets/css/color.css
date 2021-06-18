@@ -2,7 +2,7 @@
 /*default-theme*/
 .default-theme .text-danger,
 .default-theme span.noti-number,
-.default-theme .dash-col-3 .bg-card:hover p,
+/* .default-theme .dash-col-3 .bg-card:hover p, */
 .default-theme .login-card .code-verify i,
 .default-theme #ScoreBOARD span.t-score,
 .default-theme #ScoreBOARD span.t-score em,
@@ -25,13 +25,20 @@
 {
     background: transparent linear-gradient(159deg, #294354 0%, #065E5E 11%, #294354 35%, #294354 100%) 0% 0% no-repeat padding-box;
 }
+.default-theme .back-change,
+.default-theme  .navbar-custom{
+    background: #000E1E;
+}
 
+.default-theme  #sidebar-menu>ul>li>a:hover{
+    background: transparent linear-gradient(90deg, #294354 0%, #000C19 100%) 0% 0% no-repeat padding-box;
+}
 
 .default-theme .log-bg, .log-bg:hover,
 .default-theme .dropdown-item:hover, .dropdown-item:focus,
 .default-theme ::-webkit-scrollbar-thumb,
 .default-theme .ctm-datables .dataTables_wrapper .page-item.active .page-link,
-.default-theme  .navbar-custom,
+
 .default-theme .dash-div .row div span.dash-bets,
 .default-theme .badge-danger,
 .default-theme a.logout-menu,
@@ -61,10 +68,10 @@
 .default-theme .btn-blue,
 .default-theme .btn-blue:hover,
 .default-theme .btn-dark,
-.default-theme .btn-secondary,
+/* .default-theme .btn-secondary, */
 .default-theme .btn-success,
 .default-theme .btn-dark:hover,
-.default-theme .btn-secondary:hover,
+/* .default-theme .btn-secondary:hover, */
 .default-theme .btn-success:hover,
 .default-theme .col-5 .btn-danger,
 .default-theme .bg-white.ctm-datables .btn-danger {

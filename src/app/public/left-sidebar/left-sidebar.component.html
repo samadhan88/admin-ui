@@ -3,15 +3,7 @@
 
     <div class="slimscroll-menu">
 
-        <!-- User box -->
-        <div class="user-box text-center" *ngIf="user?.role === 'ADMIN'">
-            <div class="checkbox checkbox-primary mb-2">
-                <h5 class="red mb-1">Online Client</h5>
-                <button (click)="allUserLogout()" type="button" class="btn log-bg btn-rounded waves-effect waves-light">
-                    <span class="btn-label">{{onLineClient}}</span> Logout All
-                </button>
-            </div>
-        </div>
+    
 
         <!--- Sidemenu -->
         <div id="sidebar-menu">
@@ -35,12 +27,27 @@
                     </li>
                   </ul>
                 </li>
-<!--                  <li *ngIf="user.auth_id === 1">-->
-<!--                      <a routerLink="/users/manage-system" >-->
-<!--                          <img class="img-fluid" src="assets/img/icons/super-master.png" alt="icons">Manage System</a>-->
-<!--                  </li>-->
-              </ul>
 
+              </ul>
+             
+              <div class="btn-group balance-details my-2" role="group" aria-label="Basic example">
+                <button type="button" class="btn btn-secondary btn-left">balance <br> 84,748  </button>
+               
+                <button type="button" class="btn btn-right btn-secondary">P/L <br> 56,012 </button>
+              </div>
+            <div class="setting-btn">
+                <img src="../../../assets/img/setting.png" alt="setting btn" role="button" class="my-3">
+            </div>
+
+            <div class="user-box text-center" *ngIf="user?.role === 'ADMIN'">
+                <div class="checkbox checkbox-primary mb-2">
+                    <h5 class="red mb-1">Online Client : {{onLineClient}} </h5>
+                   
+                    <img (click)="allUserLogout()" src="../../../assets/img/logoutall.png" alt="logout all button" role="button" class="logout-all my-2">
+                </div>
+            </div>
+
+            <!-- User box -->
             <a class="nav-link top-searchbar d-sm-none d-block" *ngIf="user?.role !== 'SV'">
                 <div class="input-group">
                     <input type="text" class="form-control user-search-val2" placeholder="Search By Username">
