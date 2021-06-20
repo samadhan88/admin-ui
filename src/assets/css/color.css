@@ -25,11 +25,13 @@
 {
     background: transparent linear-gradient(159deg, #294354 0%, #065E5E 11%, #294354 35%, #294354 100%) 0% 0% no-repeat padding-box;
 }
-.default-theme .back-change,
-.default-theme  .navbar-custom{
+.default-theme .back-change
+{
     background: #000E1E;
 }
-
+.default-theme  .navbar-custom{
+    background: #000;
+}
 .default-theme  #sidebar-menu>ul>li>a:hover{
     background: transparent linear-gradient(90deg, #294354 0%, #000C19 100%) 0% 0% no-repeat padding-box;
 }

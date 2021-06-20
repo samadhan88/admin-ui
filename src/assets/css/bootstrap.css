@@ -1633,22 +1633,23 @@ pre code {
   margin-bottom: 1.5rem;
   color: #6c757d;
 }
-
+/* 
 .table th,
 .table td {
   padding: 0.85rem;
   vertical-align: top;
   border-top: 1px solid #dee2e6;
-}
+} */
 
 .table thead th {
   vertical-align: bottom;
-  border-bottom: 2px solid #dee2e6;
+  border-bottom: 2px solid #294354;
+  
 }
 
-.table tbody + tbody {
+/* .table tbody + tbody {
   border-top: 2px solid #dee2e6;
-}
+} */
 
 .table-sm th,
 .table-sm td {
