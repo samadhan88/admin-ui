@@ -1100,7 +1100,8 @@ a.balance:hover{
 }
 .dash-div .bg-danger{
     padding: 10px;
-    border-bottom: none;
+    /* border-bottom: none; */
+    border-bottom: 1px solid #041528 !important;
     background:#112337!important;
 }
 .dash-tabd ul.my-nav-tabs li:nth-child(2) .desk-dash {
@@ -1313,7 +1314,7 @@ ul.dash-ul li {
 }
 
 .dash-div .row{
-    border-bottom: 1px solid #041528 !important;
+    border-bottom: none;
     position: relative;
     cursor: pointer;
 }
@@ -3275,6 +3276,7 @@ ul.nav-second-level {
 }
 .top-searchbar input:focus{
     color: #6C829A;
+    background:transparent;
 }
 .top-searchbar .input-group, .top-searchbar .input-group:focus{
     border: none;
