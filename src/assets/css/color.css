@@ -16,6 +16,8 @@
 .default-theme ul.my-nav-tabs li a.nav-item.nav-link:hover {
     color:red !important;
 }
+
+
 .default-theme #sidebar-menu>ul>li>a i,
 .default-theme span.eyes{
     color: #059796;
@@ -63,23 +65,25 @@
 .default-theme .accordion .card-anchor:after{
     color: #fff !important;
 }
-.default-theme .jd-cr-bg .col-5:nth-child(1){background: #ab1612;}
+/* .default-theme .btn-secondary:hover, */
+/* .default-theme .btn-secondary, */
+/* .default-theme .jd-cr-bg .col-5:nth-child(1){background: #ab1612;}
 .default-theme .jd-cr-bg .col-5:nth-child(2){background: #790a06;}
 .default-theme .jd-cr-bg .col-5:nth-child(3){background: #ab1612;}
 .default-theme .jd-cr-bg .col-5:nth-child(4){background: #790a06;}
 .default-theme .btn-blue,
 .default-theme .btn-blue:hover,
 .default-theme .btn-dark,
-/* .default-theme .btn-secondary, */
+
 .default-theme .btn-success,
 .default-theme .btn-dark:hover,
-/* .default-theme .btn-secondary:hover, */
+
 .default-theme .btn-success:hover,
 .default-theme .col-5 .btn-danger,
 .default-theme .bg-white.ctm-datables .btn-danger {
     background-color: #ed6e6e !important;
     border-color: #ed6e6e !important;
-}
+} */
 @media (max-width:767.98px) {
     .default-theme .dash-tabd ul.my-nav-tabs li:nth-child(1),
     .default-theme .dash-tabd ul.my-nav-tabs li:nth-child(2) {

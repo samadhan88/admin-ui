@@ -11444,7 +11444,7 @@ a.text-blue:focus {
 .btn-xs {
   padding: 0.2rem 0.6rem;
   font-size: 0.75rem;
-  border-radius: 0.15rem;
+  border-radius: 0;
 }
 
 .card {

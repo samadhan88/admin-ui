@@ -1701,7 +1701,7 @@ button.odd-btn p small { display: block; }
     font-size: 16px;
     text-align: left;
     text-transform: capitalize;
-    color: #000;
+    color: #fff;
     padding: 6px;
     vertical-align: middle;
     font-weight: 500;
@@ -1726,7 +1726,7 @@ button.odd-btn p small { display: block; }
     width: 100% !important;
 }
 .settlement-minus, .settlement-plus{
-    background: #f2f2f2;
+    background: #112337;
 }
 .settlement-minus h2.bg-danger, .settlement-minus tr.bg-danger {
     background: red !important;
@@ -1858,7 +1858,7 @@ p.super-master:focus, p.master:focus, p.client:focus{
     font-weight: 900;
 }
 .settlement-plus table tr th, .settlement-minus table tr th{color: #fff !important; border: none; text-align: left;}
-.settlement-plus table tfoot tr{background: #30ad411f;}
+.settlement-plus table tfoot tr{background: #112337;}
 .settlement-plus table tfoot tr td{
     color: #000;
     font-weight: 800;
@@ -1867,7 +1867,7 @@ p.super-master:focus, p.master:focus, p.client:focus{
     border: none;
 }
 
-.settlement-minus table tfoot tr{background: #f8e6e6;}
+.settlement-minus table tfoot tr{background: #112337;}
 .settlement-minus table tfoot tr td{
     color: #000;
     font-weight: 700;
@@ -1877,7 +1877,7 @@ p.super-master:focus, p.master:focus, p.client:focus{
 }
 
 .settlement-plus .dataTables_filter label, .settlement-minus .dataTables_filter label{
-    color: #000;
+    color: #fff;
     font-weight: 700 !important;
     text-transform: uppercase;
 }
@@ -1886,11 +1886,13 @@ p.super-master:focus, p.master:focus, p.client:focus{
 }
 .settlement-plus .dataTables_filter input, .settlement-minus .dataTables_filter input {
     border-radius: 0;
-    background: #ffffff !important;
-    color: #000;
+    
+    color: #fff;
     font-weight: 600;
     letter-spacing: 1px;
-    border: 1px solid #c7c7c7;
+    
+    border-radius: 24px;
+    background: #020B16 0% 0% no-repeat padding-box;
 }
 .settlement-minus {
     border-color: red !important;
