@@ -2028,11 +2028,11 @@ pre code {
   font-size: 0.875rem;
   font-weight: 400;
   line-height: 1.5;
-  color: #6c757d;
-  background-color: #fff;
+  color: #FFFFFF;
+  background-color: transparent;
   background-clip: padding-box;
-  border: 1px solid #ced4da;
-  border-radius: 0.2rem;
+  border: 1px solid #3B4358;
+  
   transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
 }
 
@@ -2048,9 +2048,9 @@ pre code {
 }
 
 .form-control:focus {
-  color: #495057;
-  background-color: #fff;
-  border-color: #b1bbc4;
+  color: #FFFFFF;
+  background-color: transparent;
+  border-color: #3B4358;
   outline: 0;
   box-shadow: none;
 }
@@ -2138,7 +2138,7 @@ select.form-control:focus::-ms-value {
   padding: 0.28rem 0.8rem;
   font-size: 0.875rem;
   line-height: 1.5;
-  border-radius: 0.2rem;
+ 
 }
 
 .form-control-lg {
@@ -2803,14 +2803,14 @@ fieldset:disabled a.btn {
 
 .btn-danger {
   color: #fff;
-  background-color: #f1556c;
-  border-color: #f1556c;
+  background-color: transparent;
+  border-color: #fff;
 }
 
 .btn-danger:hover {
   color: #fff;
-  background-color: #ee324d;
-  border-color: #ed2643;
+  background-color: transparent;
+  border-color: #fff;
 }
 
 .btn-danger:focus,
@@ -2821,16 +2821,16 @@ fieldset:disabled a.btn {
 .btn-danger.disabled,
 .btn-danger:disabled {
   color: #fff;
-  background-color: #f1556c;
-  border-color: #f1556c;
+  background-color: transparent;
+  border-color: #fff;
 }
 
 .btn-danger:not(:disabled):not(.disabled):active,
 .btn-danger:not(:disabled):not(.disabled).active,
 .show > .btn-danger.dropdown-toggle {
   color: #fff;
-  background-color: #ed2643;
-  border-color: #ec1a39;
+  background-color: transparent;
+  border-color: #fff;
 }
 
 .btn-danger:not(:disabled):not(.disabled):active:focus,
@@ -4093,11 +4093,11 @@ input[type=button].btn-block {
   font-size: 0.875rem;
   font-weight: 400;
   line-height: 1.5;
-  color: #495057;
+  color: #FFFFFF;
   vertical-align: middle;
   background: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'%3e%3cpath fill='%23343a40' d='M2 0L0 2h4zm0 5L0 3h4z'/%3e%3c/svg%3e") no-repeat right 0.75rem center/8px 10px;
-  background-color: #fff;
-  border: 1px solid #ced4da;
+  background-color: transparent;
+  border: 1px solid #3B4358;
   border-radius: 0.25rem;
   -webkit-appearance: none;
      -moz-appearance: none;
