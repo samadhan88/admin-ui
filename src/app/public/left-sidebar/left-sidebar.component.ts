@@ -20,11 +20,14 @@ export class LeftSidebarComponent implements OnInit, AfterViewInit {
   cUserData: any;
   searchUserData: any;
   searchUserError = false;
+  userData: any;
 
   // tslint:disable-next-line:max-line-length
   constructor(
       private service: MenuService,
       private service2: DashboardService,
+      
+     
       private service3: ActionService ) {
     const auth = new AuthIdentityService();
 
@@ -177,6 +180,9 @@ export class LeftSidebarComponent implements OnInit, AfterViewInit {
       this.submitForm();
     }
   }
+
+ 
+
 
 }
 
