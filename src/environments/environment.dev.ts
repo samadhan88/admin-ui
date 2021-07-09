@@ -3,7 +3,7 @@
 // The list of file replacements can be found in `angular.json`.
 
 export const environment = {
-  production: true,
+  production: false,
   version: '1.1.12',
   baseUrl: 'http://65.0.199.160/DevLiveLineAdmin/public/api/',
   nodeUrl: ' http://65.0.199.160:3000/m/',
