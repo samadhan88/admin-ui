@@ -145,6 +145,7 @@ body {
     overflow-x: hidden;
     background:#fff !important;
     background-color:#fff !important;
+    display: grid;
 }
 button:focus, a:focus, div:focus, span:focus{
     outline: none !important;
@@ -533,9 +534,10 @@ label.checkbox {
         left: 0;
     }
     .login-card .form-center{
-        margin: 0 12px;
+        margin: 0 1px;
         padding: 25px 15px;
     }
+    
 }
 /*login*/
 body.sidebar-enable {
@@ -2715,7 +2717,7 @@ ul.nav-second-level {
 }
 .nav-second-level li a,
 .nav-thrid-level li a {
-    color: #fff;
+    color: #000;
     text-transform: capitalize;
     display: block;
     padding: 13px 25px;
@@ -3584,6 +3586,8 @@ span.pro-user-name {
     }
     .navbar-custom .button-menu-mobile{
         display:block;
+        margin: 0px 30px;
+        color: #059796;
     }
     .page-title-box .page-title {
         display: block;
@@ -3658,7 +3662,8 @@ span.pro-user-name {
 
 @media (max-width:767.98px) {
     .left-side-menu {
-        background: linear-gradient( rgb(0 0 0 / 83%) 100%, rgb(255 255 255)100%),url(/assets/img/sidebar-menu.png);
+        /* background: linear-gradient( rgb(0 0 0 / 83%) 100%, rgb(255 255 255)100%),url(/assets/img/sidebar-menu.png); */
+        background: #000;
         background-position: center;
         background-size: cover;
     }

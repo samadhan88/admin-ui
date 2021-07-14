@@ -171,7 +171,7 @@
             <div class="row mx-0 align-items-center text-center">
 
           
-              <div (click)="isActiveTabs = 'market';" (click)="getDataList( 'market' )" class="col-md-4 col-6 dash-col-3">
+              <div (click)="isActiveTabs = 'market';" (click)="getDataList( 'market' )" class="col-md-4 col-11 dash-col-3">
                 <a >
                   <div class="widget-rounded-circle bg-card">
                    <p > My Market </p>
@@ -180,7 +180,7 @@
                 </a>
               </div>
 
-              <div *ngFor="let item of dataList" class="col-md-4 col-6 dash-col-3" (click)="isActiveTabs = item.slug;" (click)="getDataList( item.slug )">
+              <div *ngFor="let item of dataList" class="col-md-4 col-11 dash-col-3 text-capitalize" (click)="isActiveTabs = item.slug;" (click)="getDataList( item.slug )">
                 <a >
                   <div class="widget-rounded-circle bg-card">
                     <!-- <img class="img-fluid" [src]="item.image" alt=""> -->
