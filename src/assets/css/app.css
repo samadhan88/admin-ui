@@ -1142,7 +1142,7 @@ a.balance:hover{
 }
 .dash-back-btn{
     font-size: 15px !important;
-    background: #041528 !important;
+    background: #059796 !important;
     color: #fff;
     margin-bottom: 0;
     font-weight: 500 !important;
@@ -1512,7 +1512,14 @@ button.d-red-area:hover{
 .btn-dark-book:hover, .btn-success-book:hover{
     color: #fff !important;
 }
-.game-detail-acc .gda-div .card-header{padding: 0.6rem; background: #333333 !important;}
+.game-detail-acc .gda-div .card-header{
+    padding: 0.6rem;
+     /* background: #112337 !important; */
+     /* background: transparent linear-gradient(270deg, #000E1E 0%, #000C19 13%, #294354 100%) 0% 0% no-repeat padding-box; */
+     background: #059796;
+     border-bottom: 1px solid #103761;
+
+}
 .game-detail-acc .gda-div .card-header small{color:#fff !important;}
 .game-detail-acc .gda-div{border-bottom:1px solid #fff;}
 .game-detail-acc .gda-div:last-child{border:none;}
@@ -1524,7 +1531,7 @@ button.d-red-area:hover{
 }
 .game-detail-acc p.gd-event-title {
     text-transform: capitalize;
-    color: #000;
+    color: #ffff;
     font-weight: 600;
     line-height: 1.2;
     margin-bottom: 5px !important;
@@ -1673,7 +1680,7 @@ button.odd-btn p small { display: block; }
     padding: 1rem;
 }
 .game-detail-acc .card-body .row {
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid #fff;
     padding: 5px 0;
     cursor: pointer;
 }
@@ -2479,8 +2486,32 @@ a.logout-menu:hover{
     }
     button.d-red-area, button.d-blue-area {
         font-size: 10px;
-        width: 16%;
+        width: 12%;
         padding: inherit;
+    }
+    button.d-blue-area{
+        background: #53A0E9;
+        border: none;
+        color: #fff;
+        width: 49px;
+        margin: 0px 1px 0px 7px;
+       height: 30px;
+        font-size: 11px;
+        border-radius: 0;
+        font-weight: 700;
+        /* margin: 0 1px; */
+    }
+   
+    button.d-red-area{
+        background: #FFA5A5;
+        border: none;
+        color: #fff;
+        width: 49px;
+        height: 30px;
+        font-size: 11px;
+        border-radius: 0px;
+        font-weight: 700;
+        margin: 0 2px;
     }
     .all-dash-tabs{
         padding: 0;
@@ -2757,7 +2788,7 @@ ul.nav-second-level {
 .left-side-menu {
     width: 240px;
     bottom: 0;
-    padding: 15px 0px;
+    padding: 0px 0px;
     position: fixed;
     -webkit-transition: all .2s ease-out;
     transition: all .2s ease-out;

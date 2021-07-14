@@ -623,7 +623,7 @@ pre code {
 }
 
 .container-fluid {
-  width: 100%;
+  width: 96%;
   padding-right: 12px;
   padding-left: 12px;
   margin-right: auto;
@@ -4876,10 +4876,11 @@ input[type=button].btn-block {
   flex-direction: column;
   min-width: 0;
   word-wrap: break-word;
-  background-color: #fff;
+  background-color: #112337;
   background-clip: border-box;
   border: 0 solid #f7f7f7;
   border-radius: 0.25rem;
+  
 }
 
 .card > hr {
@@ -7025,7 +7026,7 @@ button.bg-danger:focus {
 }
 
 .bg-light {
-  background-color: #f1f5f7 !important;
+  background-color: #f1f5f7!important;
 }
 
 a.bg-light:hover,
@@ -10788,7 +10789,7 @@ a.text-light:focus {
 }
 
 .text-dark {
-  color: #323a46 !important;
+  color: #fff !important;
 }
 
 a.text-dark:hover,
@@ -11430,7 +11431,7 @@ a.text-blue:focus {
 
 .btn-label {
   margin: -0.55rem 0.9rem -0.55rem -0.9rem;
-  padding: 0.6rem 0.9rem;
+  padding: 0.4rem 0.6rem;
   background-color: rgba(50, 58, 70, 0.1);
 }
 

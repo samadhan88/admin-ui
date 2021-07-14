@@ -255,7 +255,7 @@
                   [ngClass]="{'btn-success-unblock': !item?.isBlock,'btn-danger-block': item?.isBlock}" class="btn pr-0"
                   id="DashButtonGame">
                   <span (click)="doSportBlock(item?.sportId,item?.isBlock)" class="btn-label mr-0">
-                    <i class="mdi" [ngClass]="{'mdi-check-all': !item?.isBlock,'mdi-block-helper': item?.isBlock}"></i>
+                    <i class="mdi" [ngClass]="{'mdi-minus': !item?.isBlock,'mdi-block-helper': item?.isBlock}"></i>
                   </span>
                 </button>
                 <b class="text-light ml-2 text-uppercase font-weight-bold">{{item.name}}</b>
@@ -270,7 +270,7 @@
                         [ngClass]="{'btn-success-unblock': !event?.isBlock,'btn-danger-block': event?.isBlock}"
                         type="button" class="btn p-1 lh-08" id="DashButtonGame">
                         <i class="mdi"
-                          [ngClass]="{'mdi-check-all': !event?.isBlock,'mdi-block-helper': event?.isBlock}"></i>
+                          [ngClass]="{'mdi-minus': !event?.isBlock,'mdi-block-helper': event?.isBlock}"></i>
                       </button>
                       <button title="Setting"
                         *ngIf="cUserData?.role === 'ADMIN' && (item.slug != 'live-games' && item.slug != 'live-games2' && item.slug != 'election' && item.slug != 'casino')"
