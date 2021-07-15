@@ -50,7 +50,7 @@
           <td><strong>{{item.expose}}</strong></td>
           <td><strong>{{item.balance}}</strong></td>
           <td>{{item.remark}}</td>
-          <td *ngIf="user?.role != 'SA'" class="sm-buttons" nowrap="nowrap">
+          <!-- <td *ngIf="user?.role != 'SA'" class="sm-buttons" nowrap="nowrap">
             <div>
               <a (click)="doStatusUpdate(item.id, 1)" class="btn btn-xs text-light border-0 bg-{{item.isBlock.class1}}" title="{{item.isBlock.text}}">
                 <i class="mdi {{item.isBlock.class2}}"></i>
@@ -77,7 +77,53 @@
               <a routerLink="/reports/teenpatti-profit-loss/99/{{item.id}}" class="btn btn-xs btn-3pl" title="Exchange Game Profit Loss" target="_blank">EG</a>
               <a routerLink="/reports/account-statement/{{item.id}}" class="btn btn-xs btn-as" title="Account Statement" target="_blank">AS</a>
             </div>
-          </td>
+          </td> -->
+
+          <td *ngIf="user?.role != 'SA'" align="center" >
+            <div class="btn-group dropleft ">
+              <button type="button" class="btn dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                Action
+              </button> 
+             
+                <div class="dropdown-menu " style="height: 100%; " aria-labelledby="dropdownMenuButton">
+                  <a (click)="doStatusUpdate(item.id, 1)" class="dropdown-item" title="{{item.isBlock.text}}">
+                   {{item.isBlock.class2}}
+                  </a>
+                  <a (click)="doStatusUpdate(item.id, 2)" class="dropdown-item" title="{{item.isLock.text}}">
+                   {{item.isLock.class2}}
+                  </a>
+                  <a routerLink="/current-bets/{{item.id}}" class="dropdown-item" title="Bet History">
+                   time
+                  </a>
+                  <a routerLink="/users/client/setting/{{item.id}}" class="dropdown-item" title="Setting">
+                    setting
+                  </a>
+                  <a (click)="doStatusDelete(item.id)" class="dropdown-item"xx title="Delete">
+                    delete
+                  </a>
+
+                    <a class="dropdown-item" routerLink="/users/action/withdrawal/{{item.id}}" >withdrawal</a>
+                    <a class="dropdown-item" routerLink="/users/action/deposit/{{item.id}}">deposit</a>
+                    <a class="dropdown-item" routerLink="/users/action/reset-password/{{item.id}}">reset-password</a>
+                    <a class="dropdown-item" routerLink="/reports/chip-history/{{item.id}}">chip-history</a>
+                    <a class="dropdown-item" routerLink="/reports/profit-loss/{{item.id}}">profit-loss</a>
+                    <a class="dropdown-item" routerLink="/reports/casino-profit-loss/{{item.id}}">casino-profit-loss</a>
+                    <a class="dropdown-item" routerLink="/reports/teenpatti-profit-loss/999/{{item.id}}">Indian casino Profit Loss</a>
+                    <a class="dropdown-item" routerLink="/reports/teenpatti-profit-loss/99/{{item.id}}">Exchange Game Profit Loss</a>
+                    <a class="dropdown-item" routerLink="/reports/account-statement/{{item.id}}">Account Statement</a>
+
+                    <!-- <a routerLink="/users/action/withdrawal/{{item.id}}" class="btn btn-xs btn-w" title="Withdrawal chips">W</a>
+              <a routerLink="/users/action/deposit/{{item.id}}" class="btn btn-xs btn-d" title="Deposit chips">D</a>
+              <a routerLink="/users/action/reset-password/{{item.id}}" class="btn btn-xs btn-rp" title="Reset Password">RP</a>
+              <a routerLink="/reports/chip-history/{{item.id}}" class="btn btn-xs btn-ch" title="Chip History" target="_blank">CH</a>
+              <a routerLink="/reports/profit-loss/{{item.id}}" class="btn btn-xs btn-pl" title="Profit Loss" target="_blank">PL</a>
+              <a routerLink="/reports/casino-profit-loss/{{item.id}}" class="btn btn-xs btn-pl" title="Casino Profit Loss" target="_blank">CPL</a>
+              <a routerLink="/reports/teenpatti-profit-loss/999/{{item.id}}" class="btn btn-xs btn-3pl" title="Indian casino Profit Loss" target="_blank">IC</a>
+              <a routerLink="/reports/teenpatti-profit-loss/99/{{item.id}}" class="btn btn-xs btn-3pl" title="Exchange Game Profit Loss" target="_blank">EG</a>
+              <a routerLink="/reports/account-statement/{{item.id}}" class="btn btn-xs btn-as" title="Account Statement" target="_blank">AS</a> -->
+                </div>
+            </div>
+        </td>
         </tr>
         </tbody>
         <!--<tfoot>
