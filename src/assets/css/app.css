@@ -3405,6 +3405,9 @@ top-searchbar input::placeholder{
 .navbar-custom .button-menu-mobile.disable-btn {
     display: none
 }
+.navbar-custom .logo-mobile{
+    display: none
+}
 .noti-scroll {
     max-height: 230px
 }
@@ -3621,6 +3624,13 @@ span.pro-user-name {
         display:block;
         margin: 0px 10px;
         color: #059796;
+    }
+    .navbar-custom .logo-mobile{
+        display:block;
+     
+    }
+    .navbar-custom .logo-mobile img{
+        margin: 22px 20px; 
     }
     .page-title-box .page-title {
         display: block;

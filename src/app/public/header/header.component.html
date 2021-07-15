@@ -18,19 +18,16 @@
         <i class="mdi mdi-menu"></i>
       </button>
     </li>
-    <!-- <li>
-      <div class="logo-box">
-        <a routerLink="/" class="logo text-center">
-          <span class="logo-lg">
-            <img  class="img-fluid" src="assets/img/logo.png?v=45221" alt="">
-          </span>
-          <span class="logo-sm">
-            <img class="img-fluid" src="assets/img/logo.png?v=45224" alt="">
-          </span>
-        </a>
-      </div>
 
-    </li> -->
+  <li>
+    <a routerLink="/"> 
+ <span class=" logo-mobile">
+  
+        <img   src="assets/img/logo.png?v=45221" alt="">
+
+      </span>
+    </a>
+  </li>
     <li *ngIf="userData?.role !== 'SV'" class="dropdown float-right notification-list d-flex px-2">
       <a class="nav-link top-searchbar d-sm-block d-none">
         <div class="input-group">
@@ -75,7 +72,7 @@
 <!--        <i class="fa fa-inr"></i>-->
 <!--      </a>-->
 <!--    </li>-->
-    <li class="dropdown notification-list">
+    <!-- <li class="dropdown notification-list">
       <a class="nav-link dropdown-toggle nav-user mr-0" data-toggle="dropdown" href="#" role="button" aria-haspopup="false" aria-expanded="false">
         <span *ngIf="userData?.role == 'ADMIN' && userData?.activityLogCount > '0'" class="noti-number">{{userData?.activityLogCount}}</span>
         <img src="assets/img/icons/profile-default.png" alt="user-image" class="rounded-circle">
@@ -84,14 +81,14 @@
         </span>
       </a>
       <div class="dropdown-menu dropdown-menu-right profile-dropdown ">
-        <!-- item-->
+      
         <div class="dropdown-header noti-title">
           <h6 class="text-overflow m-0">Welcome! <b>{{userData?.name}}</b></h6>
         </div>
 
         <hr class="m-0">
 
-        <!-- item-->
+       
         <a *ngIf="userData?.role !== 'SV'" routerLink="/users/client" class="dropdown-item notify-item">
           <i class="mdi mdi-account"></i>
           <span>Client List</span>
@@ -118,7 +115,7 @@
         </a>
 
       </div>
-    </li>
+    </li> -->
 
   </ul>
 
