@@ -1155,11 +1155,12 @@ a.balance:hover{
     height: 50px;
     width: 50px;
     align-items: center;
+    border-style: none;
 }
 .dash-back-btn:hover{
     background: #fff !important;
     color: #000 !important;
-    box-shadow: inset 1px 1px 7px 0 #000000;
+    /* box-shadow: inset 1px 1px 7px 0 #000000; */
 }
 .new-game {
     position: absolute;
@@ -1349,6 +1350,7 @@ ul.dash-ul li {
     width: 32px;
     height: 32px;
     border-radius: 0px;
+    background: #059796 !important;
 }
 .dash-div button span{
     color: #fff;
