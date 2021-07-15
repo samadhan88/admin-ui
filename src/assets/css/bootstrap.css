@@ -11107,7 +11107,8 @@ a.text-blue:focus {
 
 .btn-outline-secondary {
   color: #6c757d;
-  border-color: #6c757d;
+  border-color: transparent;
+  background: #059796;
 }
 
 .btn-outline-secondary:hover {
