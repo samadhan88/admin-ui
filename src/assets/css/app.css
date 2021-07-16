@@ -130,7 +130,7 @@ a.balance-scale{
 .text-cursor-none {
     cursor: auto !important;
 }
-.dropdown-menu.dropdown-menu-right.profile-dropdown.show
+.dropdown-menu.dropdown-menu-center.profile-dropdown.show
 {
     background-color: #333333 !important;
 }
