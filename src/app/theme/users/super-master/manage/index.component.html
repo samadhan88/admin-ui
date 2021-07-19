@@ -47,7 +47,7 @@
             <p *ngIf="item.mCount > '0'" routerLink="/users/master/reference/{{item.id}}" class="master" title="Master">M {{item.mCount}}</p>
             <p *ngIf="item.cCount > '0'" routerLink="/users/client/reference/{{item.id}}" class="client" title="Client">C {{item.cCount}}</p>
           </td>
-          <td *ngIf="user?.role != 'SA'" class="sm-buttons" nowrap="nowrap">
+          <!-- <td *ngIf="user?.role != 'SA'" class="sm-buttons" nowrap="nowrap">
             <div>
               <a (click)="doStatusUpdate(item.id, 1)" class="btn btn-xs text-light border-0 bg-{{item.isBlock.class1}}" title="{{item.isBlock.text}}">
                 <i class="mdi {{item.isBlock.class2}}"></i>
@@ -68,7 +68,47 @@
               <a routerLink="/reports/teenpatti-profit-loss/99/{{item.id}}" class="btn btn-xs btn-3pl" title="Exchange Game Profit Loss" target="_blank">EG</a>
               <a routerLink="/reports/account-statement/{{item.id}}" class="btn btn-xs btn-as " title="Account Statement" target="_blank">AS</a>
             </div>
-          </td>
+          </td> -->
+          <td><div *ngIf="user?.role != 'SA'"  class="btn-group dropleft " nowrap="nowrap">
+            <button type="button" class="btn dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Action
+            </button> 
+         
+            <ul class="dropdown-menu h-100" role="menu">
+              <li>
+                <a (click)="doStatusUpdate(item.id, 1)" class="dropdown-item"  title="{{item.isBlock.text}}">
+                  {{item.isBlock.class2}}
+                 </a>
+              </li>
+              <li>
+                <a (click)="doStatusUpdate(item.id, 2)" class="dropdown-item" title="{{item.isLock.text}}">
+                  {{item.isLock.class2}}
+                 </a>
+              </li>
+             
+              <li>
+                <a (click)="doStatusDelete(item.id)" class="dropdown-item"xx title="Delete">
+                  delete
+                </a>
+
+              </li>
+
+              <li><a class="dropdown-item" routerLink="/users/action/withdrawal/{{item.id}}" >withdrawal</a></li>
+                    <li><a class="dropdown-item" routerLink="/users/action/deposit/{{item.id}}">deposit</a></li>
+                    <li><a class="dropdown-item" routerLink="/users/action/reset-password/{{item.id}}">reset-password</a></li>
+                    <li><a class="dropdown-item" routerLink="/reports/chip-history/{{item.id}}">chip-history</a></li>
+                    <li><a class="dropdown-item" routerLink="/reports/profit-loss/{{item.id}}">profit-loss</a></li>
+                    <li><a class="dropdown-item" routerLink="/reports/casino-profit-loss/{{item.id}}">casino-profit-loss</a></li>
+                    <li><a class="dropdown-item" routerLink="/reports/teenpatti-profit-loss/999/{{item.id}}">Indian casino Profit Loss</a></li>
+                    <li><a class="dropdown-item" routerLink="/reports/teenpatti-profit-loss/99/{{item.id}}">Exchange Game Profit Loss</a></li>
+                    <li><a class="dropdown-item" routerLink="/reports/account-statement/{{item.id}}">Account Statement</a></li>
+             
+            </ul>
+          </div></td>
+
+
+
+
         </tr>
         </tbody>
         <!--<tfoot>

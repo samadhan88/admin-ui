@@ -17,11 +17,11 @@
     </div>
     <!--back & create-->
 
-    <div class="col-xl-12 py-2 ctm-datables" style="background: #112337;">
-      <table id="{{dataTableId}}" class="table w-100 nowrap table-hover">
+    <div class="col-xl-12 py-2 ctm-datables" style="background: #112337; opacity: 1;">
+      <table id="{{dataTableId}}" class="table w-100 nowrap table-hover ">
         <thead class="bg-danger">
         <tr class="text-white">
-          <th data-toggle="true">#</th>
+          <th data-toggle="true"> <b> # </b>   </th> 
           <th>Name [username]</th>
           <th>Parent</th>
           <th>M/C (%)</th>
@@ -35,7 +35,7 @@
         </thead>
         <tbody>
 
-        <tr *ngFor="let item of aList; let i = index;">
+        <tr *ngFor="let item of aList; let i = index;" class="dropdown">
           <td>{{ i + page.start }}</td>
           <td>
             <i *ngIf="item.isActive == 1" class="mdi mdi-circle circle-green mr-1" title="Active"></i>
@@ -79,54 +79,55 @@
             </div>
           </td> -->
 
-          <td >
-            <div *ngIf="user?.role != 'SA'" align="center" class="btn-group dropleft ">
-              <button type="button" class="btn dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                Action
-              </button> 
+          <td><div *ngIf="user?.role != 'SA'"  class="btn-group dropleft " nowrap="nowrap">
+            <button type="button" class="btn dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Action
+            </button> 
+         
+            <ul class="dropdown-menu h-100" role="menu">
+              <li>
+                <a (click)="doStatusUpdate(item.id, 1)" class="dropdown-item" title="{{item.isBlock.text}}">
+                  {{item.isBlock.class2}}
+                 </a>
+              </li>
+              <li>
+                <a (click)="doStatusUpdate(item.id, 2)" class="dropdown-item" title="{{item.isLock.text}}">
+                  {{item.isLock.class2}}
+                 </a>
+              </li>
+              <li>
+                <a routerLink="/current-bets/{{item.id}}" class="dropdown-item" title="Bet History">
+                  time
+                 </a>
+              </li>
+              <li>
+                <a routerLink="/users/client/setting/{{item.id}}" class="dropdown-item" title="Setting">
+                  setting
+                </a>
+              </li>
+              <li>
+                <a (click)="doStatusDelete(item.id)" class="dropdown-item"xx title="Delete">
+                  delete
+                </a>
+
+              </li>
+
+              <li><a class="dropdown-item" routerLink="/users/action/withdrawal/{{item.id}}" >withdrawal</a></li>
+                    <li><a class="dropdown-item" routerLink="/users/action/deposit/{{item.id}}">deposit</a></li>
+                    <li><a class="dropdown-item" routerLink="/users/action/reset-password/{{item.id}}">reset-password</a></li>
+                    <li><a class="dropdown-item" routerLink="/reports/chip-history/{{item.id}}">chip-history</a></li>
+                    <li><a class="dropdown-item" routerLink="/reports/profit-loss/{{item.id}}">profit-loss</a></li>
+                    <li><a class="dropdown-item" routerLink="/reports/casino-profit-loss/{{item.id}}">casino-profit-loss</a></li>
+                    <li><a class="dropdown-item" routerLink="/reports/teenpatti-profit-loss/999/{{item.id}}">Indian casino Profit Loss</a></li>
+                    <li><a class="dropdown-item" routerLink="/reports/teenpatti-profit-loss/99/{{item.id}}">Exchange Game Profit Loss</a></li>
+                    <li><a class="dropdown-item" routerLink="/reports/account-statement/{{item.id}}">Account Statement</a></li>
              
-                <div class="dropdown-menu " style="height: 100%; " aria-labelledby="dropdownMenuButton">
-                  <a (click)="doStatusUpdate(item.id, 1)" class="dropdown-item" title="{{item.isBlock.text}}">
-                   {{item.isBlock.class2}}
-                  </a>
-                  <a (click)="doStatusUpdate(item.id, 2)" class="dropdown-item" title="{{item.isLock.text}}">
-                   {{item.isLock.class2}}
-                  </a>
-                  <a routerLink="/current-bets/{{item.id}}" class="dropdown-item" title="Bet History">
-                   time
-                  </a>
-                  <a routerLink="/users/client/setting/{{item.id}}" class="dropdown-item" title="Setting">
-                    setting
-                  </a>
-                  <a (click)="doStatusDelete(item.id)" class="dropdown-item"xx title="Delete">
-                    delete
-                  </a>
-
-                    <a class="dropdown-item" routerLink="/users/action/withdrawal/{{item.id}}" >withdrawal</a>
-                    <a class="dropdown-item" routerLink="/users/action/deposit/{{item.id}}">deposit</a>
-                    <a class="dropdown-item" routerLink="/users/action/reset-password/{{item.id}}">reset-password</a>
-                    <a class="dropdown-item" routerLink="/reports/chip-history/{{item.id}}">chip-history</a>
-                    <a class="dropdown-item" routerLink="/reports/profit-loss/{{item.id}}">profit-loss</a>
-                    <a class="dropdown-item" routerLink="/reports/casino-profit-loss/{{item.id}}">casino-profit-loss</a>
-                    <a class="dropdown-item" routerLink="/reports/teenpatti-profit-loss/999/{{item.id}}">Indian casino Profit Loss</a>
-                    <a class="dropdown-item" routerLink="/reports/teenpatti-profit-loss/99/{{item.id}}">Exchange Game Profit Loss</a>
-                    <a class="dropdown-item" routerLink="/reports/account-statement/{{item.id}}">Account Statement</a>
-
-                  
-                </div>
-            </div>
-        </td>
+            </ul>
+          </div></td>
+      
         </tr>
         </tbody>
-        <!--<tfoot>
-         <tr class="active">
-            <td colspan="5">
-              <div class="text-right">
-                <ul class="pagination pagination-rounded justify-content-end footable-pagination m-t-10 mb-0"></ul>
-              </div>
-            </td>
-          </tr>
-        </tfoot>-->
+       
       </table>
     </div>
     <!-- end .table-responsive-->

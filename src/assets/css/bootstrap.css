@@ -3461,7 +3461,7 @@ input[type=button].btn-block {
   color: #212529;
   text-align: left;
   list-style: none;
-  background-color: #fff;
+  background-color:transparent;
   background-clip: padding-box;
   border: 1px solid #e7eef1;
   border-radius: 0.25rem;
@@ -3574,7 +3574,7 @@ input[type=button].btn-block {
 .dropdown-item {
   display: block;
   width: 100%;
-  padding: 0.375rem 1.2rem;
+  padding: 0.125rem 1.2rem;
   clear: both;
   font-weight: 400;
   color: #6c757d;

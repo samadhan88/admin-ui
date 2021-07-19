@@ -30,6 +30,17 @@
 .default-theme .back-change
 {
     background: #000E1E;
+    background-image: url('/assets/img/Image\ 1.png');
+    background-size: cover;
+    height: 100vh;
+    
+    display: grid;
+    background-repeat: no-repeat;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    
 }
 .default-theme  .navbar-custom{
     background: #000;

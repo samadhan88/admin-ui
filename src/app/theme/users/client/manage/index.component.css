@@ -1,9 +1,8 @@
 
-.dropdown-menu a{
-    background: #fff;
-   
 
+ul li {
+    background: #fff;
 }
-td button{
-    background: red;
+.btn{
+    background: black;
 }

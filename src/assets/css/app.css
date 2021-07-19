@@ -25,9 +25,8 @@ a:focus, button:focus, b:focus, h2:focus, div:focus, p:focus{
     background: #333 !important;
 }
 .ctm-datables thead.bg-danger{
-    background:transparent !important;
-    
-    
+    background:#000000 !important;
+    line-height: 2.5;
 }
 .dataTable.bg-white, .dataTable.bg-light{
     background-color: #f2f2f2 !important;
@@ -2021,14 +2020,26 @@ table.dt-multi-display{
     
 }
 .ctm-datables table tr{
+    
     border: none;
 }
+/* .ctm-datables table tbody tr:nth-child(even){
+  
+    background: transparent linear-gradient(270deg, #000E1E 0%, #000C19 13%, #059796 100%) 0% 0% no-repeat padding-box;
+     
+}
+.ctm-datables table tbody tr:nth-child(odd){
+  
+    background: transparent linear-gradient(90deg, #000E1E 0%, #000C19 13%, #059796 100%) 0% 0% no-repeat padding-box;
+     
+} */
+
 .ctm-datables table tbody tr:hover{
     background: #059796 !important;
 }
 .ctm-datables .dataTables_wrapper .dataTables_length label, .ctm-datables .dataTables_wrapper .dataTables_filter label{text-transform: capitalize !important; color: #000;}
 .ctm-datables .table thead tr th{
-    text-align: left;
+    text-align: center;
     color: #fff !important;
     
     text-transform: uppercase;
@@ -2036,8 +2047,7 @@ table.dt-multi-display{
     font-size: 15px;
     font-weight: 900;
     padding: 5px 3px;
-    /* border: none; */
-    /* background-color: #333333; */
+    
 }
 .ctm-datables .table tbody tr.bg-red td, .ctm-datables .table tbody tr.bg-blue td{
     color: #000 !important;
@@ -2045,7 +2055,7 @@ table.dt-multi-display{
 .ctm-datables .table tbody tr td{
     padding: 5px 3px;
     color: #fff !important;
-    text-align: left;
+    text-align: center;
     font-size: 15px;
     text-transform: capitalize;
     vertical-align: middle;
@@ -3571,7 +3581,7 @@ span.pro-user-name {
     font-size: 14px;
     text-transform: uppercase;
     vertical-align: middle;
-    background: #000E1E;
+    background: transparent;
 }
 .marquee-bg .btn-cmtry{
     float: right;

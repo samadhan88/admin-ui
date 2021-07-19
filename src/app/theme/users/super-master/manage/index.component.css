@@ -1,0 +1,10 @@
+ul li {
+    background: #fff;
+    padding: 0px 10px;
+}
+.btn{
+    background: red;
+}
+ul li:hover{
+    background: #059796;
+}

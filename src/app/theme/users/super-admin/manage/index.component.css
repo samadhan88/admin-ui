@@ -1,14 +1,10 @@
-
-.dropdown-menu a{
+ul li {
     background: #fff;
-   
-
+    padding: 0px 10px;
 }
-
-.dropdown-menu{
-height: 100%;
-
-}
-td button{
+.btn{
     background: red;
+}
+ul li:hover{
+    background: #059796;
 }
