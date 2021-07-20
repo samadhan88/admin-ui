@@ -3,7 +3,7 @@ ul li {
     padding: 0px 10px;
 }
 .btn{
-    background: red;
+    background: #fe5d5d;
 }
 ul li:hover{
     background: #059796;

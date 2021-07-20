@@ -2055,8 +2055,8 @@ p.jackpot-blink .blink-g{
 /* form */
 
 /*datable*/
-i.circle-green{color: #059796;}
-i.circle-blue{color: yellow;}
+i.circle-green{color: green;}
+i.circle-blue{color: #059796;}
 i.circle-red{color: #fff;}
 table.dt-multi-display{
     width: 100% !important;
