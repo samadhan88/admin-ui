@@ -28,6 +28,12 @@ a:focus, button:focus, b:focus, h2:focus, div:focus, p:focus{
     background:#000000 !important;
     line-height: 2.5;
 }
+.ctm-datables{
+   
+    background: rgba(0,0,0 ,0.4);
+}
+
+
 .dataTable.bg-white, .dataTable.bg-light{
     background-color: #f2f2f2 !important;
 }
@@ -35,7 +41,44 @@ a:focus, button:focus, b:focus, h2:focus, div:focus, p:focus{
     background: rgb(255 255 255) !important;
     box-shadow: rgb(0 0 0 / 8%) 2px 5px 8px, rgb(0 0 0 / 12%) -2px -1px 9px;
 }
-
+/* .back-change{
+    background: #000E1E;
+    background-image: url('/assets/img/Image\ 1.png');
+    background-size: cover;
+    height: 100vh;
+    display: grid;
+    background-repeat: no-repeat;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+   
+} */
+.back-change{
+    background: #000E1E;
+    height: 100vh;
+    background-size: cover;
+    display: grid;
+    background-repeat: no-repeat;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    
+    
+}
+.back-change::before{
+    content: "";
+ 
+    background-image: url('/assets/img/Image\ 1.png');
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 240px;
+      opacity: 0.1;
+}
 
 .dataTable thead.bg-dark{
     background: #333 !important;
@@ -1103,7 +1146,7 @@ a.balance:hover{
     padding: 10px;
     /* border-bottom: none; */
     border-bottom: 1px solid #041528 !important;
-    background:#112337!important;
+    background:#000!important;
 }
 .dash-tabd ul.my-nav-tabs li:nth-child(2) .desk-dash {
     display: inline-block;
@@ -2012,9 +2055,9 @@ p.jackpot-blink .blink-g{
 /* form */
 
 /*datable*/
-i.circle-green{color: #00ff00;}
-i.circle-blue{color: blue;}
-i.circle-red{color: #000;}
+i.circle-green{color: #059796;}
+i.circle-blue{color: yellow;}
+i.circle-red{color: #fff;}
 table.dt-multi-display{
     width: 100% !important;
     
@@ -2039,7 +2082,7 @@ table.dt-multi-display{
 }
 .ctm-datables .dataTables_wrapper .dataTables_length label, .ctm-datables .dataTables_wrapper .dataTables_filter label{text-transform: capitalize !important; color: #000;}
 .ctm-datables .table thead tr th{
-    text-align: center;
+    text-align: left;
     color: #fff !important;
     
     text-transform: uppercase;
@@ -2055,7 +2098,7 @@ table.dt-multi-display{
 .ctm-datables .table tbody tr td{
     padding: 5px 3px;
     color: #fff !important;
-    text-align: center;
+    text-align: left;
     font-size: 15px;
     text-transform: capitalize;
     vertical-align: middle;
@@ -6510,7 +6553,7 @@ table.dataTable tbody th.focus {
 .dataTables_info {
     font-weight: 600
 }
-div.dataTables_wrapper div.dataTables_info{padding: 0 !important;}
+div.dataTables_wrapper div.dataTables_info{padding: 30px 0px !important;}
 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>td:first-child:before,
 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>th:first-child:before {
     box-shadow: none;
