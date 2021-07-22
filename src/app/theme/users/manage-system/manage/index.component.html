@@ -79,12 +79,13 @@
       No Data Available
     </div>
     <div *ngFor="let item of aList; let i = index;" class="card col-md-2 col-10 mr-1 text-center text-white text-capitalize p-2 participant-card">
-      <p>Name [username] :{{item.name}} [{{item.username}}]</p>
-      <p> Parent :{{item.pName}} </p>
+      <p>System Name :{{item.system_name}}</p>
+      <p> operatorId [System Key] :{{item.systemid}} [{{item.system_key}}] </p>
+      <p>Name [Username]:{{item.name}} [{{item.username}}]</p>
       <p>P&L (%) :{{item.pl}} %</p>
       <p>P&L Balance :{{item.plBalance}}</p>
       <p> Balance :{{item.balance}}</p>
-      <p>Remark :{{item.remark}}</p>
+      
       <div>
      
       <p>
