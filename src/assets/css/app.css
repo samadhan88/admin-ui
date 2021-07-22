@@ -2234,8 +2234,9 @@ p.remarks {
  
  @media (max-width:767.98px){
      .data-card{
-         min-width: 20rem;
+         /* min-width: 20rem; */
          /* width: max-content; */
+         width: 20rem;
         background: #000;
     
       }
