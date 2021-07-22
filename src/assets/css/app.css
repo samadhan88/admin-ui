@@ -54,7 +54,7 @@ a:focus, button:focus, b:focus, h2:focus, div:focus, p:focus{
     background-size: cover;
    
 } */
-.back-change{
+/* .back-change{
     background: #000E1E;
     height: 100vh;
     background-size: cover;
@@ -77,8 +77,8 @@ a:focus, button:focus, b:focus, h2:focus, div:focus, p:focus{
       right: 0px;
       bottom: 0px;
       left: 240px;
-      opacity: 0.1;
-}
+      opacity: 0.7;
+} */
 
 .dataTable thead.bg-dark{
     background: #333 !important;
@@ -2056,8 +2056,8 @@ p.jackpot-blink .blink-g{
 
 /*datable*/
 i.circle-green{color: green;}
-i.circle-blue{color: #059796;}
-i.circle-red{color: #fff;}
+i.circle-blue{color: blue;}
+i.circle-red{color: red;}
 table.dt-multi-display{
     width: 100% !important;
     
@@ -2164,56 +2164,94 @@ p.remarks {
     margin: 0 auto;
     animation: fadeInRight 4s infinite;
 }
-.ctm-datables a.btn-w {
+.card button.btn-w {
     background: #ef6808;
     color: #fff !important;
     font-weight: 700;
+    /* padding: 8px 8px; */
+   
 }
-.ctm-datables a.btn-d {
+.card button.btn-d {
     background: #02b3ab;
     color: #fff !important;
     font-weight: 700;
+   
 }
-.ctm-datables a.btn-rp {
+  .card button.btn-rp {
     background: #c5001d;
     color: #fff !important;
     font-weight: 700;
+    
 }
-.ctm-datables a.btn-ch {
+.card button.btn-ch {
     background: #02b3ab;
     color: #fff !important;
     font-weight: 700;
+   
 }
-.ctm-datables a.btn-pl {
+.card button.btn-pl {
     background: #028422;
     color: #fff !important;
     font-weight: 700;
+   
 }
-.ctm-datables a.btn-3pl {
+.card button.btn-3pl {
     background: #028422;
     color: #fff !important;
     font-weight: 700;
+    
 }
-.ctm-datables a.btn-as {
+.card button.btn-as {
     background: #78003c;
     color: #fff !important;
     font-weight: 700;
+ 
+    
 }
-.ctm-datables a.btn-clock {
+.card button.btn-clock {
     background: #b500c1;
     color: #fff !important;
     font-weight: 700;
+    
 }
-.ctm-datables a.btn-sett1 {
+.card button.btn-sett1 {
     background: #6f02b3;
     color: #fff !important;
     font-weight: 700;
+   
 }
-.ctm-datables a.btn-sett2 {
+.card button.btn-sett2 {
     background: #000;
     color: #fff !important;
     font-weight: 700;
+  
 }
+.data-card{
+    /* min-width: 50rem; */
+    width: max-content;
+   background: #000;
+ }
+ 
+ @media (max-width:767.98px){
+     .data-card{
+         min-width: 20rem;
+         /* width: max-content; */
+        background: #000;
+    
+      }
+      .participant-card{
+          margin-left: 25px;
+      }
+ }
+ 
+ .action{
+     background: red;
+ }
+ .action-icon{
+     width: 45px;
+     height: 45px;
+     margin: 5px;
+ }
 .ctm-datables .dataTable a.btn {
     font-size: 12px;
     font-weight: 600 !important;
@@ -6553,7 +6591,7 @@ table.dataTable tbody th.focus {
 .dataTables_info {
     font-weight: 600
 }
-div.dataTables_wrapper div.dataTables_info{padding: 30px 0px !important;}
+div.dataTables_wrapper div.dataTables_info{padding: 0px !important;}
 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>td:first-child:before,
 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>th:first-child:before {
     box-shadow: none;

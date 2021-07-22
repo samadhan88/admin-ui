@@ -17,8 +17,8 @@
     </div>
     <!--back & create-->
 
-    <div class="col-xl-12 py-2 ctm-datables">
-      <table id="{{dataTableId}}" class="table w-100 nowrap table-hover">
+    <!-- <div class="col-xl-12 py-2 ctm-datables">
+      <table id="{{dataTableId}}" class="table w-100 h-100 nowrap table-hover" >
         <thead class="bg-danger">
         <tr class="text-white">
           <th data-toggle="true">#</th>
@@ -33,7 +33,7 @@
           <td>{{ i + page.start }}</td>
           <td>{{item.name}}</td>
           <td>{{item.username}}</td>
-          <!-- <td class="sm-buttons" nowrap="nowrap">
+          <td class="sm-buttons" nowrap="nowrap">
             <div>
               <a (click)="doStatusUpdate(item.id, 1)" class="btn btn-xs text-light border-0 bg-{{item.isBlock.class1}}" title="{{item.isBlock.text}}">
                 <i class="mdi {{item.isBlock.class2}}"></i>
@@ -43,40 +43,46 @@
               </a>
               <a routerLink="/users/action/reset-password/{{item.id}}" class="btn btn-xs btn-rp" title="Reset Password">RP</a>
             </div>
-          </td> -->
-          <td><div  class="btn-group dropleft " nowrap="nowrap">
-            <button type="button" class="btn dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-              Action
-            </button> 
-         
-            <ul class="dropdown-menu h-100" role="menu">
-              <li>
-                <a (click)="doStatusUpdate(item.id, 1)"  >
-                  {{item.isBlock.text}}
-                </a>
-              </li>
-              <li>
-                <a (click)="doStatusDelete(item.id)" >
-                  Delete
-                </a>
-              </li>
-              <li>
-                <a routerLink="/users/action/reset-password/{{item.id}}"   >
-                  Reset Password
-                </a>
-              </li>
-            
-            </ul>
-          </div></td>
-
-         
-
+          </td>
         </tr>
         </tbody>
         
       </table>
-    </div>
+    </div> -->
     <!-- end .table-responsive-->
+
+    <div *ngIf="isEmpty" class=" card col-12 text-center text-capitalize text-white p-3">
+      No Data Available
+    </div>
+
+    <div *ngFor="let item of aList; let i = index;" class="card col-md-2 col-10 mr-1 text-center text-white text-capitalize p-2 participant-card">
+<p> Name : {{item.name}}</p>
+<p> Username : {{item.username}}</p>
+<div class="text-center">
+  <div class=" btn-group dropright"> 
+    <button type="button" class="action border-0 text-white px-2 py-1 rounded dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+      Action
+    </button> 
+  
+    <div class="dropdown-menu py-0 mx-2 data-card " style="background: black;" aria-labelledby="dropdownMenuLink">
+
+     <button (click)="doStatusUpdate(item.id, 1)" class="action-icon rounded-circle bg-{{item.isBlock.class1}} border-0" title="{{item.isBlock.text}}">  <i class="mdi {{item.isBlock.class2}}" style="color: #ffff; font-size: larger;"></i></button>
+      
+      
+      <button (click)="doStatusDelete(item.id)" class="action-icon rounded-circle border-0 bg-danger" title="Delete">  <i class="mdi mdi-delete" style="color: #ffff; font-size: larger;"></i></button>
+    
+    <button routerLink="/users/action/reset-password/{{item.id}}"  class="action-icon rounded-circle border-0 btn-rp" title="Reset Password"> RP</button>
+   
+
+
+    
+    </div>
+  </div>
+</div>
+    </div>
+    
+  
+
   </div>
   <!-- end row -->
 </div>

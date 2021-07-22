@@ -183,7 +183,7 @@ sup {
 a {
   color: #6658dd;
   text-decoration: none;
-  background-color: transparent;
+  /* background-color: transparent; */
 }
 
 a:hover {
@@ -3454,14 +3454,14 @@ input[type=button].btn-block {
   z-index: 1000;
   display: none;
   float: left;
-  min-width: 10rem;
+  /* min-width: 10rem; */
   padding: 0.25rem 0;
   margin: 0.125rem 0 0;
   font-size: 1rem;
   color: #212529;
   text-align: left;
   list-style: none;
-  background-color:transparent;
+  background-color:#0000;
   background-clip: padding-box;
   border: 1px solid #e7eef1;
   border-radius: 0.25rem;

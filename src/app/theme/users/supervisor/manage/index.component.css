@@ -1,10 +1,14 @@
-ul li {
-    background: #fff;
-    padding: 0px 10px;
-}
+/* 
 .btn{
     background: #fe5d5d;
 }
-ul li:hover{
-    background: #059796;
+
+
+li button{
+    border-radius: 50px;
+    margin-left: 5px;
+   
 }
+li button a{
+    color: aliceblue;
+} */

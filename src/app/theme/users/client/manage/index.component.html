@@ -1,7 +1,7 @@
 <!-- Start Content-->
 <div class="container-fluid">
 
-  <div class="row justify-content-between ">
+  <div class="row m-0 justify-content-between ">
 
     <!--back & create-->
     <div class="col-7 py-1">
@@ -17,7 +17,7 @@
     </div>
     <!--back & create-->
 
-    <div class="col-xl-12 py-2 ctm-datables">
+    <!-- <div class="col-xl-12 py-2 ctm-datables">
       <table id="{{dataTableId}}" class="table w-100 nowrap table-hover ">
         <thead class="bg-danger">
         <tr class="text-white">
@@ -50,7 +50,7 @@
           <td><strong>{{item.expose}}</strong></td>
           <td><strong>{{item.balance}}</strong></td>
           <td>{{item.remark}}</td>
-          <!-- <td *ngIf="user?.role != 'SA'" class="sm-buttons" nowrap="nowrap">
+          <td *ngIf="user?.role != 'SA'" class="sm-buttons" nowrap="nowrap">
             <div>
               <a (click)="doStatusUpdate(item.id, 1)" class="btn btn-xs text-light border-0 bg-{{item.isBlock.class1}}" title="{{item.isBlock.text}}">
                 <i class="mdi {{item.isBlock.class2}}"></i>
@@ -77,60 +77,66 @@
               <a routerLink="/reports/teenpatti-profit-loss/99/{{item.id}}" class="btn btn-xs btn-3pl" title="Exchange Game Profit Loss" target="_blank">EG</a>
               <a routerLink="/reports/account-statement/{{item.id}}" class="btn btn-xs btn-as" title="Account Statement" target="_blank">AS</a>
             </div>
-          </td> -->
-
-          <td><div *ngIf="user?.role != 'SA'"  class="btn-group dropleft " nowrap="nowrap">
-            <button type="button" class="btn dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-              Action
-            </button> 
-         
-            <ul class="dropdown-menu h-100" role="menu">
-              <li>
-                <a (click)="doStatusUpdate(item.id, 1)" class="dropdown-item" title="{{item.isBlock.text}}">
-                  {{item.isBlock.class2}}
-                 </a>
-              </li>
-              <li>
-                <a (click)="doStatusUpdate(item.id, 2)" class="dropdown-item" title="{{item.isLock.text}}">
-                  {{item.isLock.class2}}
-                 </a>
-              </li>
-              <li>
-                <a routerLink="/current-bets/{{item.id}}" class="dropdown-item" title="Bet History">
-                  time
-                 </a>
-              </li>
-              <li>
-                <a routerLink="/users/client/setting/{{item.id}}" class="dropdown-item" title="Setting">
-                  setting
-                </a>
-              </li>
-              <li>
-                <a (click)="doStatusDelete(item.id)" class="dropdown-item"xx title="Delete">
-                  delete
-                </a>
-
-              </li>
-
-              <li><a class="dropdown-item" routerLink="/users/action/withdrawal/{{item.id}}" >withdrawal</a></li>
-                    <li><a class="dropdown-item" routerLink="/users/action/deposit/{{item.id}}">deposit</a></li>
-                    <li><a class="dropdown-item" routerLink="/users/action/reset-password/{{item.id}}">reset-password</a></li>
-                    <li><a class="dropdown-item" routerLink="/reports/chip-history/{{item.id}}">chip-history</a></li>
-                    <li><a class="dropdown-item" routerLink="/reports/profit-loss/{{item.id}}">profit-loss</a></li>
-                    <li><a class="dropdown-item" routerLink="/reports/casino-profit-loss/{{item.id}}">casino-profit-loss</a></li>
-                    <li><a class="dropdown-item" routerLink="/reports/teenpatti-profit-loss/999/{{item.id}}">Indian casino Profit Loss</a></li>
-                    <li><a class="dropdown-item" routerLink="/reports/teenpatti-profit-loss/99/{{item.id}}">Exchange Game Profit Loss</a></li>
-                    <li><a class="dropdown-item" routerLink="/reports/account-statement/{{item.id}}">Account Statement</a></li>
-             
-            </ul>
-          </div></td>
-      
+          </td>
         </tr>
-        </tbody>
-       
+     </tbody>  
       </table>
-    </div>
+    </div> -->
     <!-- end .table-responsive-->
+    <div *ngIf="isEmpty" class=" card col-12 text-center text-capitalize text-white p-3">
+      No Data Available
+    </div>
+
+    <div *ngFor="let item of aList; let i = index;" class="card col-md-2 col-10 mr-1 text-center text-white text-capitalize p-2 participant-card">
+      <p>
+        <i *ngIf="item.isActive == 1" class="mdi mdi-circle circle-green mr-1" title="Active"></i>
+        <i *ngIf="item.isActive == 2" class="mdi mdi-circle circle-blue mr-1" title="Logged In"></i>
+        <i *ngIf="item.isActive == 3" class="mdi mdi-circle circle-red mr-1" title="Logged Out"></i>
+
+        Name [username] :{{item.name}} [{{item.username}}]
+      </p>
+      <p> Parent :{{item.pName}} </p>
+      <p>M/C (%) :{{item.mc}} % </p>
+      <p>P&L Balance :{{item.plBalance}}</p>
+      <p>Available :{{item.available}}</p>
+      <p>Expose :{{item.expose}}</p>
+      <p>My Wallet :{{item.balance}}</p>
+      <p>Remark :{{item.remark}}</p>
+     <div class="text-center">
+      <div class=" btn-group dropright"> 
+        <button type="button" class="action border-0 text-white px-2 py-1 rounded dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Action
+        </button> 
+      
+        <div class="dropdown-menu py-0 mx-2 data-card " style="background: black;" aria-labelledby="dropdownMenuLink">
+
+         <button (click)="doStatusUpdate(item.id, 1)" class="action-icon rounded-circle bg-{{item.isBlock.class1}} border-0" title="{{item.isBlock.text}}">  <i class="mdi {{item.isBlock.class2}}" style="color: #ffff; font-size: larger;"></i></button>
+          <button (click)="doStatusUpdate(item.id, 2)"  class="action-icon rounded-circle bg-{{item.isLock.class1}} border-0" title="{{item.isLock.text}}">   <i class="mdi {{item.isLock.class2}}" style="color: #ffff; font-size: larger;"></i></button>
+          <button routerLink="/current-bets/{{item.id}}" class="action-icon rounded-circle border-0 btn-clock" > <i class="mdi mdi-clock" title="Bet History"></i></button>
+          <button routerLink="/users/client/setting/{{item.id}}" class="action-icon rounded-circle border-0 btn-sett1" title="Setting">  <i class="mdi mdi-settings-outline" style="color: #ffff; font-size: larger;"></i></button>
+          <button (click)="doStatusDelete(item.id)" class="action-icon rounded-circle border-0 bg-danger" title="Delete">  <i class="mdi mdi-delete" style="color: #ffff; font-size: larger;"></i></button>
+        <button routerLink="/users/action/withdrawal/{{item.id}}" class="action-icon rounded-circle border-0 btn-w" title="Withdrawal chips">  W</button>
+        <button routerLink="/users/action/deposit/{{item.id}}" class="action-icon rounded-circle border-0 btn-d" title="Deposit chips"> D</button>
+        <button routerLink="/users/action/reset-password/{{item.id}}"  class="action-icon rounded-circle border-0 btn-rp" title="Reset Password"> RP</button>
+        <button routerLink="/reports/chip-history/{{item.id}}" class="action-icon rounded-circle border-0 btn-ch"  title="Chip History" target="_blank"> CH</button>
+        <button routerLink="/reports/profit-loss/{{item.id}}" class="action-icon rounded-circle border-0 btn-pl" title="Profit Loss" target="_blank">  PL</button>
+        <button routerLink="/reports/casino-profit-loss/{{item.id}}" class="action-icon rounded-circle border-0 btn-pl" title="Casino Profit Loss" target="_blank"> CPL</button>
+        <button routerLink="/reports/teenpatti-profit-loss/999/{{item.id}}" class="action-icon rounded-circle border-0 btn-3pl" title="Indian casino Profit Loss" target="_blank">  IC</button>
+        <button routerLink="/reports/teenpatti-profit-loss/99/{{item.id}}" class="action-icon rounded-circle border-0 btn-3pl" title="Exchange Game Profit Loss" target="_blank"> EG</button>
+        <button routerLink="/reports/account-statement/{{item.id}}" class="action-icon rounded-circle border-0 btn-as" title="Account Statement" target="_blank">  AS</button>
+
+
+        
+        </div>
+      </div>
+    </div>
+    </div>
+
+
+
+    
+
+
   </div>
   <!-- end row -->
 </div>
