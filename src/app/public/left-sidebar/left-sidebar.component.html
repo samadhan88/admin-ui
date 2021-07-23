@@ -35,6 +35,14 @@
                
                 <button type="button" class="btn btn-right btn-secondary">P/L <br> 56,012 </button>
               </div>
+              <a class="nav-link top-searchbar d-sm-none d-block" *ngIf="user?.role !== 'SV'">
+                <div class="input-group">
+                  <input type="text" class="form-control user-search-val" placeholder="Search Username | Min 2 Char">
+                  <div class="input-group-prepend">
+                    <button class="btn" type="button" (click)="submitForm()"><i class="fa fa-search" style="color: #6C829A;"></i></button>
+                  </div>
+                </div>
+              </a>
             <!-- <div class="setting-btn">
                 <img src="/assets/img/setting.png" alt="setting btn" role="button" class="my-3">
             </div> -->
@@ -150,6 +158,7 @@
                     </div>
                 </div>
             </a> -->
+            
         </div>
         <!-- End Sidebar -->
         <div class="clearfix"></div>

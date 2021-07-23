@@ -2228,7 +2228,7 @@ p.remarks {
 }
 .data-card{
     /* min-width: 50rem; */
-    width: max-content;
+  width: min-content;
    background: #000;
  }
  
@@ -2248,11 +2248,7 @@ p.remarks {
  .action{
      background: red;
  }
- .action-icon{
-     width: 45px;
-     height: 45px;
-     margin: 5px;
- }
+
 .ctm-datables .dataTable a.btn {
     font-size: 12px;
     font-weight: 600 !important;
@@ -2876,7 +2872,7 @@ ul.nav-second-level {
     margin-left: 240px;
     overflow: hidden;
     padding: 0 15px 60px 15px;
-    min-height: 90vh;
+    min-height: 100vh;
     margin-top: 70px;
 }
 .left-side-menu {
@@ -3391,7 +3387,7 @@ ul.nav-second-level {
 }
 
 .top-searchbar{
-    margin-top: 18px;
+    margin: 18px 0px;
     border: 1px solid #059796;
     border-radius: 24px;
 }
