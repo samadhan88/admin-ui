@@ -87,14 +87,12 @@
       <p> Balance :{{item.balance}}</p>
       
       <div>
-     
       <p>
         <span> Reference : </span>
         <span *ngIf="item.smCount > '0'" routerLink="/users/super-master/reference/{{item.id}}" class="super-master m-1" title="Super Master"> SM {{item.smCount}}</span>
         <span *ngIf="item.mCount > '0'" routerLink="/users/master/reference/{{item.id}}" class="master m-1" title="Master">M {{item.mCount}} </span>
         <span *ngIf="item.cCount > '0'" routerLink="/users/client/reference/{{item.id}}" class="client m-1" title="Client">C {{item.cCount}} </span>
       </p>
-      
       </div>
 
      <div  *ngIf="this.user.role != 'SA'"  class="text-center">

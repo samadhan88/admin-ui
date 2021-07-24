@@ -6250,7 +6250,7 @@ a.close.disabled {
   flex-direction: column;
   width: 100%;
   pointer-events: auto;
-  background-color: #fff;
+  background-color: #000E1E;
   background-clip: padding-box;
   border: 0 solid transparent;
   border-radius: 0.2rem;

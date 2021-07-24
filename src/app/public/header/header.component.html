@@ -126,16 +126,22 @@
 
 <!-- search model -->
 <div class="modal fade modal-search-desktop modal-one" tabindex="-1" role="dialog" aria-labelledby="myCenterModalLabel1" aria-hidden="true" style="display: none;">
-  <div class="modal-dialog modal-dialog-centered" style="min-width: 90% !important; min-height: calc(100% - 30rem) !important;">
+  <div class="modal-dialog modal-dialog-centered" style="min-width: 30% !important; min-height: calc(100% - 30rem) !important;">
     <div class="modal-content">
       <div class="modal-header bg-dark">
         <h4 class="modal-title text-light text-capitalize" id="myCenterModalLabel1">Search Result For: '{{searchUser}}' </h4>
         <button type="button" class="close text-light" data-dismiss="modal" aria-hidden="true">×</button>
       </div>
       <div class="modal-body">
+
         <div class="table-responsive">
-          <p class="red error-font p-0 m-0" *ngIf="searchUserError">Something wrong! User not found!</p>
-          <table *ngIf="searchUserData != undefined"  class="mb-0 table table-borderless dark-table-ui finder-table table-centered ctm-datables">
+          <!-- <p class="red error-font p-0 m-0" *ngIf="searchUserError">Something wrong! User not found!</p> -->
+          <div *ngIf="searchUserError" class=" card col-12 text-center text-capitalize text-white p-3">
+            No Data Available
+          </div>
+
+
+          <!-- <table *ngIf="searchUserData != undefined"  class="mb-0 table table-borderless dark-table-ui finder-table table-centered ctm-datables">
             <thead>
             <tr>
               <th>Role</th>
@@ -197,7 +203,64 @@
               </td>
             </tr>
             </tbody>
-          </table>
+          </table> -->
+       
+
+          <div *ngIf="searchUserData != undefined" class="card col-md-12 col-10 mr-1 text-center text-white text-capitalize p-2 participant-card">
+            <div>
+              <p>
+                <span> Role : </span>
+                <span *ngIf="searchUserData?.role == 'SM1' || searchUserData?.role == 'SM2'" class="super-master m-1" title="Super Master"> SM</span>
+                <span *ngIf="searchUserData?.role == 'M1'" class="master m-1" title="Master">M  </span>
+                <span *ngIf="searchUserData?.role == 'C'"  class="client m-1" title="Client">C </span>
+              </p>
+              </div>
+              <p> Name [username] : {{searchUserData?.name}} </p>
+              <p> Parent : {{searchUserData?.pName}} </p>
+              <p> <span *ngIf="searchUserData?.role != 'C'"> PL (%) : </span> <span *ngIf="searchUserData?.role != 'C'"> {{searchUserData?.pl}} % </span></p>
+              <p> Pl Balance : {{searchUserData?.pl_balance}}</p>
+              <p> <span *ngIf="searchUserData?.role == 'C'"> </span> Available   <span *ngIf="searchUserData?.role == 'C'">{{searchUserData?.available}}</span>   </p>
+              <p> <span *ngIf="searchUserData?.role == 'C'"> </span> Expose<span *ngIf="searchUserData?.role == 'C'"> {{searchUserData?.expose}}</span></p>
+              <p> My Wallet : {{searchUserData?.balance}}</p>
+              <p> <span *ngIf="searchUserData?.role != 'C'"> Reference :</span>
+                <a *ngIf="searchUserData?.reference?.smCount && searchUserData?.reference?.smCount > '0'" target="_blank" routerLink="/users/super-master/reference/{{searchUserData?.uid}}" title="Super Master"><p class="super-master">SM {{searchUserData?.reference?.smCount}}</p></a>
+                <a *ngIf="searchUserData?.reference?.mCount && searchUserData?.reference?.mCount > '0'" target="_blank" routerLink="/users/master/reference/{{searchUserData?.uid}}" title="Master"><p class="master">M {{searchUserData?.reference?.mCount}}</p></a>
+                <a *ngIf="searchUserData?.reference?.cCount && searchUserData?.reference?.cCount > '0'" target="_blank" routerLink="/users/client/reference/{{searchUserData?.uid}}" title="Client"><p class="client">C {{searchUserData?.reference?.cCount}}</p></a>
+                </p>
+                
+    <div class="text-center ">
+                  <div *ngIf="userData?.role == 'ADMIN'" class="text-center btn-group dropright">
+                    <button type="button" class="action border-0 text-white px-2 py-1 rounded dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                      Action
+                    </button> 
+                    <div *ngIf="userData?.role == 'ADMIN'" class="dropdown-menu bg-dark text-center" aria-labelledby="dropdownMenuButton">
+                      <a class="dropdown-item text-white" (click)="doStatusUpdate(searchUserData?.uid, 1)"  >{{searchUserData?.isBlock.text}}</a>
+                      <a class="dropdown-item text-white" (click)="doStatusUpdate(searchUserData?.uid, 2)"  >{{searchUserData?.isLock.text}}</a>
+                      <a class="dropdown-item text-white" *ngIf="searchUserData?.role == 'C'" routerLink="/current-bets/{{searchUserData?.uid}}"  >Bet History </a>
+                      <a class="dropdown-item text-white" *ngIf="searchUserData?.role == 'C'" routerLink="/users/client/setting/{{searchUserData?.uid}}" >Setting</a>
+                      <a class="dropdown-item text-white" (click)="doStatusDelete(searchUserData?.uid)"  >Delete</a>
+                      <a class="dropdown-item text-white" routerLink="/users/action/withdrawal/{{searchUserData?.uid}}"  >Withdrawal chips</a>
+                      <a class="dropdown-item text-white" routerLink="/users/action/deposit/{{searchUserData?.uid}}"  >Deposit chips</a>
+                      <a class="dropdown-item text-white" routerLink="/users/action/reset-password/{{searchUserData?.uid}}"  >Reset Password</a>
+                      <a class="dropdown-item text-white" routerLink="/reports/chip-history/{{searchUserData?.uid}}"  >Chip History</a>
+                      <a class="dropdown-item text-white" routerLink="/reports/profit-loss/{{searchUserData?.uid}}"  >Profit Loss</a>
+                      <a class="dropdown-item text-white" routerLink="/reports/casino-profit-loss/{{searchUserData?.uid}}"  >Casino Profit Loss</a>
+                      <a class="dropdown-item text-white" routerLink="/reports/teenpatti-profit-loss/999/{{searchUserData?.uid}}"  >Indian casino Profit Loss</a>
+                      <a class="dropdown-item text-white" routerLink="/reports/teenpatti-profit-loss/99/{{searchUserData?.uid}}"  >Exchange Game Profit Loss</a>
+                      <a class="dropdown-item text-white" routerLink="/reports/account-statement/{{searchUserData?.uid}}"  >Account Statement</a>
+                   
+                    </div>
+                  </div>          
+                </div>
+
+          </div>
+       
+
+
+
+
+
+
         </div>
       </div>
     </div><!-- /.modal-content -->
