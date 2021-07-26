@@ -25,10 +25,15 @@ a:focus, button:focus, b:focus, h2:focus, div:focus, p:focus{
     background: #333 !important;
 }
 .ctm-datables thead.bg-danger{
-    background:transparent !important;
-    
-    
+    background:#000000 !important;
+    line-height: 2.5;
 }
+.ctm-datables{
+   
+    background: rgba(0,0,0 ,0.4);
+}
+
+
 .dataTable.bg-white, .dataTable.bg-light{
     background-color: #f2f2f2 !important;
 }
@@ -36,7 +41,44 @@ a:focus, button:focus, b:focus, h2:focus, div:focus, p:focus{
     background: rgb(255 255 255) !important;
     box-shadow: rgb(0 0 0 / 8%) 2px 5px 8px, rgb(0 0 0 / 12%) -2px -1px 9px;
 }
-
+/* .back-change{
+    background: #000E1E;
+    background-image: url('/assets/img/Image\ 1.png');
+    background-size: cover;
+    height: 100vh;
+    display: grid;
+    background-repeat: no-repeat;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+   
+} */
+/* .back-change{
+    background: #000E1E;
+    height: 100vh;
+    background-size: cover;
+    display: grid;
+    background-repeat: no-repeat;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    
+    
+}
+.back-change::before{
+    content: "";
+ 
+    background-image: url('/assets/img/Image\ 1.png');
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 240px;
+      opacity: 0.7;
+} */
 
 .dataTable thead.bg-dark{
     background: #333 !important;
@@ -130,7 +172,7 @@ a.balance-scale{
 .text-cursor-none {
     cursor: auto !important;
 }
-.dropdown-menu.dropdown-menu-right.profile-dropdown.show
+.dropdown-menu.dropdown-menu-center.profile-dropdown.show
 {
     background-color: #333333 !important;
 }
@@ -1104,7 +1146,7 @@ a.balance:hover{
     padding: 10px;
     /* border-bottom: none; */
     border-bottom: 1px solid #041528 !important;
-    background:#112337!important;
+    background:#000!important;
 }
 .dash-tabd ul.my-nav-tabs li:nth-child(2) .desk-dash {
     display: inline-block;
@@ -1142,7 +1184,7 @@ a.balance:hover{
 }
 .dash-back-btn{
     font-size: 15px !important;
-    background: #041528 !important;
+    background: #059796 !important;
     color: #fff;
     margin-bottom: 0;
     font-weight: 500 !important;
@@ -1155,11 +1197,12 @@ a.balance:hover{
     height: 50px;
     width: 50px;
     align-items: center;
+    border-style: none;
 }
 .dash-back-btn:hover{
     background: #fff !important;
     color: #000 !important;
-    box-shadow: inset 1px 1px 7px 0 #000000;
+    /* box-shadow: inset 1px 1px 7px 0 #000000; */
 }
 .new-game {
     position: absolute;
@@ -1349,6 +1392,7 @@ ul.dash-ul li {
     width: 32px;
     height: 32px;
     border-radius: 0px;
+    background: #059796 !important;
 }
 .dash-div button span{
     color: #fff;
@@ -1512,7 +1556,14 @@ button.d-red-area:hover{
 .btn-dark-book:hover, .btn-success-book:hover{
     color: #fff !important;
 }
-.game-detail-acc .gda-div .card-header{padding: 0.6rem; background: #333333 !important;}
+.game-detail-acc .gda-div .card-header{
+    padding: 0.6rem;
+     /* background: #112337 !important; */
+     /* background: transparent linear-gradient(270deg, #000E1E 0%, #000C19 13%, #294354 100%) 0% 0% no-repeat padding-box; */
+     background: #059796;
+     border-bottom: 1px solid #103761;
+
+}
 .game-detail-acc .gda-div .card-header small{color:#fff !important;}
 .game-detail-acc .gda-div{border-bottom:1px solid #fff;}
 .game-detail-acc .gda-div:last-child{border:none;}
@@ -1524,7 +1575,7 @@ button.d-red-area:hover{
 }
 .game-detail-acc p.gd-event-title {
     text-transform: capitalize;
-    color: #000;
+    color: #ffff;
     font-weight: 600;
     line-height: 1.2;
     margin-bottom: 5px !important;
@@ -1673,7 +1724,7 @@ button.odd-btn p small { display: block; }
     padding: 1rem;
 }
 .game-detail-acc .card-body .row {
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid #fff;
     padding: 5px 0;
     cursor: pointer;
 }
@@ -2004,16 +2055,28 @@ p.jackpot-blink .blink-g{
 /* form */
 
 /*datable*/
-i.circle-green{color: #00ff00;}
+i.circle-green{color: green;}
 i.circle-blue{color: blue;}
-i.circle-red{color: #000;}
+i.circle-red{color: red;}
 table.dt-multi-display{
     width: 100% !important;
     
 }
 .ctm-datables table tr{
+    
     border: none;
 }
+/* .ctm-datables table tbody tr:nth-child(even){
+  
+    background: transparent linear-gradient(270deg, #000E1E 0%, #000C19 13%, #059796 100%) 0% 0% no-repeat padding-box;
+     
+}
+.ctm-datables table tbody tr:nth-child(odd){
+  
+    background: transparent linear-gradient(90deg, #000E1E 0%, #000C19 13%, #059796 100%) 0% 0% no-repeat padding-box;
+     
+} */
+
 .ctm-datables table tbody tr:hover{
     background: #059796 !important;
 }
@@ -2027,8 +2090,7 @@ table.dt-multi-display{
     font-size: 15px;
     font-weight: 900;
     padding: 5px 3px;
-    /* border: none; */
-    /* background-color: #333333; */
+    
 }
 .ctm-datables .table tbody tr.bg-red td, .ctm-datables .table tbody tr.bg-blue td{
     color: #000 !important;
@@ -2102,56 +2164,91 @@ p.remarks {
     margin: 0 auto;
     animation: fadeInRight 4s infinite;
 }
-.ctm-datables a.btn-w {
+.card button.btn-w {
     background: #ef6808;
     color: #fff !important;
     font-weight: 700;
+    /* padding: 8px 8px; */
+   
 }
-.ctm-datables a.btn-d {
+.card button.btn-d {
     background: #02b3ab;
     color: #fff !important;
     font-weight: 700;
+   
 }
-.ctm-datables a.btn-rp {
+  .card button.btn-rp {
     background: #c5001d;
     color: #fff !important;
     font-weight: 700;
+    
 }
-.ctm-datables a.btn-ch {
+.card button.btn-ch {
     background: #02b3ab;
     color: #fff !important;
     font-weight: 700;
+   
 }
-.ctm-datables a.btn-pl {
+.card button.btn-pl {
     background: #028422;
     color: #fff !important;
     font-weight: 700;
+   
 }
-.ctm-datables a.btn-3pl {
+.card button.btn-3pl {
     background: #028422;
     color: #fff !important;
     font-weight: 700;
+    
 }
-.ctm-datables a.btn-as {
+.card button.btn-as {
     background: #78003c;
     color: #fff !important;
     font-weight: 700;
+ 
+    
 }
-.ctm-datables a.btn-clock {
+.card button.btn-clock {
     background: #b500c1;
     color: #fff !important;
     font-weight: 700;
+    
 }
-.ctm-datables a.btn-sett1 {
+.card button.btn-sett1 {
     background: #6f02b3;
     color: #fff !important;
     font-weight: 700;
+   
 }
-.ctm-datables a.btn-sett2 {
+.card button.btn-sett2 {
     background: #000;
     color: #fff !important;
     font-weight: 700;
+  
 }
+.data-card{
+    /* min-width: 50rem; */
+  width: min-content;
+   background: #000;
+ }
+ 
+ @media (max-width:767.98px){
+     .data-card{
+         /* min-width: 20rem; */
+         /* width: max-content; */
+         width: 20rem;
+        background: #000;
+    
+      }
+      .participant-card{
+          margin-left: 25px;
+      }
+ }
+ 
+ .action{
+     background: red;
+ }
+
 .ctm-datables .dataTable a.btn {
     font-size: 12px;
     font-weight: 600 !important;
@@ -2479,8 +2576,32 @@ a.logout-menu:hover{
     }
     button.d-red-area, button.d-blue-area {
         font-size: 10px;
-        width: 16%;
+        width: 12%;
         padding: inherit;
+    }
+    button.d-blue-area{
+        background: #53A0E9;
+        border: none;
+        color: #fff;
+        width: 49px;
+        margin: 0px 1px 0px 7px;
+       height: 30px;
+        font-size: 11px;
+        border-radius: 0;
+        font-weight: 700;
+        /* margin: 0 1px; */
+    }
+   
+    button.d-red-area{
+        background: #FFA5A5;
+        border: none;
+        color: #fff;
+        width: 49px;
+        height: 30px;
+        font-size: 11px;
+        border-radius: 0px;
+        font-weight: 700;
+        margin: 0 2px;
     }
     .all-dash-tabs{
         padding: 0;
@@ -2751,13 +2872,13 @@ ul.nav-second-level {
     margin-left: 240px;
     overflow: hidden;
     padding: 0 15px 60px 15px;
-    min-height: 90vh;
+    min-height: 100vh;
     margin-top: 70px;
 }
 .left-side-menu {
     width: 240px;
     bottom: 0;
-    padding: 15px 0px;
+    padding: 0px 0px;
     position: fixed;
     -webkit-transition: all .2s ease-out;
     transition: all .2s ease-out;
@@ -3266,7 +3387,7 @@ ul.nav-second-level {
 }
 
 .top-searchbar{
-    margin-top: 18px;
+    margin: 18px 0px;
     border: 1px solid #059796;
     border-radius: 24px;
 }
@@ -3370,6 +3491,9 @@ top-searchbar input::placeholder{
     cursor: pointer
 }
 .navbar-custom .button-menu-mobile.disable-btn {
+    display: none
+}
+.navbar-custom .logo-mobile{
     display: none
 }
 .noti-scroll {
@@ -3535,7 +3659,7 @@ span.pro-user-name {
     font-size: 14px;
     text-transform: uppercase;
     vertical-align: middle;
-    background: #000E1E;
+    background: transparent;
 }
 .marquee-bg .btn-cmtry{
     float: right;
@@ -3586,8 +3710,15 @@ span.pro-user-name {
     }
     .navbar-custom .button-menu-mobile{
         display:block;
-        margin: 0px 30px;
+        margin: 0px 10px;
         color: #059796;
+    }
+    .navbar-custom .logo-mobile{
+        display:block;
+     
+    }
+    .navbar-custom .logo-mobile img{
+        margin: 22px 20px; 
     }
     .page-title-box .page-title {
         display: block;
@@ -6457,7 +6588,7 @@ table.dataTable tbody th.focus {
 .dataTables_info {
     font-weight: 600
 }
-div.dataTables_wrapper div.dataTables_info{padding: 0 !important;}
+div.dataTables_wrapper div.dataTables_info{padding: 0px !important;}
 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>td:first-child:before,
 table.dataTable.dtr-inline.collapsed>tbody>tr[role=row]>th:first-child:before {
     box-shadow: none;

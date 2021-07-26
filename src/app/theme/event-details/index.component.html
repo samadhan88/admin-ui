@@ -4,7 +4,7 @@
   <div class="row justify-content-between border-light border-left border-right border-bottom pb-1">
 
     <!--back & create-->
-    <div class="col-12 bg-light py-1 mb-1">
+    <div class="col-12 bg-dark py-1 mb-1">
       <h4 class="page-title text-dark">
         <button *ngIf="sport != 'live-games'" [routerLink]="['/']" [queryParams]="{ back: 'home'}" class="dash-back-btn mb-0 text-uppercase mr-1"><i class="fas fa-chevron-left"></i></button>
         <button *ngIf="cUserData?.role == 'ADMIN' || cUserData?.role == 'SV'" title="{{ eventData?.betAllowed == 1 ? 'Bet Allowed': 'Bet Not Allowed' }}" (click)="doBetAllowed(eventData?.eventId)"
@@ -40,14 +40,14 @@
         <div class="card mb-0">
           <!-- Binary Market -->
           <div *ngIf="binaryMarket" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <small class="text-light"> Binary</small>
               <a class="card-link card-anchor" data-toggle="collapse"  href="#binary" aria-expanded="true" aria-controls="fancy-two">
               </a>
             </div>
             <div id="binary" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <a *ngIf="uid == undefined" routerLink="/market-bet-list/binary/{{eventData?.eventId}}" class="btn btn-blue btn-dark odd-btn font-weight-bold" target="_blank">Bets</a>
@@ -113,7 +113,7 @@
         <div class="card mb-0">
           <!-- Match Odds -->
           <div *ngIf="matchOdd && checkAllowedSports('matchodd', eventData?.sportId)" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <button *ngIf="cUserData?.role == 'ADMIN' || cUserData?.role == 'SV'" (click)="doBetAllowedMarket(matchOdd?.marketId,'other_markets')" class="btn btn-success btn-xs"
                       [ngClass]="{'btn-danger': matchOdd?.bet_allowed != 1, 'btn-success': matchOdd?.bet_allowed == 1}" title="{{ matchOdd?.bet_allowed == 1 ? 'Bet Allowed': 'Bet Not Allowed' }}">
                 <i [ngClass]="{'fa-toggle-off': matchOdd?.bet_allowed != 1, 'fa-toggle-on': matchOdd?.bet_allowed == 1}" class="fa"></i>
@@ -123,7 +123,7 @@
             </div>
             <div id="match-odds" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <button *ngIf="cUserData?.role != 'C' && cUserData?.role != 'SV'" (click)="getBookDataMatchOdd(uid, matchOdd?.marketId, 'Match Odds')" [ngClass]="{ 'btn-dark-book' : checkMarket(matchOdd?.marketId) != true, 'btn-success-book' : checkMarket(matchOdd?.marketId) == true }" class="btn odd-btn font-weight-bold waves-effect" type="button" data-toggle="modal" data-target=".modal-s1">Book</button>
@@ -180,7 +180,7 @@
           <!-- Match Odds -->
           <!-- Completed Match -->
           <div *ngIf="completedMatch && ( eventData?.sportId == 1 || eventData?.sportId == 2 || eventData?.sportId == 4 )" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <button *ngIf="cUserData?.role == 'ADMIN' || cUserData?.role == 'SV'" (click)="doBetAllowedMarket(completedMatch?.marketId,'other_markets')" class="btn btn-success btn-xs"
                       [ngClass]="{'btn-danger': completedMatch?.bet_allowed != 1, 'btn-success': completedMatch?.bet_allowed == 1}" title="{{ completedMatch?.bet_allowed == 1 ? 'Bet Allowed': 'Bet Not Allowed' }}">
                 <i [ngClass]="{'fa-toggle-off': completedMatch?.bet_allowed != 1, 'fa-toggle-on': completedMatch?.bet_allowed == 1}" class="fa"></i>
@@ -190,7 +190,7 @@
             </div>
             <div id="completedMatch" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <button *ngIf="cUserData?.role != 'C' && cUserData?.role != 'SV'" (click)="getBookDataMatchOdd(uid, completedMatch?.marketId, 'Completed Match')" [ngClass]="{ 'btn-dark-book' : checkMarket(completedMatch?.marketId) != true, 'btn-success-book' : checkMarket(completedMatch?.marketId) == true }" class="btn odd-btn font-weight-bold waves-effect" type="button" data-toggle="modal" data-target=".modal-s1">Book</button>
@@ -248,7 +248,7 @@
           <!-- Completed Match -->
           <!-- Tied Match -->
           <div *ngIf="tiedMatch && ( eventData?.sportId == 1 || eventData?.sportId == 2 || eventData?.sportId == 4 )" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <button *ngIf="cUserData?.role == 'ADMIN' || cUserData?.role == 'SV'" (click)="doBetAllowedMarket(tiedMatch?.marketId,'other_markets')" class="btn btn-success btn-xs"
                       [ngClass]="{'btn-danger': tiedMatch?.bet_allowed != 1, 'btn-success': tiedMatch?.bet_allowed == 1}" title="{{ tiedMatch?.bet_allowed == 1 ? 'Bet Allowed': 'Bet Not Allowed' }}">
                 <i [ngClass]="{'fa-toggle-off': tiedMatch?.bet_allowed != 1, 'fa-toggle-on': tiedMatch?.bet_allowed == 1}" class="fa"></i>
@@ -258,7 +258,7 @@
             </div>
             <div id="tiedMatch" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <button *ngIf="cUserData?.role != 'C' && cUserData?.role != 'SV'" (click)="getBookDataMatchOdd(uid, tiedMatch?.marketId, 'Tied Match')" [ngClass]="{ 'btn-dark-book' : checkMarket(tiedMatch?.marketId) != true, 'btn-success-book' : checkMarket(tiedMatch?.marketId) == true }" class="btn odd-btn font-weight-bold waves-effect" type="button" data-toggle="modal" data-target=".modal-s1">Book</button>
@@ -316,7 +316,7 @@
           <!-- Tied Match -->
           <!-- Winner -->
           <div *ngIf="winner && eventData?.sportId == 4 " class="gda-div">
-              <div class="card-header bg-dark rounded-0">
+              <div class="card-header rounded-0">
                   <button *ngIf="cUserData?.role == 'ADMIN' || cUserData?.role == 'SV'" (click)="doBetAllowedMarket(winner?.marketId,'other_markets')" class="btn btn-success btn-xs"
                           [ngClass]="{'btn-danger': winner?.bet_allowed != 1, 'btn-success': winner?.bet_allowed == 1}" title="{{ winner?.bet_allowed == 1 ? 'Bet Allowed': 'Bet Not Allowed' }}">
                       <i [ngClass]="{'fa-toggle-off': winner?.bet_allowed != 1, 'fa-toggle-on': winner?.bet_allowed == 1}" class="fa"></i>
@@ -326,7 +326,7 @@
               </div>
               <div id="winner" class="collapse show">
                   <div class="card-body">
-                      <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                      <div class="row justify-content-between align-items-center mb-1 align-center">
                         <div class="col-xl-6 col-7 text-left">
                           <div class="button-list d-inline-flex">
                                   <button *ngIf="cUserData?.role != 'C' && cUserData?.role != 'SV'" (click)="getBookDataMatchOdd(uid, winner?.marketId, 'Winner')" [ngClass]="{ 'btn-dark-book' : checkMarket(winner?.marketId) != true, 'btn-success-book' : checkMarket(winner?.marketId) == true }" class="btn odd-btn font-weight-bold waves-effect" type="button" data-toggle="modal" data-target=".modal-s1">Book</button>
@@ -392,7 +392,7 @@
         <div class="card mb-0">
           <!-- Goals maker -->
           <div *ngFor="let item of goalsMaker; let iIndex = index" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <button *ngIf="cUserData?.role == 'ADMIN' || cUserData?.role == 'SV'" (click)="doBetAllowedMarket(item?.market_id,'other_markets')" class="btn btn-success btn-xs"
                       [ngClass]="{'btn-danger': item?.bet_allowed != 1, 'btn-success': item?.bet_allowed == 1}" title="{{ item?.bet_allowed == 1 ? 'Bet Allowed': 'Bet Not Allowed' }}">
                 <i [ngClass]="{'fa-toggle-off': item?.bet_allowed != 1, 'fa-toggle-on': item?.bet_allowed == 1}" class="fa"></i>
@@ -403,7 +403,7 @@
             </div>
             <div id="goals-maker-{{iIndex}}" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <button *ngIf="cUserData?.role != 'C' && cUserData?.role != 'SV'" (click)="getBookDataMatchOdd(uid, item?.market_id, 'Goals')" [ngClass]="{ 'btn-dark-book' : checkMarket(item?.market_id) != true, 'btn-success-book' : checkMarket(item?.market_id) == true }" class="btn odd-btn font-weight-bold waves-effect" type="button" data-toggle="modal" data-target=".modal-s1">Book</button>
@@ -465,7 +465,7 @@
         <div class="card mb-0">
           <!-- Set Market -->
           <div *ngFor="let item of setMarket; let iIndex = index" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <button *ngIf="cUserData?.role == 'ADMIN' || cUserData?.role == 'SV'" (click)="doBetAllowedMarket(item?.market_id,'other_markets')" class="btn btn-success btn-xs"
                       [ngClass]="{'btn-danger': item?.bet_allowed != 1, 'btn-success': item?.bet_allowed == 1}" title="{{ item?.bet_allowed == 1 ? 'Bet Allowed': 'Bet Not Allowed' }}">
                 <i [ngClass]="{'fa-toggle-off': item?.bet_allowed != 1, 'fa-toggle-on': item?.bet_allowed == 1}" class="fa"></i>
@@ -476,7 +476,7 @@
             </div>
             <div id="set-market-{{iIndex}}" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <button *ngIf="cUserData?.role != 'C' && cUserData?.role != 'SV'" (click)="getBookDataMatchOdd(uid, item?.market_id, 'Set Market')" [ngClass]="{ 'btn-dark-book' : checkMarket(item?.market_id) != true, 'btn-success-book' : checkMarket(item?.market_id) == true }" class="btn odd-btn font-weight-bold waves-effect" type="button" data-toggle="modal" data-target=".modal-s1">Book</button>
@@ -538,7 +538,7 @@
         <div class="card mb-0">
           <!-- Jackpot list -->
           <div *ngFor="let item of jackpotData;let i = index" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <small class="text-light"> {{item.title}}</small>
               <a class="card-link card-anchor" data-toggle="collapse" href="#jack-list-{{i}}" aria-expanded="false" aria-controls="jack-list">
               </a>
@@ -627,7 +627,7 @@
         <div class="card mb-0">
           <!-- Book maker -->
           <div *ngFor="let item of bookMaker; let iIndex = index" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <button *ngIf="cUserData?.role == 'ADMIN' || cUserData?.role == 'SV'" (click)="doBetAllowedMarket(item?.market_id,'bookmaker')" class="btn btn-success btn-xs"
                       [ngClass]="{'btn-danger': item?.bet_allowed != 1, 'btn-success': item?.bet_allowed == 1}" title="{{ item?.bet_allowed == 1 ? 'Bet Allowed': 'Bet Not Allowed' }}">
                 <i [ngClass]="{'fa-toggle-off': item?.bet_allowed != 1, 'fa-toggle-on': item?.bet_allowed == 1}" class="fa"></i>
@@ -638,7 +638,7 @@
             </div>
             <div id="book-maker-{{iIndex}}" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <button *ngIf="cUserData?.role != 'C' && cUserData?.role != 'SV'" (click)="getBookDataBookMaker(uid, item?.market_id, item?.marketName)" [ngClass]="{ 'btn-dark-book' : checkMarket(item?.market_id) != true, 'btn-success-book' : checkMarket(item?.market_id) == true }" class="btn odd-btn font-weight-bold waves-effect" type="button" data-toggle="modal" data-target=".modal-s1">Book</button>
@@ -699,14 +699,14 @@
         <div class="card mb-0">
           <!-- Fancy 2 -->
           <div *ngIf="fancy2Market && checkAllowedSports('fancy2', eventData?.sportId)" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <small class="text-light"> Session</small>
               <a class="card-link card-anchor" data-toggle="collapse"  href="#fancy-two" aria-expanded="true" aria-controls="fancy-two">
               </a>
             </div>
             <div id="fancy-two" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <a *ngIf="uid == undefined" routerLink="/market-bet-list/fancy2/{{eventData?.eventId}}" class="btn btn-blue btn-dark odd-btn font-weight-bold" target="_blank">Bets</a>
@@ -766,14 +766,14 @@
 
           <!-- Fancy 1 -->
           <div *ngIf="fancyMarket && eventData?.sportId == 4 " class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <small class="text-light"> Fancy </small>
               <a class="card-link card-anchor" data-toggle="collapse"  href="#fancy-one" aria-expanded="true" aria-controls="fancy-one">
               </a>
             </div>
             <div id="fancy-one" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <a *ngIf="uid == undefined" routerLink="/market-bet-list/fancy/{{eventData?.eventId}}" class="btn btn-blue btn-dark odd-btn font-weight-bold" target="_blank">Bets</a>
@@ -833,14 +833,14 @@
 
           <!-- Ball by ball session -->
           <div *ngIf="ballSession && eventData?.sportId == 4" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <small class="text-light"> Ball By Ball</small>
               <a class="card-link card-anchor" data-toggle="collapse"  href="#bb-session" aria-expanded="true" aria-controls="bb-session">
               </a>
             </div>
             <div id="bb-session" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <a *ngIf="uid == undefined" routerLink="/market-bet-list/ball/{{eventData?.eventId}}" class="btn btn-blue btn-dark odd-btn font-weight-bold" target="_blank">Bets</a>
@@ -905,14 +905,14 @@
 
           <!-- Fancy 3 -->
           <div *ngIf="fancy3Market && checkAllowedSports('fancy3', eventData?.sportId)" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <small class="text-light"> Other Market </small>
               <a class="card-link card-anchor" data-toggle="collapse"  href="#fancy-three" aria-expanded="true" aria-controls="fancy-three">
               </a>
             </div>
             <div id="fancy-three" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <a *ngIf="uid == undefined" routerLink="/market-bet-list/fancy3/{{eventData?.eventId}}" class="btn btn-blue btn-dark odd-btn font-weight-bold" target="_blank">Bets</a>
@@ -972,14 +972,14 @@
 
           <!-- Odd Even -->
           <div *ngIf="oddEvenMarket && ( eventData?.sportId == 4 )" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <small class="text-light"> Odd Even Market </small>
               <a class="card-link card-anchor" data-toggle="collapse"  href="#odd-even" aria-expanded="true" aria-controls="fancy-three">
               </a>
             </div>
             <div id="odd-even" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <a *ngIf="uid == undefined" routerLink="/market-bet-list/oddeven/{{eventData?.eventId}}" class="btn btn-blue btn-dark odd-btn font-weight-bold" target="_blank">Bets</a>
@@ -1039,14 +1039,14 @@
 
           <!-- Khado session -->
           <div *ngIf="khadoSession && ( eventData?.sportId == 4 || eventData?.sportId == 10 )" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <small class="text-light"> Khado </small>
               <a class="card-link card-anchor" data-toggle="collapse"  href="#kd-session" aria-expanded="true" aria-controls="kd-session">
               </a>
             </div>
             <div id="kd-session" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <a *ngIf="uid == undefined" routerLink="/market-bet-list/khado/{{eventData?.eventId}}" class="btn btn-blue btn-dark odd-btn font-weight-bold" target="_blank">Bets</a>
@@ -1116,7 +1116,7 @@
       <div *ngIf="virtualCricket && ( eventData?.sportId == 1 || eventData?.sportId == 2 || eventData?.sportId == 4 || eventData?.sportId == 6 )" id="accordion" class="accordion game-detail-acc">
         <div class="card mb-0">
           <div *ngFor="let item of virtualCricket; let iIndex = index" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <button *ngIf="cUserData?.role == 'ADMIN' || cUserData?.role == 'SV'" (click)="doBetAllowedMarket(item?.market_id,'virtual_session')" class="btn btn-success btn-xs"
                       [ngClass]="{'btn-danger': item?.bet_allowed != 1, 'btn-success': item?.bet_allowed == 1}" title="{{ item?.bet_allowed == 1 ? 'Bet Allowed': 'Bet Not Allowed' }}">
                 <i [ngClass]="{'fa-toggle-off': item?.bet_allowed != 1, 'fa-toggle-on': item?.bet_allowed == 1}" class="fa"></i>
@@ -1127,7 +1127,7 @@
             </div>
             <div id="virtual-cricket-{{iIndex}}" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <a *ngIf="uid == undefined" routerLink="/market-bet-list/virtual-cricket/{{eventData?.eventId}}/{{item?.market_id}}" class="text-white btn-blue btn odd-btn font-weight-bold" target="_blank">Bets</a>
@@ -1187,14 +1187,14 @@
         <div class="card mb-0">
           <!-- Meter Fancy -->
           <div *ngIf="meterFancy && checkAllowedSports('meter', eventData?.sportId)" class="gda-div">
-            <div class="card-header bg-dark rounded-0">
+            <div class="card-header rounded-0">
               <small class="text-light"> Meter</small>
               <a class="card-link card-anchor" data-toggle="collapse"  href="#meter" aria-expanded="true" aria-controls="meter">
               </a>
             </div>
             <div id="meter" class="collapse show">
               <div class="card-body">
-                <div class="row justify-content-between align-items-center mb-1 bg-light align-center">
+                <div class="row justify-content-between align-items-center mb-1 align-center">
                   <div class="col-xl-6 col-7 text-left">
                     <div class="button-list d-inline-flex">
                       <a *ngIf="uid == undefined" routerLink="/market-bet-list/meter/{{eventData?.eventId}}" class="btn btn-blue btn-dark odd-btn font-weight-bold" target="_blank">Bets</a>

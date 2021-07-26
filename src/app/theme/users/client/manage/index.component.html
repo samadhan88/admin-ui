@@ -1,7 +1,7 @@
 <!-- Start Content-->
 <div class="container-fluid">
 
-  <div class="row justify-content-between ">
+  <div class="row m-0 justify-content-between ">
 
     <!--back & create-->
     <div class="col-7 py-1">
@@ -17,12 +17,12 @@
     </div>
     <!--back & create-->
 
-    <div class="col-xl-12 py-2 ctm-datables" style="background: #112337;">
-      <table id="{{dataTableId}}" class="table w-100 nowrap table-hover">
+    <!-- <div class="col-xl-12 py-2 ctm-datables">
+      <table id="{{dataTableId}}" class="table w-100 nowrap table-hover ">
         <thead class="bg-danger">
         <tr class="text-white">
-          <th data-toggle="true">#</th>
-          <th>Name [username]</th>
+          <th data-toggle="true"> <b> # </b>   </th> 
+          <th class="text-left">Name [username]</th>
           <th>Parent</th>
           <th>M/C (%)</th>
           <th>P&L Balance</th>
@@ -35,7 +35,7 @@
         </thead>
         <tbody>
 
-        <tr *ngFor="let item of aList; let i = index;">
+        <tr *ngFor="let item of aList; let i = index;" class="dropdown">
           <td>{{ i + page.start }}</td>
           <td>
             <i *ngIf="item.isActive == 1" class="mdi mdi-circle circle-green mr-1" title="Active"></i>
@@ -79,19 +79,59 @@
             </div>
           </td>
         </tr>
-        </tbody>
-        <!--<tfoot>
-         <tr class="active">
-            <td colspan="5">
-              <div class="text-right">
-                <ul class="pagination pagination-rounded justify-content-end footable-pagination m-t-10 mb-0"></ul>
-              </div>
-            </td>
-          </tr>
-        </tfoot>-->
+     </tbody>  
       </table>
-    </div>
+    </div> -->
     <!-- end .table-responsive-->
+    <div *ngIf="isEmpty" class=" card col-12 text-center text-capitalize text-white p-3">
+      No Data Available
+    </div>
+
+    <div *ngFor="let item of aList; let i = index;" class="card col-md-2 col-10 mr-1 text-center text-white text-capitalize p-2 participant-card">
+      <p>
+        <i *ngIf="item.isActive == 1" class="mdi mdi-circle circle-green mr-1" title="Active"></i>
+        <i *ngIf="item.isActive == 2" class="mdi mdi-circle circle-blue mr-1" title="Logged In"></i>
+        <i *ngIf="item.isActive == 3" class="mdi mdi-circle circle-red mr-1" title="Logged Out"></i>
+
+        Name [username] :{{item.name}} [{{item.username}}]
+      </p>
+      <p> Parent :{{item.pName}} </p>
+      <p>M/C (%) :{{item.mc}} % </p>
+      <p>P&L Balance :{{item.plBalance}}</p>
+      <p>Available :{{item.available}}</p>
+      <p>Expose :{{item.expose}}</p>
+      <p>My Wallet :{{item.balance}}</p>
+      <p>Remark :{{item.remark}}</p>
+     <div class="text-center">
+    
+      <div class="btn-group dropright">
+        <button type="button" class="action border-0 text-white px-2 py-1 rounded dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Action
+        </button> 
+        <div class="dropdown-menu bg-dark text-center" aria-labelledby="dropdownMenuButton">
+          <a class="dropdown-item text-white" (click)="doStatusUpdate(item.id, 1)"  >{{item.isBlock.text}}</a>
+          <a class="dropdown-item text-white" (click)="doStatusUpdate(item.id, 2)"  >{{item.isLock.text}}</a>
+          <a class="dropdown-item text-white" routerLink="/current-bets/{{item.id}}"  >Bet History </a>
+          <a class="dropdown-item text-white" routerLink="/users/client/setting/{{item.id}}" >Setting</a>
+          <a class="dropdown-item text-white" (click)="doStatusDelete(item.id)"  >Delete</a>
+          <a class="dropdown-item text-white" routerLink="/users/action/withdrawal/{{item.id}}"  >Withdrawal chips</a>
+          <a class="dropdown-item text-white" routerLink="/users/action/deposit/{{item.id}}"  >Deposit chips</a>
+          <a class="dropdown-item text-white" routerLink="/users/action/reset-password/{{item.id}}"  >Reset Password</a>
+          <a class="dropdown-item text-white" routerLink="/reports/chip-history/{{item.id}}"  >Chip History</a>
+          <a class="dropdown-item text-white" routerLink="/reports/profit-loss/{{item.id}}"  >Profit Loss</a>
+          <a class="dropdown-item text-white" routerLink="/reports/casino-profit-loss/{{item.id}}"  >Casino Profit Loss</a>
+          <a class="dropdown-item text-white" routerLink="/reports/teenpatti-profit-loss/999/{{item.id}}"  >Indian casino Profit Loss</a>
+          <a class="dropdown-item text-white" routerLink="/reports/teenpatti-profit-loss/99/{{item.id}}"  >Exchange Game Profit Loss</a>
+          <a class="dropdown-item text-white" routerLink="/reports/account-statement/{{item.id}}"  >Account Statement</a>
+       
+        </div>
+      </div>
+ 
+
+
+
+    </div>
+    </div>
   </div>
   <!-- end row -->
 </div>
