@@ -27,7 +27,7 @@
               <div class="col-md-3 col-6 dash-col-3">
                 <a (click)="isActiveTabs = 'market';" (click)="getDataList( 'market' )">
                   <div class="widget-rounded-circle bg-card">
-                    <p > My Market </p>
+                    <p class="text-center" > My Market </p>
                   </div>
                 </a>
               </div>
@@ -35,7 +35,7 @@
               <div *ngFor="let item of dataList"  class="col-md-3 col-6 dash-col-3">
                 <a (click)="isActiveTabs = item.slug;" (click)="getDataList( item.slug )">
                   <div class="widget-rounded-circle bg-card">
-                    <p>{{ item.slug}} </p>
+                    <p class="text-center">{{ item.slug}} </p>
                    
                   </div>
                 </a>

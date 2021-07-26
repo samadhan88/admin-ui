@@ -20,7 +20,7 @@
           <th>#</th>
           <th>Key</th>
           <th>Value</th>
-          <th>Action</th>
+          <th class="text-center">Action</th>
         </tr>
         </thead>
         <tbody>
@@ -28,21 +28,21 @@
           <td>{{ i + page.start }}</td>
           <td>{{item.key}}</td>
           <td style="white-space: unset;">{{item.value}}</td>
-          <td class="sm-buttons" nowrap="nowrap">
+          <td class="sm-buttons text-center" nowrap="nowrap">
             <div>
-              <a (click)="changeStatus(item)" class="btn btn-xs btn-white border border-{{item.status.class1}}" title="{{item.status.text}}">
+              <a (click)="changeStatus(item)" class="btn btn-xs btn-white text-white border-success border border-{{item.status.class1}}" title="{{item.status.text}}">
                 <i class="fa {{item.status.class2}}"></i>
               </a>
-              <a *ngIf="item.form_type === 0" (click)="updateSetting(item)" class="btn btn-xs btn-white border border-success" title="Edit">
+              <a *ngIf="item.form_type === 0" (click)="updateSetting(item)" class="btn btn-xs text-white btn-white border border-success" title="Edit">
                 <i class="fa fa-edit"></i>
               </a>
-              <a *ngIf="item.form_type === 1" title="Edit" (click)="updateSetting(item)" class="btn btn-xs btn-white border border-success">
+              <a *ngIf="item.form_type === 1" title="Edit" (click)="updateSetting(item)" class="btn btn-xs text-white btn-white border border-success">
                 <i class="mdi mdi-settings-outline"></i>
               </a>
-              <a *ngIf="item.form_type === 2" title="Edit" (click)="updateSetting(item)" class="btn btn-xs btn-white border border-success">
+              <a *ngIf="item.form_type === 2" title="Edit" (click)="updateSetting(item)" class="btn btn-xs btn-white text-white border border-success">
                 <i class="mdi mdi-settings-outline"></i>
               </a>
-              <a *ngIf="item.form_type === 3" title="Edit" (click)="updateSetting(item)" class="btn btn-xs btn-white border border-success">
+              <a *ngIf="item.form_type === 3" title="Edit" (click)="updateSetting(item)" class="btn btn-xs text-white btn-white border border-success">
                 <i class="mdi mdi-settings-outline"></i>
               </a>
             </div>
