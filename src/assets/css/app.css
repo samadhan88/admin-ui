@@ -2080,7 +2080,7 @@ table.dt-multi-display{
 .ctm-datables table tbody tr:hover{
     background: #059796 !important;
 }
-.ctm-datables .dataTables_wrapper .dataTables_length label, .ctm-datables .dataTables_wrapper .dataTables_filter label{text-transform: capitalize !important; color: #000;}
+.ctm-datables .dataTables_wrapper .dataTables_length label, .ctm-datables .dataTables_wrapper .dataTables_filter label{text-transform: capitalize !important; color: #fff;}
 .ctm-datables .table thead tr th{
     text-align: left;
     color: #fff !important;
