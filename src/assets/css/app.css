@@ -2835,10 +2835,11 @@ a.logout-menu:hover{
 }
 ul.nav-second-level {
     background: transparent linear-gradient(90deg, #294354 0%, #000C19 100%) 0% 0% no-repeat padding-box;
+    
 }
 .nav-second-level li a,
 .nav-thrid-level li a {
-    color: #000;
+    color: #fff;
     text-transform: capitalize;
     display: block;
     padding: 13px 25px;
@@ -2850,10 +2851,17 @@ ul.nav-second-level {
     font-weight: 500;
    
 }
+.nav-second-level li a:hover,
+.nav-thrid-level li a:hover{
+    background: transparent linear-gradient(270deg, #000E1E 0%, #000C19 13%, #059796 100%) 0% 0% no-repeat padding-box;
+}
+
 .nav-second-level li a i,
 .nav-thrid-level li a i{
     margin-right: 15px;
+    
 }
+
 /* .nav-second-level li a:focus,
 .nav-second-level li a:hover,
 .nav-thrid-level li a:focus,
