@@ -59,6 +59,10 @@ const routes: Routes = [
                 loadChildren: './current-bets/index.module#CurrentBetsModule'
             },
             {
+                path: 'add-event',
+                loadChildren: './add-event/index.module#AddEventModule'
+            },
+            {
                 path: 'sport-block-unblock',
                 loadChildren: './sport-block-unblock/index.module#SportBlockUnblockModule'
             },

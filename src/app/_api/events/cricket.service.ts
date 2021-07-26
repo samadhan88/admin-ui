@@ -71,9 +71,9 @@ export class CricketService {
   }
 
 
-  cricketeventListLoad(data): Observable<JSON> {
+  cricketeventListLoad(data,url): Observable<JSON> {
     const httpRequestModel = new HttpRequestModel();
-    httpRequestModel.url = 'cricketeventlist';
+    httpRequestModel.url = url;
     httpRequestModel.method = 'GET';
     httpRequestModel.body = data;
     httpRequestModel.header = 'Auth';
@@ -83,7 +83,7 @@ export class CricketService {
     processDisplay.loaderMessage =  'Loading Data!';
     processDisplay.responseMessage = false;
 
-    return this.http.init(httpRequestModel, processDisplay);
+    return this.http.initList(httpRequestModel, processDisplay);
   }
 
 }
