@@ -9,8 +9,8 @@
         "lint": "ng lint",
         "e2e": "ng e2e",
         "build-prod-patch": "npm version patch && node ./replace.build.js && ng build — prod — base-href=./ && node ./versioning.build.js",
-        "build-prod-no-patch": "node ./replace.build.js && ng build --prod --base-href=./ && node ./versioning.build.js",
-        "build-dev-patch": "npm version patch && node replace.build.js && ng build --configuration=dev --base-href=./ && node versioning.build.js"
+        "build-dev-patch": "npm version patch && node ./replace.build.js && ng build — configuration=dev — base-href=./ && node ./versioning.build.js",
+        "build-prod-no-patch": "node ./replace.build.js && ng build --prod --base-href=./ && node ./versioning.build.js"
     },
     "private": true,
     "dependencies": {
@@ -32,6 +32,7 @@
         "i": "^0.3.6",
         "jquery": "^3.4.1",
         "jquery.flot": "^0.8.3",
+        "jw-angular-pagination": "^1.2.0",
         "moment": "^2.29.1",
         "ngx-infinite-scroll": "^9.1.0",
         "ngx-spinner": "^9.0.2",

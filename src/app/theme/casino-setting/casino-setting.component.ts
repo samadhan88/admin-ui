@@ -61,6 +61,7 @@ export class CasinoSettingComponent implements OnInit, AfterViewInit, OnDestroy 
   }
 
   applyFilters() {
+    console.log('Inside applyFilters of casino-setting' );
     this.service.getCasinoSetting().subscribe((res) => this.onSuccess(res));
   }
 

@@ -70,6 +70,7 @@ export class SettingService {
   // casino Setting
 
   getCasinoSetting(): Observable<JSON> {
+    console.log('Inside getCasinoSetting of SettingService:');
     const httpRequestModel = new HttpRequestModel();
     httpRequestModel.url = 'setting/casino/manage'; // users controller/
     httpRequestModel.method = 'GET';

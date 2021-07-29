@@ -39,8 +39,9 @@ export class CricketService {
   }
 
   createnewsportevent(data): Observable<JSON> {
+    //console.log('Inside createnewsportevent of CricketService data Is:' + JSON.stringify(data));
     const httpRequestModel = new HttpRequestModel();
-    httpRequestModel.url = 'createnewsport'; // events/cricket/
+    httpRequestModel.url = 'add-Events'; // events/cricket/
     httpRequestModel.method = 'POST';
     httpRequestModel.body = data;
     httpRequestModel.header = 'Auth';
