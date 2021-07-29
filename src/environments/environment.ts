@@ -6,10 +6,14 @@ export const environment = {
   production: false,
   version: '1.1.12',
   baseUrl: 'http://65.0.199.160/DevLiveLineAdmin/public/api/',
+  base1Url:'http://65.0.199.160/DevRoyalhubClient/public/api/',
   nodeUrl: ' http://65.0.199.160:3000/m/',
 };
 
 /*
+http://65.0.199.160/DevRoyalhubClient/public/api/get-Event-Data-Cricket
+
+check this api 
  * For easier debugging in development mode, you can import the following file
  * to ignore zone related error stack frames such as `zone.run`, `zoneDelegate.invokeTask`.
  *

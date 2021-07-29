@@ -171,7 +171,7 @@
             <div class="row mx-0 align-items-center text-center">
 
           
-              <div (click)="isActiveTabs = 'market';" (click)="getDataList( 'market' )" class="col-md-4 col-6 dash-col-3">
+              <div (click)="isActiveTabs = 'market';" (click)="getDataList( 'market' )" class="col-md-4 col-11 dash-col-3">
                 <a >
                   <div class="widget-rounded-circle bg-card">
                    <p > My Market </p>
@@ -180,7 +180,7 @@
                 </a>
               </div>
 
-              <div *ngFor="let item of dataList" class="col-md-4 col-6 dash-col-3" (click)="isActiveTabs = item.slug;" (click)="getDataList( item.slug )">
+              <div *ngFor="let item of dataList" class="col-md-4 col-11 dash-col-3 text-capitalize" (click)="isActiveTabs = item.slug;" (click)="getDataList( item.slug )">
                 <a >
                   <div class="widget-rounded-circle bg-card">
                     <!-- <img class="img-fluid" [src]="item.image" alt=""> -->
@@ -255,14 +255,14 @@
                   [ngClass]="{'btn-success-unblock': !item?.isBlock,'btn-danger-block': item?.isBlock}" class="btn pr-0"
                   id="DashButtonGame">
                   <span (click)="doSportBlock(item?.sportId,item?.isBlock)" class="btn-label mr-0">
-                    <i class="mdi" [ngClass]="{'mdi-check-all': !item?.isBlock,'mdi-block-helper': item?.isBlock}"></i>
+                    <i class="mdi" [ngClass]="{'mdi-minus': !item?.isBlock,'mdi-block-helper': item?.isBlock}"></i>
                   </span>
                 </button>
                 <b class="text-light ml-2 text-uppercase font-weight-bold">{{item.name}}</b>
               </div>
 
               <!--new design-->
-              <div *ngFor="let event of eventList" class="row mx-0 text-capitalize py-1" style="background: #112337;">
+              <div *ngFor="let event of eventList" class="row mx-0 text-capitalize py-1" style="background: rgba(0,0,0 ,0.4);">
                 <div class="col-md-5 align-self-center">
                   <div class="eventlist-name">
                     <span class="tn-icons d-flex">
@@ -270,7 +270,7 @@
                         [ngClass]="{'btn-success-unblock': !event?.isBlock,'btn-danger-block': event?.isBlock}"
                         type="button" class="btn p-1 lh-08" id="DashButtonGame">
                         <i class="mdi"
-                          [ngClass]="{'mdi-check-all': !event?.isBlock,'mdi-block-helper': event?.isBlock}"></i>
+                          [ngClass]="{'mdi-minus': !event?.isBlock,'mdi-block-helper': event?.isBlock}"></i>
                       </button>
                       <button title="Setting"
                         *ngIf="cUserData?.role === 'ADMIN' && (item.slug != 'live-games' && item.slug != 'live-games2' && item.slug != 'election' && item.slug != 'casino')"

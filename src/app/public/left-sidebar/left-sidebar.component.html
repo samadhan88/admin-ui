@@ -27,7 +27,12 @@
                     </li>
                   </ul>
                 </li>
-
+                <li>   
+               <a  class="mainmenuother activemenu"  routerLink="/add-event" id="2">
+                        <i class="fa fa-plus"></i>
+                        <span> Add Event </span>
+                  </a>
+                </li>
               </ul>
              
               <div class="btn-group balance-details my-2" role="group" aria-label="Basic example">
@@ -35,56 +40,105 @@
                
                 <button type="button" class="btn btn-right btn-secondary">P/L <br> 56,012 </button>
               </div>
+              <a class="nav-link top-searchbar d-sm-none d-block" *ngIf="user?.role !== 'SV'">
+                <div class="input-group">
+                  <input type="text" class="form-control user-search-val" placeholder="Search Username | Min 2 Char">
+                  <div class="input-group-prepend">
+                    <button class="btn" type="button" (click)="submitForm()"><i class="fa fa-search" style="color: #6C829A;"></i></button>
+                  </div>
+                </div>
+              </a>
             <!-- <div class="setting-btn">
                 <img src="/assets/img/setting.png" alt="setting btn" role="button" class="my-3">
             </div> -->
-            <div class="btn-group dropup">
+
+            <!-- <div class="btn-group dropup">
                 <button class="setting-btn " type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> 
                     <div class="setting">
-                    <span ><img src="../../../assets/img/Group 45.png" class="setting-img m-1"> </span>
+                    <span ><img src="/assets/img/Group 45.png" class="setting-img m-1"> </span>
                     <span >  <p class="setting-text"> Setting</p> </span>
                   </div>
                    </button>
 
                    <div class="dropdown-menu dropdown-menu-center profile-dropdown ">
-                    <!-- item-->
+                
                     <div class="dropdown-header noti-title">
                       <h6 class="text-overflow m-0">Welcome! <b>{{userData?.name}}</b></h6>
                     </div>
             
                     <hr class="m-0">
-            
-                    <!-- item-->
                     <a *ngIf="userData?.role !== 'SV'" routerLink="/users/client" class="dropdown-item notify-item">
-                      <i class="mdi mdi-account"></i>
-                      <span>Client List</span>
+                        <i class="mdi mdi-account"></i>
+                        <span>Client List</span>
+                      </a>
+                    <a class="dropdown-item"  routerLink="/casino-setting">
+                        <i class="mdi mdi-settings"></i>
+                        <span>Casino Setting</span>
                     </a>
-                    
-                    <a *ngIf="userData?.role == 'ADMIN'" routerLink="/casino-setting" class="dropdown-item notify-item">
-                      <i class="mdi mdi-settings"></i>
-                      <span>Casino Setting</span>
-                    </a>
-                    <a *ngIf="userData?.role == 'ADMIN'" routerLink="/setting/manage" class="dropdown-item notify-item">
-                      <i class="mdi mdi-settings"></i>
-                      <span>Settings</span>
-                    </a>
-                    <a *ngIf="userData?.role == 'ADMIN'" routerLink="/reports/activity-log" class="dropdown-item notify-item">
-                      <i class="fa fa-bell"></i>
-                      <span>Activity Log <span class="red" *ngIf="userData?.activityLogCount > '0'">({{userData?.activityLogCount}})</span></span>
-                    </a>
-                    <a routerLink="/users/action/change-password/{{userData?.uid}}" class="dropdown-item notify-item">
-                      <i class="mdi mdi-lock"></i>
-                      <span>Change Password</span>
-                    </a>
+                    <a  routerLink="/setting/manage" class="dropdown-item notify-item">
+                        <i class="mdi mdi-settings"></i>
+                        <span>Settings</span>
+                      </a>
+                      <a  routerLink="/reports/activity-log" class="dropdown-item notify-item">
+                        <i class="fa fa-bell"></i>
+                        <span>Activity Log <span class="red" *ngIf="userData?.activityLogCount > '0'">({{userData?.activityLogCount}})</span></span>
+                      </a>
+                      <a routerLink="/users/action/change-password/{{userData?.uid}}" class="dropdown-item notify-item">
+                        <i class="mdi mdi-lock"></i>
+                        <span>Change Password</span>
+                      </a>
+
                     <a  class="dropdown-item notify-item logout-menu">
-                      <i class="mdi mdi-logout"></i>
-                      <span>Logout</span>
-                    </a>
-            
+                        <i class="mdi mdi-logout"></i>
+                        <span>Logout</span>
+                      </a>
                   </div>
+            </div> -->
+<ul class="list-unstyled">
+    <li class="btn-group dropup notification-list">
+        <button class="setting-btn " type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> 
+            <div class="setting">
+            <span ><img src="/assets/img/Group 45.png" class="setting-img m-1"> </span>
+            <span >  <p class="setting-text"> Setting</p> </span>
+          </div>
+           </button>
+    <div class="dropdown-menu dropdown-menu-center profile-dropdown ">
+    
+      <div class="dropup-header noti-title">
+        <h6 class="text-overflow m-0">Welcome! <b>{{userData?.name}}</b></h6>
+      </div>
 
+      <hr class="m-0">
 
-            </div>
+     
+      <a *ngIf="userData?.role !== 'SV'" routerLink="/users/client" class="dropdown-item notify-item">
+        <i class="mdi mdi-account"></i>
+        <span>Client List</span>
+      </a>
+      <a  routerLink="/casino-setting" class="dropdown-item notify-item">
+        <i class="mdi mdi-settings"></i>
+        <span>Casino Setting</span>
+      </a>
+      <a  routerLink="/setting/manage" class="dropdown-item notify-item">
+        <i class="mdi mdi-settings"></i>
+        <span>Settings</span>
+      </a>
+      <a  routerLink="/reports/activity-log" class="dropdown-item notify-item">
+        <i class="fa fa-bell"></i>
+        <span>Activity Log <span class="red" *ngIf="userData?.activityLogCount > '0'">({{userData?.activityLogCount}})</span></span>
+      </a>
+      <a routerLink="/users/action/change-password/{{userData?.uid}}" class="dropdown-item notify-item">
+        <i class="mdi mdi-lock"></i>
+        <span>Change Password</span>
+      </a>
+      <a class="dropdown-item notify-item logout-menu">
+        <i class="mdi mdi-logout"></i>
+        <span>Logout</span>
+      </a>
+
+    </div>
+  </li>
+</ul>
 
             <hr style="width:70%;border: 1px solid #294354;;">
 
@@ -101,14 +155,15 @@
             </div>
 
             <!-- User box -->
-            <a class="nav-link top-searchbar d-sm-none d-block" *ngIf="user?.role !== 'SV'">
+            <!-- <a class="nav-link top-searchbar d-sm-none d-block" *ngIf="user?.role !== 'SV'">
                 <div class="input-group">
                     <input type="text" class="form-control user-search-val2" placeholder="Search By Username">
                     <div class="input-group-prepend">
                         <button class="btn" type="button" (click)="submitForm()"><i class="mdi mdi-search-web"></i></button>
                     </div>
                 </div>
-            </a>
+            </a> -->
+            
         </div>
         <!-- End Sidebar -->
         <div class="clearfix"></div>
@@ -195,6 +250,6 @@
                     </table>
                 </div>
             </div>
-        </div><!-- /.modal-content -->
-    </div><!-- /.modal-dialog -->
-</div><!-- /.modal -->
+        </div>
+    </div>
+</div>

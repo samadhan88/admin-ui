@@ -3,6 +3,7 @@ import {ActionService, DashboardService, LoginService, UserDataService} from '..
 import {AuthIdentityService, ToastrService} from './../../_services/index';
 import {Router} from '@angular/router';
 import swal from 'sweetalert2';
+import { CasinoProfitLossComponent } from 'src/app/theme/reports/casino-profit-loss/index.component';
 
 declare var $;
 
@@ -61,6 +62,9 @@ export class HeaderComponent implements OnInit, OnDestroy {
         if (response.status !== undefined) {
             if (response.status === 1) {
                 this.userData = response.data;
+            
+                console.log('Inside left sidebar component' + JSON.stringify(this.userData));
+                
                 window.localStorage.setItem('commentary', response.data.commentary);
                 window.localStorage.setItem('lastcomm', response.data.lastcomm);
                 window.localStorage.setItem('api_call_timing', JSON.stringify(response.data.api_call_timing));

@@ -72,7 +72,7 @@ export class HttpService {
     // Dev URL
     baseUrl =  environment.baseUrl;    //dev
     nodeUrl = environment.nodeUrl;                        //dev - odds
-
+    base1Url =  environment.base1Url;
     // nodeUrl = 'http://15.207.184.33:8180/m/';        //localhost
 
   /* Live URL */
@@ -186,6 +186,18 @@ export class HttpService {
     }
     return this.request(this.baseUrl + httpRequest.url, options);
   }
+
+  initList(httpRequest: HttpRequestModel, display: HttpRequestProcessDisplay): Observable<any> {
+    this.display = display;
+    let options = this.requestOptions(httpRequest);
+
+    if (httpRequest.body !== undefined && httpRequest.body.status !== undefined && httpRequest.body.status === true) {
+      httpRequest.body = '';
+      return this.request(httpRequest.url, options);
+    }
+    return this.request(this.base1Url + httpRequest.url, options);
+  }
+
 
   initNode(httpRequest: HttpRequestModel, display: HttpRequestProcessDisplay): Observable<any> {
     this.display = display;
