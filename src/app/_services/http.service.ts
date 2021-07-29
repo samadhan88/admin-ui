@@ -179,7 +179,7 @@ export class HttpService {
   init(httpRequest: HttpRequestModel, display: HttpRequestProcessDisplay): Observable<any> {
     this.display = display;
     let options = this.requestOptions(httpRequest);
-
+        //console.log('Inside http service value of url is:' + JSON.stringify(this.baseUrl + httpRequest.url));
     if (httpRequest.body !== undefined && httpRequest.body.status !== undefined && httpRequest.body.status === true) {
       httpRequest.body = '';
       return this.request(httpRequest.url, options);
@@ -227,7 +227,8 @@ export class HttpService {
     if ( url.includes('account-statement-month') ) {
       timeOutVal = 120000;
     }
-    return this.http.request(option.method, url, option)
+
+    return this.http.request(option.method, url, option)       
       .pipe(
         timeout(timeOutVal),
         map((response: any) => this.mapResponse(response)),
@@ -238,6 +239,7 @@ export class HttpService {
           },
           (error: any) => {
             this.onError(error);
+            console.error(error);
           }
         )
       );

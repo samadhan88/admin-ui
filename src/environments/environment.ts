@@ -12,12 +12,13 @@ export const environment = {
 
 /*
 http://65.0.199.160/DevRoyalhubClient/public/api/get-Event-Data-Cricket
-
+http://65.0.199.160/DevLiveLineAdmin/public/api/add-Events
 check this api 
  * For easier debugging in development mode, you can import the following file
  * to ignore zone related error stack frames such as `zone.run`, `zoneDelegate.invokeTask`.
  *
  * This import should be commented out in production mode because it will have a negative impact
  * on performance if an error is thrown.
+"http://65.0.199.160/DevLiveLineAdmin/public/api/add-Events"
  */
 // import 'zone.js/dist/zone-error';  // Included with Angular CLI.

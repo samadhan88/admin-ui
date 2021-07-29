@@ -27,7 +27,7 @@ breadcrumb: any = [{ title: 'addEvent', url: '/' }];
   isEmpty = true;
   searchUserError = false;
   bannerUrl: string;
-
+   listofItem: any = [];
   settingtitel: string;
   eData: any;
   eid: number;
@@ -62,9 +62,20 @@ getMainMenuData() {
                         {title: 'BOXING',slug:'Boxing',url:''}];
   }
 
-   addLink(item2) {
+    addLink(item2) {
       
-     console.log('Inside addLink of addEvent component record is:' + JSON.stringify(item2));
+       this.listofItem={'eventId':item2.eventId,'name':item2.name,'compId':item2.compId,'time':item2.time,
+             'sportId':this.dataList[0].sportId,'series_name':item2.league};
+             console.log('Inside  addLink listofItem is:' +  JSON.stringify(this.listofItem));
+           this.service.createnewsportevent(this.listofItem).subscribe(
+      // tslint:disable-next-line:no-shadowed-variable
+      (data) => {
+      console.log('data inserted successfylly');
+      },
+      error => {
+        // this.toaster.error('Error in Get DataList Api !!', 'Something want wrong..!');
+         console.log('error while inserted');
+      });
   }
 
 
@@ -82,14 +93,14 @@ getMainMenuData() {
   }
 
 onSuccessDataList(response) {
-    console.log('Inside  CurrentBetsComponent eventList is: response:' +  JSON.stringify(response));
+    console.log('Inside  addEventComponent onSuccessDataListsss eventList is: response:' +  JSON.stringify(response));
     if (response.status !== undefined) {
       if (response.status === 1) {
         this.isEmpty = true;
         this.eventList  = this.dataList = [];
         if (response.event.data) {
           this.dataList = response.event.data;
-          console.log('Inside dataList if statement CurrentBetsComponent response event dataList is:' +  JSON.stringify(this.dataList[0].name));
+          console.log('Inside dataList if statement CurrentBetsComponent response event dataList is:' +  JSON.stringify(this.dataList[0].sportId));
         }
         if (response.slider) {
           sessionStorage.setItem('dash-slider', JSON.stringify(response.slider));
