@@ -91,7 +91,7 @@
             <div class="col-md-3" *ngFor="let item of aList; let i = index;">
                 <div class="card shadow">
                     <div class="card-body text-center text-white">
-                        <h4 class="card-title card-center  text-white">
+                        <h4 class="card-title  text-white">
                             <i *ngIf="item.isActive == 1" class="mdi mdi-circle circle-green mr-1" title="Active"></i>
                             <i *ngIf="item.isActive == 2" class="mdi mdi-circle circle-blue mr-1" title="Logged In"></i>
                             <i *ngIf="item.isActive == 3" class="mdi mdi-circle circle-red mr-1" title="Logged Out"></i> Name [username] :{{item.name}} [{{item.username}}]
@@ -135,4 +135,7 @@
                 </div>
                 <!-- end row -->
             </div>
+        </div>
+    </div>
+</div>
             <!-- container -->
