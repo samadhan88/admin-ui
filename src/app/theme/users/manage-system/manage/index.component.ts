@@ -189,6 +189,9 @@ export class ManageComponent extends  BaseComponent implements OnInit, AfterView
   setTitleOnClick(title) {
     window.localStorage.setItem('title', title);
   }
+  onScroll(ev) {
+    console.log("scrolled down!!", ev);
+    }
 
 }
 

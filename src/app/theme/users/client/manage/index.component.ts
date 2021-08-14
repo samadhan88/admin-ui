@@ -241,6 +241,9 @@ export class ManageComponent extends BaseComponent implements OnInit, AfterViewI
             this.onSuccess(res);
         }
     }
+    onScroll(ev) {
+        console.log("scrolled down!!", ev);
+    }
 
     get frmClient() { return this.frm.get('client'); }
 }

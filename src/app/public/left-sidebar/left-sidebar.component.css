@@ -58,3 +58,24 @@ border-style: none;
 .logout-all{
     cursor: pointer;
 }
+
+@media (max-width: 768px){
+    ul.nav-second-level {
+        background: transparent linear-gradient(90deg, #294354 0%, #000C19 100%) 0% 0% no-repeat padding-box;
+        
+    }
+    .nav-second-level li a,
+    .nav-thrid-level li a {
+        color: #fff;
+        text-transform: capitalize;
+        display: block;
+        padding: 13px 25px;
+        position: relative;
+        transition: all .4s;
+        
+        font-size: 14px;
+        border-bottom: 1px solid #294354;
+        font-weight: 500;
+       
+    }
+}

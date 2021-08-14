@@ -78,7 +78,29 @@
 
   </div>
 </div>
-    </div>
+    </div> -->
+
+    <div class="row search-results" infiniteScroll [infiniteScrollDistance]="2" [infiniteScrollThrottle]="50" (scrolled)="onScroll()" [scrollWindow]="false">
+
+      <div class="col" *ngFor="let item of aList; let i = index;">
+      <div class="card shadow">
+      <div class="card-body text-left text-white">
+      <p> Name : {{item.name}}</p>
+      <p> Username : {{item.username}}</p>
+      <div class=" btn-group dropright"> 
+      <button type="button" class="action border-0 text-white px-2 py-1 rounded dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+      Action
+      </button> 
+      <div class="dropdown-menu bg-dark text-center" aria-labelledby="dropdownMenuButton">
+      <a class="dropdown-item text-white" (click)="doStatusUpdate(item.id, 1)" >{{item.isBlock.text}}</a> 
+      <a class="dropdown-item text-white" (click)="doStatusDelete(item.id)" >Delete</a>
+      <a class="dropdown-item text-white" routerLink="/users/action/reset-password/{{item.id}}" >Reset Password</a>
+      </div>
+      </div>
+      </div> 
+      </div> 
+      </div>
+      </div>
     
   
 

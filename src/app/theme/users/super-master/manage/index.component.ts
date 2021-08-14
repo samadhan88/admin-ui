@@ -223,6 +223,9 @@ export class ManageComponent extends  BaseComponent implements OnInit, AfterView
       this.applyFilters();
     }
   }
+  onScroll(ev) {
+    console.log("scrolled down!!", ev);
+    }
 
 }
 
