@@ -63,6 +63,10 @@ const routes: Routes = [
                 loadChildren: './add-event/index.module#AddEventModule'
             },
             {
+                path: 'market-list',
+                loadChildren: './market-list/index.module#MarketListModule'
+            },
+            {
                 path: 'sport-block-unblock',
                 loadChildren: './sport-block-unblock/index.module#SportBlockUnblockModule'
             },

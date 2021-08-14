@@ -84,6 +84,7 @@ export class SystemBoardComponent implements OnInit {
         if ( response.data.length > 0 ) {
           this.dataList = response.data;
         }
+        console.log('Inside whitelabel component dataList:' + JSON.stringify(this.dataList));
 
         if ( response.event && response.event.length > 0 ) {
             this.isEmpty = false;

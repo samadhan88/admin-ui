@@ -22,6 +22,51 @@ export class ActionService {
     return this.http.init(httpRequestModel, processDisplay);
   }
 
+  getMarketList(): Observable<JSON> {
+    const httpRequestModel = new HttpRequestModel();
+    httpRequestModel.url = 'dashboard/market-list';
+    httpRequestModel.method = 'GET';
+    httpRequestModel.body = {};
+    httpRequestModel.header = 'Auth';
+
+    const processDisplay = new HttpRequestProcessDisplay();
+    processDisplay.loader = true;
+    processDisplay.loaderMessage = 'Loading Data!';
+    processDisplay.responseMessage = false;
+
+    return this.http.init(httpRequestModel, processDisplay);
+  }
+doBlockUnblockMarketList(uid): Observable<JSON> {
+    const httpRequestModel = new HttpRequestModel();
+    httpRequestModel.url = 'dashboard/block-unblock/marketType/' + uid;
+    httpRequestModel.method = 'GET';
+    httpRequestModel.body = {};
+    httpRequestModel.header = 'Auth';
+
+    const processDisplay = new HttpRequestProcessDisplay();
+    processDisplay.loader = true;
+    processDisplay.loaderMessage = 'Loading Data!';
+    processDisplay.responseMessage = true;
+
+    return this.http.init(httpRequestModel, processDisplay);
+  }
+
+    doLockUnlockMarketList(uid): Observable<JSON> {
+    const httpRequestModel = new HttpRequestModel();
+    httpRequestModel.url = 'dashboard/block-unblock/marketType/' + uid;
+    httpRequestModel.method = 'GET';
+    httpRequestModel.body = {};
+    httpRequestModel.header = 'Auth';
+
+    const processDisplay = new HttpRequestProcessDisplay();
+    processDisplay.loader = true;
+    processDisplay.loaderMessage = 'Loading Data!';
+    processDisplay.responseMessage = true;
+
+    return this.http.init(httpRequestModel, processDisplay);
+  }
+
+
   resetActivityPassword(data): Observable<JSON> {
     const httpRequestModel = new HttpRequestModel();
     httpRequestModel.url = 'app-user/action/reset-activity-password';

@@ -1,5 +1,5 @@
 import {AfterViewInit, Component, OnInit} from '@angular/core';
-import {ActionService, DashboardService, LoginService, MenuService} from '../../_api';
+import {ActionService, DashboardService, LoginService, MenuService,UserDataService} from '../../_api';
 import {Router} from '@angular/router';
 import {AuthIdentityService, ToastrService} from '../../_services';
 import swal from 'sweetalert2';
@@ -9,12 +9,13 @@ declare  var $;
   selector: 'app-left-sidebar',
   templateUrl: './left-sidebar.component.html',
   styleUrls: ['./left-sidebar.component.css'],
-  providers: [MenuService, DashboardService, ActionService],
+  providers: [MenuService, DashboardService, ActionService,UserDataService],
 })
 export class LeftSidebarComponent implements OnInit, AfterViewInit {
 
   mainMenuList: any;
   onLineClient: string;
+  balancedt:any;
   user: any;
   searchUser: any;
   cUserData: any;
@@ -26,9 +27,8 @@ export class LeftSidebarComponent implements OnInit, AfterViewInit {
   constructor(
       private service: MenuService,
       private service2: DashboardService,
-      
-     
-      private service3: ActionService ) {
+      private service3: ActionService,
+      private service4: UserDataService) {
     const auth = new AuthIdentityService();
 
     if (auth.isLoggedIn()) {
@@ -39,6 +39,7 @@ export class LeftSidebarComponent implements OnInit, AfterViewInit {
 
   ngOnInit() {
     this.getMainMenuData();
+    //this.balanceDetail();
   }
 
   ngAfterViewInit() {
@@ -48,6 +49,7 @@ export class LeftSidebarComponent implements OnInit, AfterViewInit {
     await this.service.getList().subscribe(
       // tslint:disable-next-line:no-shadowed-variable
       (data) => {
+  console.log('Inside LeftSidebarComponent onSuccess this.mainMenuList:' + JSON.stringify( this.mainMenuList));
         this.onSuccess(data);
       },
       error => {
@@ -60,7 +62,9 @@ export class LeftSidebarComponent implements OnInit, AfterViewInit {
       if (response.status === 1) {
         this.mainMenuList = response.data.list;
         this.onLineClient = response.data.onLineClient;
+       
       }
+   //    console.log('Inside LeftSidebarComponent onSuccess this.mainMenuList:' + JSON.stringify( this.mainMenuList));
     }
   }
 
@@ -84,6 +88,23 @@ export class LeftSidebarComponent implements OnInit, AfterViewInit {
     if (res.status === 1) {
       this.getMainMenuData();
     }
+  }
+
+itemurl(res) {
+     console.log('Inside itemurl value res is:' + res);
+  }
+
+
+balanceDetail() {
+   this.service4.getUserBalance().subscribe(
+      // tslint:disable-next-line:no-shadowed-variable
+      (response) => {
+      //this.balancedt = response.data;
+ //console.log('Inside LeftSidebarComponent balanceDetail this.balancedt:' + JSON.stringify(this.balancedt));
+      },
+      error => {
+        // this.toaster.error('Error in Get MenuList Api !!', 'Something want wrong..!');
+      });  
   }
 
   changeClass(id, title, selectedId, closeMenu) {

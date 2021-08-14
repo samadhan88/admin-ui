@@ -21,7 +21,7 @@
 
                   <ul *ngIf="item.child != '0'" class="nav-second-level" aria-expanded="false">
                     <li *ngFor="let item2 of item.child;" class="{{item.class}}">
-                      <a routerLink="{{item2.url}}" id="{{item2.id}}" (click)="changeSubClass(item2.id)">
+                      <a routerLink="{{item2.url}}" id="{{item2.id}}" (click)="changeSubClass(item2.id);itemurl(item2.url)">
                           <i class="{{item2.icon}}"></i>
                           {{item2.title}}</a>
                     </li>
@@ -33,12 +33,15 @@
                         <span> Add Event </span>
                   </a>
                 </li>
+
               </ul>
              
               <div class="btn-group balance-details my-2" role="group" aria-label="Basic example">
-                <button type="button" class="btn btn-secondary btn-left">balance <br> 84,748  </button>
-               
-                <button type="button" class="btn btn-right btn-secondary">P/L <br> 56,012 </button>
+            <button type="button" class="btn btn-secondary btn-left">balance <br> 37550 </button>
+               <!--{balancedt.balance}} -->
+         <button type="button" class="btn btn-right btn-secondary">P/L <br> 1250
+          <!--{{balancedt.pl_balance}}-->
+           </button>
               </div>
               <a class="nav-link top-searchbar d-sm-none d-block" *ngIf="user?.role !== 'SV'">
                 <div class="input-group">
@@ -115,6 +118,11 @@
         <i class="mdi mdi-account"></i>
         <span>Client List</span>
       </a>
+        <a  class="dropdown-item notify-item"  routerLink="/market-list" id="2">
+            <i class="mdi mdi-database"></i>
+            <span> Market List </span>
+        </a>
+
       <a  routerLink="/casino-setting" class="dropdown-item notify-item">
         <i class="mdi mdi-settings"></i>
         <span>Casino Setting</span>

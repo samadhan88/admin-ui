@@ -25,7 +25,7 @@
               <td>{{item2.eventId}} </td>
               <td>{{item2.name}}</td>
               <td>{{item2.league}}</td>
-              <td>{{item2.time}}</td>
+              <td>{{item2.time*1000 | date:'M/d/yyyy HH:mm:ss'}}</td>
               <td><button type="submit"><i _ngcontent-lnk-c7="" class="fa fa-plus" (click)="addLink(item2)"></i></button></td>
               <td> <button type="submit"><i class="icon-refresh"></i></button> </td>
             </tr>
@@ -36,8 +36,6 @@
 
                 </li>
               </ul>
-
-           
 
     </div>
 

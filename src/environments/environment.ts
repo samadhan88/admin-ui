@@ -12,7 +12,9 @@ export const environment = {
 
 /*
 http://65.0.199.160/DevRoyalhubClient/public/api/get-Event-Data-Cricket
-http://65.0.199.160/DevLiveLineAdmin/public/api/add-Events
+http://65.0.199.160/DevLiveLineAdmin/public/api/menu-list
+http://65.0.199.160/DevLiveLineAdmin/public/api/dashboard/market-list
+http://65.0.199.160/DevLiveLineAdmin/public/api/dashboard/block-unblock/marketType/8
 check this api 
  * For easier debugging in development mode, you can import the following file
  * to ignore zone related error stack frames such as `zone.run`, `zoneDelegate.invokeTask`.
