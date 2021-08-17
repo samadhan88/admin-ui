@@ -9,7 +9,7 @@ declare  var $;
   selector: 'app-left-sidebar',
   templateUrl: './left-sidebar.component.html',
   styleUrls: ['./left-sidebar.component.css'],
-  providers: [MenuService, DashboardService, ActionService,UserDataService],
+  providers: [MenuService, DashboardService,LoginService,ActionService,UserDataService],
 })
 export class LeftSidebarComponent implements OnInit, AfterViewInit {
 
@@ -28,7 +28,8 @@ export class LeftSidebarComponent implements OnInit, AfterViewInit {
       private service: MenuService,
       private service2: DashboardService,
       private service3: ActionService,
-      private service4: UserDataService) {
+      private service4: UserDataService,
+      private service5: LoginService) {
     const auth = new AuthIdentityService();
 
     if (auth.isLoggedIn()) {
@@ -115,7 +116,29 @@ export class LeftSidebarComponent implements OnInit, AfterViewInit {
     });
   }
 
+UserLogout() {
+    swal.fire({
+      title: 'Logout  Users? ',
+       text: 'Are you sure to logout?',
+      icon: 'warning',
+      showCancelButton: true,
+      confirmButtonColor: '#3085d6',
+      cancelButtonColor: '#d33',
+      confirmButtonText: 'Yes'
+    }).then((result) => {
+
+      if (result.value) {
+          this.service5.doLogout().subscribe((res) => {
+                    localStorage.clear();
+                    sessionStorage.clear();
+                  
+        });
+      }
+    });
+  }
+
   onSuccessUserLogout(res) {
+     console.log('Inside LeftSidebarComponent onSuccessUserLogout res is:' +  JSON.stringify(res));
     if (res.status === 1) {
       this.getMainMenuData();
     }
