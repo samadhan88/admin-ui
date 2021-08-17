@@ -5,7 +5,7 @@
 
     <!-- Start Content-->
     <div class="container-fluid">
-      <!-- <div class="row my-1">
+      <div class="row my-1">
         <div class="col-md-12">
           <div id="DashSlider" class="carousel slide" data-ride="carousel">
             <ol class="carousel-indicators" #indicaters>
@@ -14,7 +14,7 @@
             </div>
           </div>
         </div> 
-      </div> -->
+      </div>
       <!-- end row -->
       
     <!-- <div class="col-xl-12 px-1">
@@ -171,22 +171,23 @@
             <div class="row mx-0 align-items-center text-center">
 
           
-              <div (click)="isActiveTabs = 'market';" (click)="getDataList( 'market' )" class="col-md-4 col-11 dash-col-3">
+              <div (click)="isActiveTabs = 'market';" (click)="getDataList( 'market' )" class=" dash-col-3">
                 <a >
                   <div class="widget-rounded-circle bg-card">
-                   <p > My Market </p>
+                    <img class="dash-icon " src="assets/img/mymarket.png">
+                   <span >My Market </span>
                     
                   </div>
                 </a>
               </div>
 
-              <div *ngFor="let item of dataList" class="col-md-4 col-11 dash-col-3 text-capitalize" (click)="isActiveTabs = item.slug;" (click)="getDataList( item.slug )">
+              <div *ngFor="let item of dataList" class="dash-col-3 text-capitalize" (click)="isActiveTabs = item.slug;" (click)="getDataList( item.slug )">
                 <a >
-                  <div class="widget-rounded-circle bg-card">
+                  <div class="widget-rounded-circle bg-card d-inline">
                     <!-- <img class="img-fluid" [src]="item.image" alt=""> -->
 
-               
-                    <p>{{ item.slug}} </p>
+                    <img class="dash-icon " src='{{ "assets/img/" + item.slug + ".png" }}'>
+                    <span >{{ item.slug}} </span>
               
                   </div>
                 </a>

@@ -17,7 +17,7 @@
     </div>
     <!--back & create-->
 
-    <!-- <div class="col-xl-12 py-2 ctm-datables">
+    <div class="col-xl-12 py-2 ctm-datables">
       <table id="{{dataTableId}}" class="table w-100 nowrap table-hover">
         <thead class="bg-danger">
         <tr class="text-white">
@@ -48,12 +48,12 @@
         </tbody>
        
       </table>
-    </div> -->
+    </div>
     <!-- end .table-responsive-->
 
-    <div *ngIf="isEmpty" class=" card col-12 text-center text-capitalize text-white p-3">
+    <!-- <div *ngIf="isEmpty" class=" card col-12 text-center text-capitalize text-white p-3">
       No Data Available
-    </div>
+    </div> -->
 
     <!-- <div *ngFor="let item of aList; let i = index;" class="card col-md-3 col-10 mr-1 text-center text-white text-capitalize p-2 participant-card">
       <p> Name : {{item.name}}</p>
@@ -74,7 +74,7 @@
           </div> -->
 
 
-          <div class="row search-results" infiniteScroll [infiniteScrollDistance]="2" [infiniteScrollThrottle]="50" (scrolled)="onScroll()" [scrollWindow]="false">
+          <!-- <div class="row search-results" infiniteScroll [infiniteScrollDistance]="2" [infiniteScrollThrottle]="50" (scrolled)="onScroll()" [scrollWindow]="false">
 
             <div class="col" *ngFor="let item of aList; let i = index;">
             <div class="card shadow">
@@ -95,7 +95,7 @@
             </div>           
             </div>         
             </div>
-            </div>
+            </div> -->
 
 
 
