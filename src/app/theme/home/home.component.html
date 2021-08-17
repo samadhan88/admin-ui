@@ -164,7 +164,9 @@
           </div>
         </div>
 
-        <div class="tab-pane my-3 mx-2 fade" id="nav-All" [ngClass]="{'active show': isActiveTabs === 'all'}">
+        <div class="card">
+
+        <div class="card-body" id="nav-All" [ngClass]="{'active show': 'all' === 'all'}">
 
           <div class="col-md-12 all-dash-tabs px-0">
 
@@ -181,7 +183,7 @@
                 </a>
               </div>
 
-              <div *ngFor="let item of dataList" class="dash-col-3 text-capitalize" (click)="isActiveTabs = item.slug;" (click)="getDataList( item.slug )">
+              <div *ngFor="let item of dataListFirst" class="dash-col-3 text-capitalize" (click)="isActiveTabs = item.slug;" (click)="getDataList( item.slug )">
                 <a >
                   <div class="widget-rounded-circle bg-card d-inline">
                     <!-- <img class="img-fluid" [src]="item.image" alt=""> -->
@@ -197,6 +199,7 @@
           </div>
 
         </div>
+    </div>
 
         <div aria-labelledby="nav-MYMARKET-tab" class="tab-pane fade" id="nav-MYMARKET"
           [ngClass]="{'active show': isActiveTabs === 'market'}" role="tabpanel" aria-expanded="false">

@@ -21,6 +21,7 @@ export class HomeComponent implements OnInit {
   @ViewChild('carouselInner', { static: false }) carouselInner: ElementRef;
   frm: FormGroup;
   dataList: any = [];
+  dataListFirst: any = [];
   eventList: any = [];
   marketList: any = [];
   marketIdsArr: any = [];
@@ -79,14 +80,14 @@ export class HomeComponent implements OnInit {
     await this.service.getList(type).subscribe(
       // tslint:disable-next-line:no-shadowed-variable
       (data) => {
-        this.onSuccessDataList(data);
+        this.onSuccessDataList(data,type);
       },
       error => {
         // this.toaster.error('Error in Get DataList Api !!', 'Something want wrong..!');
       });
   }
 
-  onSuccessDataList(response) {
+  onSuccessDataList(response,type) {
     if (response.status !== undefined) {
       if (response.status === 1) {
         this.isEmpty = true;
@@ -94,6 +95,9 @@ export class HomeComponent implements OnInit {
 
         if (response.data.length > 0) {
           this.dataList = response.data;
+        }
+       if (response.data.length > 0 && type === 'all') {
+          this.dataListFirst = response.data;
         }
 
         if (response.userData) {
