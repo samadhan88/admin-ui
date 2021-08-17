@@ -40,6 +40,7 @@ export class LeftSidebarComponent implements OnInit, AfterViewInit {
   ngOnInit() {
     this.getMainMenuData();
     //this.balanceDetail();
+    this.getUserData();
   }
 
   ngAfterViewInit() {
@@ -67,6 +68,36 @@ export class LeftSidebarComponent implements OnInit, AfterViewInit {
    //    console.log('Inside LeftSidebarComponent onSuccess this.mainMenuList:' + JSON.stringify( this.mainMenuList));
     }
   }
+
+      async getUserData() {
+        await this.service4.getUserData().subscribe(
+            // tslint:disable-next-line:no-shadowed-variable
+            (data) => {
+                this.onSuccessUserData(data);
+            },
+            error => {
+                // this.toaster.error('Error in Get User Data Api !!', 'Something want wrong..!');
+            });
+    }
+
+    onSuccessUserData(response) {
+        if (response.status !== undefined) {
+            if (response.status === 1) {
+                this.userData = response.data;
+            
+                console.log('Inside left sidebar component' + JSON.stringify(this.userData));
+                
+                window.localStorage.setItem('commentary', response.data.commentary);
+                window.localStorage.setItem('lastcomm', response.data.lastcomm);
+                window.localStorage.setItem('api_call_timing', JSON.stringify(response.data.api_call_timing));
+
+                // if (!this.isDestroy) {
+                //     const xhm1000 = setTimeout(() => { clearTimeout(xhm1000); this.getUserData(); }, 15000);
+                // }
+            }
+        }
+    }
+
 
   allUserLogout() {
     swal.fire({
