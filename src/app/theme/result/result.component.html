@@ -98,14 +98,14 @@
             <td>{{item.date}}</td>
             <!-- <td><strong>{{item.result}}</strong></td> -->
             <td>
-              <div *ngIf="item.game_over === 1 && item.recall === 0 && item.admin_recall_status === 1">
+              <div *ngIf="item.game_over === 1 || item.game_over === 2 && item.recall === 0 && item.admin_recall_status === 1">
                 <button class="btn btn-xs btn-secondary mr-1"
                   (click)='gameOver(item)'>Game Over</button>
 
                 <button (click)='abundant(item)'
                   class="btn btn-xs btn-danger text-light text-uppercase">abundant</button>
               </div>
-              <div *ngIf="item.game_over === 1  && item.admin_recall_status === 0">
+              <div *ngIf="item.game_over === 1 || item.game_over === 2 && item.admin_recall_status === 0">
                 <button class="btn btn-xs btn-secondary mr-1" (click)='gameRecall(item.marketId,item.eventId,item.mType)'>Game
                   Recall</button>
 

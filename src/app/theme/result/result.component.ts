@@ -271,7 +271,7 @@ export class ResultComponent extends BaseComponent implements OnInit, AfterViewI
     }
   }
 
-  gameRecall(id, eid,mType) {
+  gameRecall(id, eid, mType) {
     swal.fire({
       title: 'Confirm Game Recall?',
       // text: title,

@@ -50,6 +50,7 @@ export class CasinoSettingComponent implements OnInit, AfterViewInit, OnDestroy 
   ngOnInit() {
     this.spinner.show();
     this.createForm();
+     console.log('Inside ngOnInit of casino-setting component');
     this.applyFilters();
   }
 
