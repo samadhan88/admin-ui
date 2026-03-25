@@ -5,9 +5,13 @@
 export const environment = {
   production: false,
   version: '1.1.12',
-  baseUrl: 'http://65.0.199.160/DevLiveLineAdmin/public/api/',
-  base1Url:'http://65.0.199.160/DevRoyalhubClient/public/api/',
-  nodeUrl: ' http://65.0.164.97:3000/app/',
+  //baseUrl: 'http://65.0.199.160/DevLiveLineAdmin/public/api/',
+  //base1Url:'http://65.0.199.160/DevRoyalhubClient/public/api/',
+  //nodeUrl: ' http://65.0.164.97:3000/app/',
+
+  baseUrl: 'https://stagingadminapi.711bat.com/api/fancy/',
+  base1Url:'https://stagingadminapi.711bat.com/api/fancy/',
+  nodeUrl: ' https://odds8443.jeetoindia.games/m/',
 };
 
 /*
